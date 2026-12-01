@@ -7,9 +7,9 @@ AAOI,Semiconductors & Related Devices,"APPLIED OPTOELECTRONICS, INC."
 AAON,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,"AAON, INC."
 AAP,Retail-Auto & Home Supply Stores,ADVANCE AUTO PARTS INC
 AAUC,Gold and Silver Ores,Allied Gold Corp
+ABAT,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),AMERICAN BATTERY TECHNOLOGY Co
 ABCL,Pharmaceutical Preparations,AbCellera Biologics Inc.
 ABEO,Pharmaceutical Preparations,ABEONA THERAPEUTICS INC.
-ABG,Retail-Auto Dealers & Gasoline Stations,ASBURY AUTOMOTIVE GROUP INC
 ABNB,Services-To Dwellings & Other Buildings,"Airbnb, Inc."
 ABR,Real Estate Investment Trusts,ARBOR REALTY TRUST INC
 ABSI,Services-Commercial Physical & Biological Research,Absci Corp
@@ -21,6 +21,7 @@ ACAD,Pharmaceutical Preparations,ACADIA PHARMACEUTICALS INC
 ACB,Medicinal Chemicals & Botanical Products,AURORA CANNABIS INC
 ACCO,"Blankbooks, Looseleaf Binders & Bookbindg & Relatd Work",ACCO BRANDS Corp
 ACDC,"Oil & Gas Field Services, NEC",ProFrac Holding Corp.
+ACEL,Services-Amusement & Recreation Services,"Accel Entertainment, Inc."
 ACHC,"Services-Specialty Outpatient Facilities, NEC","Acadia Healthcare Company, Inc."
 ACHR,Aircraft,Archer Aviation Inc.
 ACI,Retail-Grocery Stores,"Albertsons Companies, Inc."
@@ -104,6 +105,7 @@ AMBQ,Semiconductors & Related Devices,"Ambiq Micro, Inc."
 AMC,Services-Motion Picture Theaters,"AMC ENTERTAINMENT HOLDINGS, INC."
 AMCX,Cable & Other Pay Television Services,AMC Global Media Inc.
 AMD,Semiconductors & Related Devices,ADVANCED MICRO DEVICES INC
+AMIX,Surgical & Medical Instruments & Apparatus,"Autonomix Medical, Inc."
 AMKR,Semiconductors & Related Devices,"AMKOR TECHNOLOGY, INC."
 AMLX,Pharmaceutical Preparations,"Amylyx Pharmaceuticals, Inc."
 AMN,Services-Help Supply Services,AMN HEALTHCARE SERVICES INC
@@ -116,6 +118,7 @@ AMRC,Construction - Special Trade Contractors,"Ameresco, Inc."
 AMRX,Pharmaceutical Preparations,"Amneal Pharmaceuticals, Inc."
 AMSC,Motors & Generators,AMERICAN SUPERCONDUCTOR CORP /DE/
 AMTM,"Services-Business Services, NEC","Amentum Holdings, Inc."
+AMTX,Industrial Organic Chemicals,"AEMETIS, INC"
 AMZN,Retail-Catalog & Mail-Order Houses,AMAZON COM INC
 AN,Retail-Auto Dealers & Gasoline Stations,"AUTONATION, INC."
 ANDG,"Services-Business Services, NEC",Andersen Group Inc.
@@ -123,6 +126,7 @@ ANET,Computer Communications Equipment,"Arista Networks, Inc."
 ANF,Retail-Family Clothing Stores,ABERCROMBIE & FITCH CO /DE/
 ANGI,Services-Advertising,Angi Inc.
 ANGX,Services-Motion Picture & Video Tape Production,"Angel Studios, Inc."
+ANIK,Surgical & Medical Instruments & Apparatus,"Anika Therapeutics, Inc."
 ANL,Pharmaceutical Preparations,Adlai Nortye Group Ltd.
 ANNX,Pharmaceutical Preparations,"Annexon, Inc."
 ANRO,Pharmaceutical Preparations,"Alto Neuroscience, Inc."
@@ -143,10 +147,10 @@ APPN,Services-Prepackaged Software,APPIAN CORP
 APPS,Patent Owners & Lessors,"Digital Turbine, Inc."
 APUS,Pharmaceutical Preparations,"Apimeds Pharmaceuticals US, Inc."
 AQST,Pharmaceutical Preparations,"Aquestive Therapeutics, Inc."
-AR,Crude Petroleum & Natural Gas,ANTERO RESOURCES Corp
 ARCT,Pharmaceutical Preparations,Arcturus Therapeutics Holdings Inc.
 ARDT,"Services-General Medical & Surgical Hospitals, NEC","Ardent Health, Inc."
 ARE,Real Estate Investment Trusts,"ALEXANDRIA REAL ESTATE EQUITIES, INC."
+AREC,Silver Ores,American Resources Corp
 ARES,Investment Advice,Ares Management Corp
 ARHS,Retail-Furniture Stores,"Arhaus, Inc."
 ARIS,Gold and Silver Ores,Aris Mining Corp
@@ -202,7 +206,6 @@ AVNW,Radio & Tv Broadcasting & Communications Equipment,"AVIAT NETWORKS, INC."
 AVPT,Services-Prepackaged Software,"AvePoint, Inc."
 AVR,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",Anteris Technologies Global Corp.
 AVT,"Wholesale-Electronic Parts & Equipment, NEC",AVNET INC
-AVTR,Laboratory Analytical Instruments,"Avantor, Inc."
 AVTX,Pharmaceutical Preparations,"Avalo Therapeutics, Inc."
 AXGN,Electromedical & Electrotherapeutic Apparatus,"Axogen, Inc."
 AXON,"Ordnance & Accessories, (No Vehicles/Guided Missiles)","AXON ENTERPRISE, INC."
@@ -212,11 +215,11 @@ AZ,"General Industrial Machinery & Equipment, NEC",A2Z CUST2MATE SOLUTIONS CORP.
 AZTA,"Special Industry Machinery, NEC","Azenta, Inc."
 AZUL,"Air Transportation, Scheduled",AZUL SA
 B,Gold and Silver Ores,BARRICK MINING CORP
-BAH,Services-Management Consulting Services,Booz Allen Hamilton Holding Corp
 BAND,Services-Prepackaged Software,Bandwidth Inc.
 BAX,Surgical & Medical Instruments & Apparatus,BAXTER INTERNATIONAL INC
 BB,Services-Prepackaged Software,BLACKBERRY Ltd
 BBAI,Services-Prepackaged Software,"BigBear.ai Holdings, Inc."
+BBD,State Commercial Banks,BANK BRADESCO
 BBIO,Pharmaceutical Preparations,"BridgeBio Pharma, Inc."
 BBNX,Surgical & Medical Instruments & Apparatus,"Beta Bionics, Inc."
 BBUC,Construction - Special Trade Contractors,Brookfield Business Corp
@@ -232,7 +235,6 @@ BE,Electrical Industrial Apparatus,Bloom Energy Corp
 BEAM,"Biological Products, (No Diagnostic Substances)",Beam Therapeutics Inc.
 BELFA,"Electronic Coils, Transformers & Other Inductors",BEL FUSE INC /NJ
 BELFB,"Electronic Coils, Transformers & Other Inductors",BEL FUSE INC /NJ
-BENF,Finance Services,Beneficient
 BETA,Aircraft,"BETA Technologies, Inc."
 BETR,Loan Brokers,Better Home & Finance Holding Co
 BFLY,X-Ray Apparatus & Tubes & Related Irradiation Apparatus,"Butterfly Network, Inc."
@@ -248,7 +250,6 @@ BIOA,Pharmaceutical Preparations,"BioAge Labs, Inc."
 BIP,Natural Gas Transmisison & Distribution,Brookfield Infrastructure Partners Inc.
 BIRK,"Footwear, (No Rubber)",Birkenstock Holding plc
 BKKT,Finance Services,"Bakkt, Inc."
-BKNG,Transportation Services,Booking Holdings Inc.
 BKSY,Radio & Tv Broadcasting & Communications Equipment,BlackSky Technology Inc.
 BL,Services-Prepackaged Software,"BLACKLINE, INC."
 BLDR,Retail-Lumber & Other Building Materials Dealers,"Builders FirstSource, Inc."
@@ -274,7 +275,6 @@ BRAI,Services-Computer Processing & Data Preparation,Braiin Ltd
 BRBR,Food and Kindred Products,"BELLRING BRANDS, INC."
 BRCB,Retail-Eating & Drinking Places,"Black Rock Coffee Bar, Inc."
 BRKR,Laboratory Analytical Instruments,BRUKER CORP
-BRKRP,Laboratory Analytical Instruments,BRUKER CORP
 BRUN,Services-Computer Processing & Data Preparation,Boost Run Inc.
 BRVE,Pharmaceutical Preparations,"Braveheart Bio, Inc."
 BSP,"Services-Computer Programming, Data Processing, Etc.",Bending Spoons S.p.A.
@@ -314,7 +314,6 @@ CASK,"Wholesale-Beer, Wine & Distilled Alcoholic Beverages","SEMPREON, INC"
 CAVA,Retail-Eating  Places,"CAVA GROUP, INC."
 CBIO,Pharmaceutical Preparations,"CRESCENT BIOPHARMA, INC."
 CBLL,Electromedical & Electrotherapeutic Apparatus,"Ceribell, Inc."
-CBOE,"Security & Commodity Brokers, Dealers, Exchanges & Services","Cboe Global Markets, Inc."
 CBRL,Retail-Eating  Places,"CRACKER BARREL OLD COUNTRY STORE, INC"
 CBRS,Semiconductors & Related Devices,Cerebras Systems Inc.
 CCB,State Commercial Banks,COASTAL FINANCIAL CORP
@@ -323,6 +322,7 @@ CCJ,Miscellaneous Metal Ores,CAMECO CORP
 CCL,Water Transportation,Carnival Corp Ltd.
 CCOI,"Communications Services, NEC","COGENT COMMUNICATIONS HOLDINGS, INC."
 CCSI,Services-Prepackaged Software,"Consensus Cloud Solutions, Inc."
+CD,Finance Services,Chaince Digital Holdings Inc.
 CDE,Gold and Silver Ores,"Coeur Mining, Inc."
 CDLR,Deep Sea Foreign Transportation of  Freight,Cadeler plc
 CDNA,Services-Medical Laboratories,"CareDx, Inc."
@@ -350,7 +350,6 @@ CGON,"Biological Products, (No Diagnostic Substances)","CG Oncology, Inc."
 CHA,Retail-Eating & Drinking Places,Chagee Holdings Ltd.
 CHEF,"Wholesale-Groceries, General Line","Chefs' Warehouse, Inc."
 CHKP,Services-Prepackaged Software,CHECK POINT SOFTWARE TECHNOLOGIES LTD
-CHOW,Services-Prepackaged Software,ChowChow Cloud International Holdings Ltd
 CHPT,"Miscellaneous Electrical Machinery, Equipment & Supplies","ChargePoint Holdings, Inc."
 CHRN,"General Industrial Machinery & Equipment, NEC",ChronoScale Holdings Corp
 CHTR,Cable & Other Pay Television Services,"CHARTER COMMUNICATIONS, INC. /MO/"
@@ -410,6 +409,7 @@ COTY,"Perfumes, Cosmetics & Other Toilet Preparations",COTY INC.
 COUR,Services-Prepackaged Software,"Coursera, Inc."
 CPNG,Retail-Catalog & Mail-Order Houses,"Coupang, Inc."
 CPRI,Leather & Leather Products,Capri Holdings Ltd
+CRAI,Services-Legal Services,"CRA INTERNATIONAL, INC."
 CRBP,Pharmaceutical Preparations,"Corbus Pharmaceuticals Holdings, Inc."
 CRCL,Finance Services,"Circle Internet Group, Inc."
 CRCT,"Special Industry Machinery, NEC","Cricut, Inc."
@@ -424,12 +424,12 @@ CRM,Services-Prepackaged Software,"Salesforce, Inc."
 CRMD,Pharmaceutical Preparations,CorMedix Inc.
 CRML,Metal Mining,Critical Metals Corp.
 CRON,Medicinal Chemicals & Botanical Products,Cronos Group Inc.
+CROX,Rubber & Plastics Footwear,"Crocs, Inc."
 CRS,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",CARPENTER TECHNOLOGY CORP
 CRSP,"Biological Products, (No Diagnostic Substances)",CRISPR Therapeutics AG
 CRSR,"Computer Peripheral Equipment, NEC","Corsair Gaming, Inc."
 CRTO,Services-Advertising Agencies,Criteo S.A.
 CRVL,"Insurance Agents, Brokers & Service",CORVEL CORP
-CRVO,Pharmaceutical Preparations,CervoMed Inc.
 CRVS,Pharmaceutical Preparations,"Corvus Pharmaceuticals, Inc."
 CRWD,Services-Prepackaged Software,"CrowdStrike Holdings, Inc."
 CRWV,Services-Prepackaged Software,"CoreWeave, Inc."
@@ -455,7 +455,6 @@ CVEO,"Hotels, Rooming Houses, Camps & Other Lodging Places",Civeo Corp
 CVI,Petroleum Refining,CVR ENERGY INC
 CVLT,Services-Prepackaged Software,COMMVAULT SYSTEMS INC
 CVNA,Retail-Auto Dealers & Gasoline Stations,CARVANA CO.
-CVSA,Services-Educational Services,Covista Inc.
 CWEN,Electric Services,"Clearway Energy, Inc."
 CWH,Retail-Auto Dealers & Gasoline Stations,"Camping World Holdings, Inc."
 CWK,Real Estate,Cushman & Wakefield Ltd.
@@ -476,6 +475,7 @@ DCBO,Services-Prepackaged Software,Docebo Inc.
 DCH,Motor Vehicle Parts & Accessories,Dauch Corp
 DCO,"Aircraft Parts & Auxiliary Equipment, NEC",DUCOMMUN INC /DE/
 DCTH,Surgical & Medical Instruments & Apparatus,"DELCATH SYSTEMS, INC."
+DDC,Food and Kindred Products,DDC Enterprise Ltd
 DDD,Services-Prepackaged Software,3D SYSTEMS CORP
 DDOG,Services-Prepackaged Software,"Datadog, Inc."
 DELL,Electronic Computers,Dell Technologies Inc.
@@ -509,7 +509,6 @@ DNUT,Retail-Food Stores,"Krispy Kreme, Inc."
 DOCN,"Services-Computer Programming, Data Processing, Etc.","DigitalOcean Holdings, Inc."
 DOCS,Services-Computer Programming Services,"Doximity, Inc."
 DOCU,Services-Prepackaged Software,"DOCUSIGN, INC."
-DOW,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",DOW INC.
 DOX,Services-Computer Programming Services,AMDOCS LTD
 DPC,Nonferrous Foundries (Castings),DPC Holdings PLC
 DPRO,Aircraft,Draganfly Inc.
@@ -552,7 +551,6 @@ EHGO,"Services-Equipment Rental & Leasing, NEC",EShallGo Inc.
 EIKN,"Biological Products, (No Diagnostic Substances)","Eikon Therapeutics, Inc."
 EL,"Perfumes, Cosmetics & Other Toilet Preparations",ESTEE LAUDER COMPANIES INC
 ELAN,Pharmaceutical Preparations,Elanco Animal Health Inc
-ELDN,Pharmaceutical Preparations,"Eledon Pharmaceuticals, Inc."
 ELE,Gold and Silver Ores,Elemental Royalty Corp
 ELF,"Perfumes, Cosmetics & Other Toilet Preparations","e.l.f. Beauty, Inc."
 ELMT,Miscellaneous Fabricated Metal Products,Elmet Group Co.
@@ -587,6 +585,7 @@ ETON,Pharmaceutical Preparations,"Eton Pharmaceuticals, Inc."
 ETSY,"Services-Business Services, NEC",ETSY INC
 EVC,Television Broadcasting Stations,ENTRAVISION COMMUNICATIONS CORP
 EVER,"Services-Computer Programming, Data Processing, Etc.","EverQuote, Inc."
+EVEX,Aircraft,"Eve Holding, Inc."
 EVGO,"Services-Automotive Repair, Services & Parking",EVgo Inc.
 EVH,Services-Management Services,"Evolent Health, Inc."
 EVI,Services-Personal Services,"EVI INDUSTRIES, INC."
@@ -594,7 +593,6 @@ EVMN,Pharmaceutical Preparations,"Evommune, Inc."
 EVR,Investment Advice,Evercore Inc.
 EVTC,Services-Computer Processing & Data Preparation,"EVERTEC, Inc."
 EWTX,Pharmaceutical Preparations,"Edgewise Therapeutics, Inc."
-EXEL,"Biological Products, (No Diagnostic Substances)","EXELIXIS, INC."
 EXK,Gold and Silver Ores,ENDEAVOUR SILVER CORP
 EXP,"Cement, Hydraulic",EAGLE MATERIALS INC
 EXPE,Transportation Services,"Expedia Group, Inc."
@@ -605,7 +603,6 @@ FA,Services-Computer Processing & Data Preparation,FIRST ADVANTAGE CORP
 FATE,"Biological Products, (No Diagnostic Substances)",FATE THERAPEUTICS INC
 FBIN,"Millwood, Veneer, Plywood, & Structural Wood Members","Fortune Brands Innovations, Inc."
 FCEL,Electrical Industrial Apparatus,FUELCELL ENERGY INC
-FCFS,Retail-Miscellaneous Retail,"FirstCash Holdings, Inc."
 FCUV,"Industrial Instruments For Measurement, Display, and Control",FOCUS UNIVERSAL INC.
 FCX,Metal Mining,FREEPORT-MCMORAN INC
 FDMT,"Biological Products, (No Diagnostic Substances)","4D Molecular Therapeutics, Inc."
@@ -680,12 +677,15 @@ GCMG,Investment Advice,GCM Grosvenor Inc.
 GCT,Retail-Catalog & Mail-Order Houses,GigaCloud Technology Inc
 GCTS,Semiconductors & Related Devices,"GCT Semiconductor Holding, Inc."
 GDDY,Services-Computer Integrated Systems Design,GoDaddy Inc.
+GDHG,Services-Miscellaneous Amusement & Recreation,GOLDEN HEAVEN GROUP HOLDINGS LTD.
 GDRX,Services-Computer Processing & Data Preparation,"GoodRx Holdings, Inc."
 GDYN,Services-Prepackaged Software,"GRID DYNAMICS HOLDINGS, INC."
 GEMI,Finance Services,"Gemini Space Station, Inc."
+GEN,Services-Prepackaged Software,Gen Digital Inc.
 GENB,Pharmaceutical Preparations,"Generate Biomedicines, Inc."
 GENI,Services-Miscellaneous Amusement & Recreation,Genius Sports Ltd
 GEO,General Bldg Contractors - Residential Bldgs,GEO GROUP INC
+GERN,Pharmaceutical Preparations,GERON CORP
 GEVO,Industrial Organic Chemicals,"Gevo, Inc."
 GFF,"Metal Doors, Sash, Frames, Moldings & Trim",GRIFFON CORP
 GFI,Gold and Silver Ores,GOLD FIELDS LTD
@@ -742,9 +742,9 @@ HAE,Surgical & Medical Instruments & Apparatus,HAEMONETICS CORP
 HAFN,Transportation Services,Hafnia Ltd
 HALO,"Biological Products, (No Diagnostic Substances)","HALOZYME THERAPEUTICS, INC."
 HAWK,Services-Computer Processing & Data Preparation,"HawkEye 360, Inc."
-HAYW,Refrigeration & Service Industry Machinery,"Hayward Holdings, Inc."
 HBB,Electric Housewares & Fans,Hamilton Beach Brands Holding Co
 HBM,Metal Mining,Hudbay Minerals Inc.
+HCAI,Miscellaneous Manufacturing Industries,"Huachen AI Parking Management Technology Holding Co., Ltd"
 HCC,Silver Ores,"WARRIOR MET COAL, INC."
 HCKT,Services-Management Consulting Services,"HACKETT GROUP, INC."
 HELE,Electric Housewares & Fans,HELEN OF TROY LTD
@@ -753,7 +753,6 @@ HGTY,"Insurance Agents, Brokers & Service","Hagerty, Inc."
 HGV,"Hotels, Rooming Houses, Camps & Other Lodging Places",Hilton Grand Vacations Inc.
 HHH,Real Estate Investment Trusts,Howard Hughes Holdings Inc.
 HIHO,Miscellaneous Fabricated Metal Products,HIGHWAY HOLDINGS LTD
-HII,Ship & Boat Building & Repairing,"HUNTINGTON INGALLS INDUSTRIES, INC."
 HIMS,Services-Offices & Clinics of  Doctors of  Medicine,"Hims & Hers Health, Inc."
 HIMX,Semiconductors & Related Devices,"Himax Technologies, Inc."
 HIPO,"Fire, Marine & Casualty Insurance",Hippo Holdings Inc.
@@ -808,17 +807,13 @@ IBTA,Services-Advertising,"Ibotta, Inc."
 ICFI,Services-Management Consulting Services,"ICF International, Inc."
 ICHR,Semiconductors & Related Devices,"ICHOR HOLDINGS, LTD."
 ICLR,Services-Commercial Physical & Biological Research,ICON PLC
-ICUI,Surgical & Medical Instruments & Apparatus,ICU MEDICAL INC/DE
 IDCC,Patent Owners & Lessors,"InterDigital, Inc."
 IDR,Gold and Silver Ores,"Idaho Strategic Resources, Inc."
-IDXX,In Vitro & In Vivo Diagnostic Substances,IDEXX LABORATORIES INC /DE
-IDYA,Pharmaceutical Preparations,"IDEAYA Biosciences, Inc."
 IE,Metal Mining,Ivanhoe Electric Inc.
 IESC,Electrical Work,"IES Holdings, Inc."
 III,Services-Management Consulting Services,Information Services Group Inc.
 IIIV,Services-Prepackaged Software,"i3 Verticals, Inc."
 ILMN,Laboratory Analytical Instruments,"ILLUMINA, INC."
-IMAX,Photographic Equipment & Supplies,IMAX CORP
 IMMX,Pharmaceutical Preparations,"Immix Biopharma, Inc."
 IMNM,Pharmaceutical Preparations,Immunome Inc.
 IMOS,Semiconductors & Related Devices,CHIPMOS TECHNOLOGIES INC
@@ -855,7 +850,6 @@ IPGP,Semiconductors & Related Devices,IPG PHOTONICS CORP
 IPI,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),"Intrepid Potash, Inc."
 IPX,Miscellaneous Metal Ores,IPERIONX Ltd
 IQMX,Services-Prepackaged Software,IQM Quantum Computers Oyj
-IQV,Services-Commercial Physical & Biological Research,IQVIA HOLDINGS INC.
 IRD,Pharmaceutical Preparations,"Opus Genetics, Inc."
 IREN,Finance Services,IREN Ltd
 IRON,Pharmaceutical Preparations,"Disc Medicine, Inc."
@@ -875,10 +869,10 @@ JBIO,Pharmaceutical Preparations,"Jade Biosciences, Inc."
 JBL,Printed Circuit Boards,JABIL INC
 JBLU,"Air Transportation, Scheduled",JETBLUE AIRWAYS CORP
 JBS,Meat Packing Plants,JBS N.V.
-JBTM,Special Industry Machinery (No Metalworking Machinery),JBT MAREL Corp
 JCAP,Short-Term Business Credit Institutions,"Jefferson Capital, Inc. / DE"
 JHX,"Concrete Products, Except Block & Brick",James Hardie Industries plc
 JILL,"Women's, Misses':  and Juniors Outerwear","J.Jill, Inc."
+JJSF,Cookies & Crackers,J&J SNACK FOODS CORP
 JKS,Semiconductors & Related Devices,Jinko Holdings Ltd
 JMIA,Retail-Catalog & Mail-Order Houses,Jumia Technologies AG
 JMKE,Retail-Eating  Places,Jersey Mike's Subs Inc.
@@ -899,7 +893,6 @@ KGC,Gold and Silver Ores,KINROSS GOLD CORP
 KIDS,Surgical & Medical Instruments & Apparatus,ORTHOPEDIATRICS CORP
 KINS,"Fire, Marine & Casualty Insurance","KINGSTONE COMPANIES, INC."
 KLAC,Optical Instruments & Lenses,KLA CORP
-KLC,Services-Child Day Care Services,"KinderCare Learning Companies, Inc."
 KLIC,Semiconductors & Related Devices,KULICKE & SOFFA INDUSTRIES INC
 KLRA,Pharmaceutical Preparations,"Kailera Therapeutics, Inc."
 KMPR,"Fire, Marine & Casualty Insurance",KEMPER Corp
@@ -956,6 +949,7 @@ LFTO,Services-Computer Processing & Data Preparation,"Liftoff Mobile, Inc."
 LFUS,Switchgear & Switchboard Apparatus,LITTELFUSE INC /DE
 LGIH,Operative Builders,"LGI Homes, Inc."
 LGN,Construction - Special Trade Contractors,Legence Corp.
+LICN,Services-Management Consulting Services,Lichen International Ltd
 LIF,Services-Computer Processing & Data Preparation,"Life360, Inc."
 LIFE,"Insurance Agents, Brokers & Service",Ethos Technologies Inc.
 LILA,Cable & Other Pay Television Services,Liberty Latin America Ltd.
@@ -987,7 +981,6 @@ LTH,Services-Membership Sports & Recreation Clubs,"Life Time Group Holdings, Inc
 LTRX,Computer Communications Equipment,LANTRONIX INC
 LU,Finance Services,Lufax Holding Ltd
 LULU,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,lululemon athletica inc.
-LUNG,Surgical & Medical Instruments & Apparatus,Pulmonx Corp
 LUNR,"Search, Detection, Navigation, Guidance, Aeronautical Sys","Intuitive Machines, Inc."
 LUXE,Retail-Catalog & Mail-Order Houses,LuxExperience B.V.
 LVWR,"Motorcycles, Bicycles & Parts","LiveWire Group, Inc."
@@ -1031,11 +1024,9 @@ MF,"Services-Computer Programming, Data Processing, Etc.",MindForge Inc.
 MFP,Refrigeration & Service Industry Machinery,"Midera Food Processing, Inc."
 MGN,Agricultural Prod-Livestock & Animal Specialties,Megan Holdings Ltd.
 MGNI,"Services-Computer Programming, Data Processing, Etc.","MAGNITE, INC."
-MGNX,Pharmaceutical Preparations,MACROGENICS INC
 MGTX,"Biological Products, (No Diagnostic Substances)",MeiraGTx Holdings plc
 MH,Miscellaneous Publishing,"McGraw Hill, Inc."
 MHK,Carpets & Rugs,MOHAWK INDUSTRIES INC
-MIAX,"Security Brokers, Dealers & Flotation Companies","MIAMI INTERNATIONAL HOLDINGS, INC."
 MIR,"Measuring & Controlling Devices, NEC","Mirion Technologies, Inc."
 MIRM,Pharmaceutical Preparations,"Mirum Pharmaceuticals, Inc."
 MITK,"Computer Peripheral Equipment, NEC",MITEK SYSTEMS INC
@@ -1052,7 +1043,9 @@ MNDY,Services-Prepackaged Software,monday.com Ltd.
 MNKD,Pharmaceutical Preparations,MANNKIND CORP
 MNPR,Pharmaceutical Preparations,Monopar Therapeutics
 MNRO,"Services-Automotive Repair, Services & Parking","MONRO, INC."
+MNSO,Retail-Variety Stores,MINISO Group Holding Ltd
 MNTN,Services-Advertising,"MNTN, Inc."
+MNTS,Guided Missiles & Space Vehicles & Parts,Momentus Inc.
 MOBI,Surgical & Medical Instruments & Apparatus,"Mobia Medical, Inc."
 MOD,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,"MODEXUS SOLUTIONS, INC."
 MOH,Hospital & Medical Service Plans,"MOLINA HEALTHCARE, INC."
@@ -1066,15 +1059,14 @@ MPWR,Semiconductors & Related Devices,"MONOLITHIC POWER SYSTEMS, INC."
 MQ,Services-Prepackaged Software,"Marqeta, Inc."
 MRAM,Semiconductors & Related Devices,EVERSPIN TECHNOLOGIES INC.
 MRCY,Electronic Components & Accessories,MERCURY SYSTEMS INC
+MRKR,Pharmaceutical Preparations,"Marker Therapeutics, Inc."
 MRNA,"Biological Products, (No Diagnostic Substances)","Moderna, Inc."
 MRVI,Pharmaceutical Preparations,"MARAVAI LIFESCIENCES HOLDINGS, INC."
 MRVL,Semiconductors & Related Devices,"Marvell Technology, Inc."
 MRX,"Security & Commodity Brokers, Dealers, Exchanges & Services",Marex Group Ltd
 MSGR,Services-Miscellaneous Amusement & Recreation,MSG Rangers Corp.
-MSS,Retail-Grocery Stores,Maison Solutions Inc.
 MSTR,Finance Services,Strategy Inc
 MTA,Gold and Silver Ores,Metalla Royalty & Streaming Ltd.
-MTCH,"Services-Computer Programming, Data Processing, Etc.","Match Group, Inc."
 MTDR,Crude Petroleum & Natural Gas,Matador Resources Co
 MTH,Operative Builders,Meritage Homes CORP
 MTRN,Metal Forgings & Stampings,MATERION Corp
@@ -1112,7 +1104,6 @@ NEWP,Gold and Silver Ores,NEW PACIFIC METALS CORP
 NEXA,Metal Mining,Nexa Resources S.A.
 NEXN,"Services-Computer Programming, Data Processing, Etc.",Nexxen International Ltd.
 NEXT,Natural Gas Transmisison & Distribution,NextDecade Corp
-NFE,Natural Gas Distribution,New Fortress Energy Inc.
 NFGC,Gold and Silver Ores,New Found Gold Corp.
 NG,Gold and Silver Ores,NOVAGOLD RESOURCES INC
 NGL,Natural Gas Transmission,NGL Energy Partners LP
@@ -1199,7 +1190,6 @@ OMER,Pharmaceutical Preparations,OMEROS CORP
 OMH,Real Estate Agents & Managers (For Others),Ohmyswift Ltd
 ON,Semiconductors & Related Devices,ON SEMICONDUCTOR CORP
 ONDS,Radio & Tv Broadcasting & Communications Equipment,Ondas Inc.
-ONEG,General Bldg Contractors - Residential Bldgs,OneConstruction Group Ltd
 ONIT,Mortgage Bankers & Loan Correspondents,ONITY GROUP INC.
 ONON,Rubber & Plastics Footwear,On Holding AG
 ONT,Services-Management Consulting Services,"Onterris, Inc."
@@ -1276,6 +1266,7 @@ PKOH,Metal Forgings & Stampings,PARK OHIO HOLDINGS CORP
 PL,Radio & Tv Broadcasting & Communications Equipment,Planet Labs PBC
 PLAB,Semiconductors & Related Devices,PHOTRONICS INC
 PLAY,Retail-Eating  Places,"Dave & Buster's Entertainment, Inc."
+PLBY,Retail-Miscellaneous Retail,"Playboy, Inc."
 PLPC,"Water, Sewer, Pipeline, Comm & Power Line Construction",PREFORMED LINE PRODUCTS CO
 PLSE,Surgical & Medical Instruments & Apparatus,"PULSE BIOSCIENCES, INC."
 PLTK,Services-Computer Processing & Data Preparation,Playtika Holding Corp.
@@ -1291,7 +1282,6 @@ POAS,"Industrial Instruments For Measurement, Display, and Control",PHAOS TECHNO
 PODD,Surgical & Medical Instruments & Apparatus,INSULET CORP
 POET,Semiconductors & Related Devices,POET TECHNOLOGIES INC.
 POM,Retail-Miscellaneous Retail,POMDOCTOR Ltd
-PONY,Services-Computer Integrated Systems Design,Pony AI Inc.
 POWI,Semiconductors & Related Devices,POWER INTEGRATIONS INC
 POWL,Switchgear & Switchboard Apparatus,POWELL INDUSTRIES INC
 POWW,"Services-Business Services, NEC",Outdoor Holding Co
@@ -1318,7 +1308,6 @@ PRSU,Services-Miscellaneous Amusement & Recreation,"Pursuit Attractions & Hospit
 PRVA,Services-Health Services,"Privia Health Group, Inc."
 PS,Investment Advice,PERSHING SQUARE INC.
 PSFE,"Services-Business Services, NEC",Paysafe Ltd
-PSIG,Arrangement of  Transportation of  Freight & Cargo,PS International Group Ltd.
 PSIX,Engines & Turbines,"POWER SOLUTIONS INTERNATIONAL, INC."
 PSN,Services-Computer Integrated Systems Design,PARSONS CORP
 PSQL,Services-Computer Processing & Data Preparation,Pasqal Holding SA
@@ -1375,6 +1364,7 @@ REAL,Retail-Miscellaneous Retail,"TheRealReal, Inc."
 REAX,Real Estate Agents & Managers (For Others),Real REMAX Group Inc.
 REF,"Women's, Misses':  and Juniors Outerwear",Reformation Inc.
 REGN,Pharmaceutical Preparations,"REGENERON PHARMACEUTICALS, INC."
+REI,Crude Petroleum & Natural Gas,"RING ENERGY, INC."
 RELL,"Wholesale-Electronic Parts & Equipment, NEC","RICHARDSON ELECTRONICS, LTD."
 RELY,"Services-Business Services, NEC","Remitly Global, Inc."
 REPL,"Biological Products, (No Diagnostic Substances)","Replimune Group, Inc."
@@ -1428,10 +1418,10 @@ RWT,Real Estate Investment Trusts,REDWOOD TRUST INC
 RXRX,"Biological Products, (No Diagnostic Substances)","RECURSION PHARMACEUTICALS, INC."
 RXST,Ophthalmic Goods,"RxSight, Inc."
 RXT,"Services-Computer Programming, Data Processing, Etc.","Rackspace Technology, Inc."
-RYAN,"Insurance Agents, Brokers & Service","RYAN SPECIALTY HOLDINGS, INC."
 RYTM,Pharmaceutical Preparations,"RHYTHM PHARMACEUTICALS, INC."
 RYZ,Wholesale-Metals Service Centers & of fices,Ryerson Holding Corp
 RZLT,Pharmaceutical Preparations,"Rezolute, Inc."
+RZLV,"Services-Computer Programming, Data Processing, Etc.",REZOLVE AI PLC
 S,Services-Prepackaged Software,"SentinelOne, Inc."
 SA,Gold and Silver Ores,SEABRIDGE GOLD INC
 SABR,"Services-Computer Programming, Data Processing, Etc.",Sabre Corp
@@ -1472,9 +1462,9 @@ SGHT,Surgical & Medical Instruments & Apparatus,"Sight Sciences, Inc."
 SGML,Metal Mining,Sigma Lithium Corp
 SGMT,Pharmaceutical Preparations,Sagimet Biosciences Inc.
 SGP,Surgical & Medical Instruments & Apparatus,"SpyGlass Pharma, Inc."
+SGRX,Finance Services,SANGRIX INC.
 SHAK,Retail-Eating & Drinking Places,Shake Shack Inc.
 SHAZ,Services-Computer Processing & Data Preparation,SharonAI Holdings Inc.
-SHIP,Deep Sea Foreign Transportation of  Freight,Seanergy Maritime Holdings Corp.
 SHLS,Semiconductors & Related Devices,"Shoals Technologies Group, Inc."
 SHOE,Retail-Shoe Stores,SHOE STATION GROUP INC
 SHOP,Services-Prepackaged Software,SHOPIFY INC.
@@ -1494,12 +1484,10 @@ SKM,Radiotelephone Communications,SK TELECOM CO LTD
 SKY,Mobile Homes,"Champion Homes, Inc."
 SKYA,Finance Services,"SkyAI, Inc."
 SKYH,Real Estate,Sky Harbour Group Corp
-SKYW,"Air Transportation, Scheduled",SKYWEST INC
 SLDB,"Biological Products, (No Diagnostic Substances)",Solid Biosciences Inc.
 SLDE,"Fire, Marine & Casualty Insurance","Slide Insurance Holdings, Inc."
 SLDP,"Miscellaneous Electrical Machinery, Equipment & Supplies","Solid Power, Inc."
 SLGL,Pharmaceutical Preparations,Sol-Gel Technologies Ltd.
-SLI,Chemicals & Allied Products,STANDARD LITHIUM LTD.
 SLS,Pharmaceutical Preparations,"SELLAS Life Sciences Group, Inc."
 SLSN,"Perfumes, Cosmetics & Other Toilet Preparations","SOLESENCE, INC."
 SLVM,Paper Mills,Sylvamo Corp
@@ -1509,7 +1497,6 @@ SMCIP,Electronic Computers,"Super Micro Computer, Inc."
 SMG,Agricultural Chemicals,SCOTTS MIRACLE-GRO CO
 SMHI,Deep Sea Foreign Transportation of  Freight,SEACOR Marine Holdings Inc.
 SMMT,Pharmaceutical Preparations,Summit Therapeutics Inc.
-SMP,Motor Vehicle Parts & Accessories,"STANDARD MOTOR PRODUCTS, INC."
 SMPL,Food and Kindred Products,Simply Good Foods Co
 SMR,Fabricated Plate Work (Boiler Shops),NUSCALE POWER Corp
 SMRT,Services-Computer Integrated Systems Design,"SmartRent, Inc."
@@ -1571,6 +1558,7 @@ STUB,Services-Miscellaneous Amusement & Recreation,"StubHub Holdings, Inc."
 STVN,Surgical & Medical Instruments & Apparatus,Stevanato Group S.p.A.
 STX,Computer Storage Devices,Seagate Technology Holdings plc
 SUNB,"Services-Equipment Rental & Leasing, NEC","Sunbelt Rentals Holdings, Inc."
+SUPV,"Commercial Banks, NEC",Grupo Supervielle S.A.
 SUPX,Services-Management Consulting Services,SuperX AI Technology Ltd
 SVC,Real Estate Investment Trusts,Service Properties Trust
 SVM,Gold and Silver Ores,SILVERCORP METALS INC
@@ -1584,11 +1572,11 @@ SWKS,Semiconductors & Related Devices,"SKYWORKS SOLUTIONS, INC."
 SWMR,Services-Prepackaged Software,"Swarmer, Inc"
 SXC,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)","SunCoke Energy, Inc."
 SXI,Refrigeration & Service Industry Machinery,STANDEX INTERNATIONAL CORP/DE/
-SXT,Industrial Organic Chemicals,SENSIENT TECHNOLOGIES CORP
 SYM,"General Industrial Machinery & Equipment, NEC",Symbotic Inc.
 SYRE,Pharmaceutical Preparations,"Spyre Therapeutics, Inc."
 TALO,Crude Petroleum & Natural Gas,TALOS ENERGY INC.
 TANH,Industrial Organic Chemicals,TANTECH HOLDINGS LTD
+TARA,"Biological Products, (No Diagnostic Substances)","Protara Therapeutics, Inc."
 TARS,"Biological Products, (No Diagnostic Substances)","Tarsus Pharmaceuticals, Inc."
 TASK,Services-Computer Processing & Data Preparation,"TaskUs, Inc."
 TATT,Aircraft Engines & Engine Parts,TAT TECHNOLOGIES LTD
@@ -1610,7 +1598,6 @@ TEN,Deep Sea Foreign Transportation of  Freight,TSAKOS ENERGY NAVIGATION LTD
 TENB,Services-Prepackaged Software,"Tenable Holdings, Inc."
 TER,Instruments For Meas & Testing of  Electricity & Elec Signals,"TERADYNE, INC"
 TEX,"Industrial Trucks, Tractors, Trailors & Stackers",TEREX CORP
-TFPM,Mineral Royalty Traders,Triple Flag Precious Metals Corp.
 TGB,Gold and Silver Ores,Trekor Metals Ltd
 TGLS,Flat Glass,Tecnoglass Holdings Inc.
 TGTX,Pharmaceutical Preparations,"TG THERAPEUTICS, INC."
@@ -1636,7 +1623,6 @@ TNDM,Surgical & Medical Instruments & Apparatus,TANDEM DIABETES CARE INC
 TNET,"Services-Business Services, NEC","TRINET GROUP, INC."
 TNGX,Pharmaceutical Preparations,"Tango Therapeutics, Inc."
 TNK,Water Transportation,TEEKAY TANKERS LTD.
-TNMG,Services-Advertising,TNL Mediagene
 TNXP,Pharmaceutical Preparations,Tonix Pharmaceuticals Holding Corp.
 TOP,"Security & Commodity Brokers, Dealers, Exchanges & Services",TOP Financial Group Ltd
 TOST,Services-Computer Processing & Data Preparation,"Toast, Inc."
@@ -1654,7 +1640,6 @@ TRIP,"Services-Computer Programming, Data Processing, Etc.","TripAdvisor, Inc."
 TRLV,Medicinal Chemicals & Botanical Products,Trulieve Cannabis Corp.
 TRMB,"Measuring & Controlling Devices, NEC",TRIMBLE INC.
 TRMD,Deep Sea Foreign Transportation of  Freight,TORM plc
-TRN,Railroad Equipment,TRINITY INDUSTRIES INC
 TRNS,Instruments For Meas & Testing of  Electricity & Elec Signals,TRANSCAT INC
 TROX,Industrial Inorganic Chemicals,Tronox Holdings plc
 TRTX,Real Estate Investment Trusts,"TPG RE Finance Trust, Inc."
@@ -1675,7 +1660,6 @@ TTEK,Services-Engineering Services,TETRA TECH INC
 TTI,Crude Petroleum & Natural Gas,TETRA TECHNOLOGIES INC
 TTMI,Printed Circuit Boards,TTM TECHNOLOGIES INC
 TTWO,Services-Prepackaged Software,TAKE TWO INTERACTIVE SOFTWARE INC
-TU,Radiotelephone Communications,TELUS CORP
 TVTX,Pharmaceutical Preparations,"Travere Therapeutics, Inc."
 TWFG,"Insurance Agents, Brokers & Service","TWFG, Inc."
 TWI,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",TITAN INTERNATIONAL INC
@@ -1703,6 +1687,7 @@ ULH,Trucking (No Local),"UNIVERSAL LOGISTICS HOLDINGS, INC."
 ULS,Services-Testing Laboratories,UL Solutions Inc.
 UMAC,Radio & Tv Broadcasting & Communications Equipment,"Unusual Machines, Inc."
 UMC,Semiconductors & Related Devices,UNITED MICROELECTRONICS CORP
+UNFI,"Wholesale-Groceries, General Line",UNITED NATURAL FOODS INC
 UNIT,Telephone Communications (No Radiotelephone),Uniti Group Inc.
 UPB,Pharmaceutical Preparations,"Upstream Bio, Inc."
 UPBD,"Services-Equipment Rental & Leasing, NEC","UPBOUND GROUP, INC."
@@ -1716,6 +1701,7 @@ USAS,Metal Mining,Americas Gold & Silver Corp
 USAU,Metal Mining,U.S. GOLD CORP.
 USDE,Finance Services,StableCoinX Inc.
 USNA,Medicinal Chemicals & Botanical Products,USANA HEALTH SCIENCES INC
+UTHR,Pharmaceutical Preparations,UNITED THERAPEUTICS Corp
 UTI,Services-Educational Services,UNIVERSAL TECHNICAL INSTITUTE INC
 UUUU,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),ENERGY FUELS INC
 UWMC,Mortgage Bankers & Loan Correspondents,UWM Holdings Corp
@@ -1794,6 +1780,7 @@ WFRD,Oil & Gas Field Machinery & Equipment,Weatherford International Corp
 WGO,Motor Homes,WINNEBAGO INDUSTRIES INC
 WGS,Services-Health Services,GeneDx Holdings Corp.
 WHD,Oil & Gas Field Machinery & Equipment,"Cactus, Inc."
+WHLR,Real Estate Investment Trusts,"Wheeler Real Estate Investment Trust, Inc."
 WHR,Household Appliances,WHIRLPOOL CORP /DE/
 WING,Retail-Eating  Places,Wingstop Inc.
 WIX,"Services-Computer Programming, Data Processing, Etc.",Wix.com Ltd.
@@ -1837,7 +1824,9 @@ XPER,Services-Prepackaged Software,Xperi Inc.
 XPOF,Services-Miscellaneous Amusement & Recreation,"Xponential Fitness, Inc."
 XPRO,"Oil & Gas Field Services, NEC",Expro Ltd
 XRAY,Dental Equipment & Supplies,DENTSPLY SIRONA Inc.
+XRN,Real Estate Investment Trusts,Chiron Real Estate Inc.
 XRPN,Commodity Contracts Brokers & Dealers,Evernorth Holdings Inc.
+XTND,Guided Missiles & Space Vehicles & Parts,"Xtend AI Robotics, Inc."
 XXI,Finance Services,"Twenty One Capital, Inc."
 XZO,Services-Prepackaged Software,"Exzeo Group, Inc."
 YARW,Pharmaceutical Preparations,"Yarrow Bioscience, Inc."
@@ -1860,4 +1849,3 @@ ZNTL,Pharmaceutical Preparations,"Zentalis Pharmaceuticals, Inc."
 ZS,Services-Computer Programming Services,"Zscaler, Inc."
 ZVRA,Pharmaceutical Preparations,"ZEVRA THERAPEUTICS, INC."
 ZYME,Pharmaceutical Preparations,Zymeworks Inc.
-ZYN,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),PTL Ltd
