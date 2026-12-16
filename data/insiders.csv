@@ -1,6 +1,4 @@
 ticker,date,owner,role,title,code,shares,price,value,shares_after
-AAOI,2026-06-17,Chang Hung-Lun (Fred),officer,*** See Remarks,S,40329.0,170.6,6880127.4,286124.0
-AAOI,2026-06-18,Yeh Shu-Hua (Joshua),officer,*** See Remarks,S,6000.0,171.89,1031340.0,394207.0
 AAOI,2026-07-10,Murry Stefan J.,officer,Chief Financial Officer,S,4000.0,122.09,488360.0,380576.0
 AAOI,2026-07-21,Yeh Shu-Hua (Joshua),officer,*** See Remarks,S,1285.0,120.02,154225.7,392922.0
 AAOI,2026-08-04,Yeh Shu-Hua (Joshua),officer,*** See Remarks,S,4715.0,126.5,596447.5,383498.0
@@ -34,6 +32,7 @@ ABEO,2026-09-29,O'Malley Brendan M.,officer,"SVP, Chief Legal Officer",S,6727.0,
 ABEO,2026-09-29,Vasanthavada Madhav,officer,Chief Commercial Officer,S,4902.0,5.1556,25272.75,285721.0
 ABEO,2026-11-13,Charles Faith L.,director,,P,15000.0,2.2899,34348.5,191407.0
 ABEO,2026-12-01,Alland Leila,director,,S,23332.0,2.8642,66827.51,139282.0
+ABG,2026-07-29,Milstein Jed,officer,SVP & CHRO,S,948.0,250.2751,237260.79,11259.0
 ABSI,2026-06-30,Szela Mary T,director,,P,12900.0,11.54,148866.0,21300.0
 ABTC,2026-08-05,Mateen Justin,director,,P,144543.0,6.3964,924554.85,329859.0
 ABTC,2026-08-06,Mateen Justin,director,,P,162438.0,6.1873,1005052.64,492297.0
@@ -358,8 +357,6 @@ AGIO,2026-10-26,Gheuens Sarah,officer,Chief Medical Officer,S,7866.0,37.69,29646
 AGL,2026-11-27,Zamore Denise,officer,Chief Legal Officer,S,1213.0,90.0,109170.0,64862.0
 AGNT,2026-09-03,Gratitude 2022 Trust U/A/D 8/26/22,10% owner,,S,8693290.0,3.68,31991307.2,18037824.0
 AGRO,2026-11-12,Deprati Christian Ferdinando Emilio,director,,P,3000.0,7.9543,23862.9,11775.0
-AGX,2026-06-17,Baugher Joshua Scott,officer,Chief Financial Officer,S,455.0,732.83,333437.65,1784.0
-AGX,2026-06-17,Baugher Joshua Scott,officer,Chief Financial Officer,S,305.0,734.0,223870.0,1479.0
 AGX,2026-06-18,Griffin William F Jr,director,,S,30000.0,725.85,21775500.0,60976.0
 AGX,2026-06-22,Griffin William F Jr,director,,S,20000.0,760.43,15208600.0,40976.0
 AGX,2026-07-31,Jeffrey John Ronald Jr.,director,,S,5716.0,579.64,3313222.24,2533.0
@@ -397,6 +394,8 @@ AI,2026-10-13,SIEBEL THOMAS M,"director, officer, 10% owner",CEO and Chairman of
 AI,2026-11-10,SIEBEL THOMAS M,"director, officer, 10% owner",CEO and Chairman of the Board,S,328742.0,11.76,3866005.92,722362.0
 AI,2026-11-11,SIEBEL THOMAS M,"director, officer, 10% owner",CEO and Chairman of the Board,S,97913.0,12.14,1188663.82,722362.0
 AI,2026-12-02,SIEBEL THOMAS M,"director, officer, 10% owner",CEO and Chairman of the Board,S,17150.0,10.71,183676.5,737950.0
+AI,2026-12-14,SIEBEL THOMAS M,"director, officer, 10% owner",CEO and Chairman of the Board,S,151000.0,4.82,727820.0,616129.0
+AI,2026-12-15,SIEBEL THOMAS M,"director, officer, 10% owner",CEO and Chairman of the Board,S,418122.0,4.48,1873186.56,481575.0
 AIP,2026-07-01,Alpern Paul L,officer,VP and General Counsel,S,2096.0,44.0182,92262.15,84788.0
 AIP,2026-07-01,Alpern Paul L,officer,VP and General Counsel,S,983.0,45.0793,44312.95,83805.0
 AIP,2026-07-01,Alpern Paul L,officer,VP and General Counsel,S,2521.0,46.2265,116537.01,81284.0
@@ -506,7 +505,6 @@ AIP,2026-11-27,Moll Laurent R,officer,Chief Operating Officer,S,2300.0,17.2508,3
 AIP,2026-11-27,Moll Laurent R,officer,Chief Operating Officer,S,700.0,17.8229,12476.03,191863.0
 AIRJ,2026-10-15,JORE MATTHEW B,"director, officer, 10% owner",Chief Executive Officer,S,50000.0,3.0633,153165.0,7698020.0
 AIRJ,2026-11-18,Murphy Thomas Edward,director,,P,28400.0,1.767,50182.8,85837.0
-AKAM,2026-06-18,Blumofe Robert,officer,Chief Technology Officer,S,243.0,129.41,31446.63,31006.0
 AKAM,2026-07-15,Joseph Paul C,officer,EVP - Global Sales,S,3100.0,126.77,392987.0,31572.0
 AKAM,2026-09-15,Joseph Paul C,officer,EVP - Global Sales,S,3100.0,105.63,327453.0,28472.0
 AKAM,2026-09-25,Sundaram Mani,officer,EVP and GM Security,S,7022.0,125.62,882103.64,14625.0
@@ -796,7 +794,6 @@ ALGM,2026-11-16,Kent Ian,officer,"SVP, Global Operations",S,1356.0,28.65,38849.4
 ALGT,2026-11-06,Pollard Charles W.,director,,S,10000.0,93.04,930400.0,16000.0
 ALGT,2026-11-09,Marvin Linda A,director,,S,2000.0,97.1651,194330.2,16000.0
 ALGT,2026-11-12,Anderson Gregory Clark,"director, officer",CEO,S,2640.0,92.92,245308.8,118209.0
-ALHC,2026-06-18,KONOWIECKI JOSEPH S,"director, officer","EVP, Corporate Affairs",S,25000.0,22.0,550000.0,1153816.0
 ALHC,2026-06-26,KONOWIECKI JOSEPH S,"director, officer","EVP, Corporate Affairs",S,25000.0,23.0,575000.0,1128816.0
 ALHC,2026-07-01,KONOWIECKI JOSEPH S,"director, officer","EVP, Corporate Affairs",S,25000.0,24.0,600000.0,1103816.0
 ALHC,2026-07-10,KAO JOHN E,"director, officer",Chief Executive Officer,S,279644.0,19.8122,5540362.86,1107122.0
@@ -1061,11 +1058,6 @@ AMAT,2026-06-30,DICKERSON GARY E,"director, officer",President and CEO,S,30.0,73
 AMAT,2026-08-25,Hill Brice,officer,"SVP, CFO",S,7500.0,479.2501,3594375.75,128613.0
 AMAT,2026-09-08,BRUNER JUDY,director,,S,1000.0,465.0,465000.0,25544.0
 AMAT,2026-10-02,Sanders Adam,officer,Corp. Controller & CAO,S,725.0,544.562,394807.45,3181.0
-AMBA,2026-06-17,Young John Alexander,officer,CFO,S,3186.0,67.87,216233.82,114437.0
-AMBA,2026-06-17,Young John Alexander,officer,CFO,S,1847.0,66.98,123712.06,112590.0
-AMBA,2026-06-17,Lee Chan W,officer,Chief Operations Officer,S,2951.0,67.87,200284.37,157098.0
-AMBA,2026-06-17,Ju Chi-Hong,officer,"Senior VP, Systems & GM",S,2017.0,67.87,136893.79,165924.0
-AMBA,2026-06-17,Wang Feng-Ming,"director, officer",CEO,S,6204.0,67.87,421065.48,799857.0
 AMBA,2026-06-26,PAISLEY CHRISTOPHER B,director,,S,250.0,62.01,15502.5,41029.0
 AMBA,2026-07-01,Ju Chi-Hong,officer,"Senior VP, Systems & GM",S,10000.0,88.84,888400.0,155924.0
 AMBA,2026-07-01,Wang Feng-Ming,"director, officer",CEO,S,16250.0,90.08,1463800.0,773607.0
@@ -1271,6 +1263,7 @@ AMD,2026-11-16,Norrod Forrest Eugene,officer,EVP & GM DSG,S,5974.0,507.0,3028818
 AMD,2026-11-16,Norrod Forrest Eugene,officer,EVP & GM DSG,S,842.0,507.5,427315.0,343767.0
 AMD,2026-11-16,Norrod Forrest Eugene,officer,EVP & GM DSG,S,80.0,508.2,40656.0,343687.0
 AMD,2026-11-17,Hahn Ava,officer,"SVP, GC & Corporate Secretary",S,34.0,511.0,17374.0,26723.0
+AMD,2026-12-11,GRASBY PAUL DARREN,officer,EVP & CSO,S,7500.0,422.79,3170925.0,110470.0
 AMKR,2026-08-05,Rutten Guillaume Marie Jean,director,,S,25000.0,55.35,1383750.0,486732.0
 AMKR,2026-08-06,Rutten Guillaume Marie Jean,director,,S,25000.0,54.5,1362500.0,461732.0
 AMKR,2026-08-07,ALEXANDER DOUGLAS A,director,,S,5000.0,55.81,279050.0,29109.0
@@ -1405,18 +1398,6 @@ AMWL,2026-12-01,HIRSCHHORN MARK,officer,Chief Financial Officer,S,14099.0,10.87,
 AMWL,2026-12-01,Gotlib Phyllis,officer,"President, International",S,3573.0,10.87,38838.51,138931.0
 AMWL,2026-12-01,McNeice Paul Francis,officer,Chief Accounting Officer,S,112.0,10.87,1217.44,8974.0
 ANDG,2026-07-07,Durable Capital Partners LP,10% owner,,S,336736.0,40.01,13472807.36,1333749.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,7168.0,193.6132,1387819.42,180835880.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,29271.0,194.5232,5693888.59,180806609.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,32836.0,195.4723,6418528.44,180773773.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,20418.0,196.2902,4007853.3,180753355.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,17947.0,197.5058,3544636.59,180735408.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,26435.0,198.331,5242879.98,180708973.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,38920.0,199.5811,7767696.41,180670053.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,58043.0,200.3797,11630638.93,180612010.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,16239.0,201.3352,3269482.31,180595771.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,15701.0,202.3952,3177807.04,180580070.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,25096.0,203.5602,5108546.78,180554974.0
-ANET,2026-09-17,BECHTOLSHEIM ANDREAS,10% owner,,S,11926.0,204.3062,2436555.74,180543048.0
 ANET,2026-09-21,Duda Kenneth,"director, officer",President and CTO,S,1480.0,201.7,298516.0,28829.0
 ANET,2026-09-21,Duda Kenneth,"director, officer",President and CTO,S,7420.0,202.6575,1503718.65,21409.0
 ANET,2026-09-21,Duda Kenneth,"director, officer",President and CTO,S,2700.0,203.4866,549413.82,18709.0
@@ -1634,23 +1615,11 @@ ANET,2026-12-03,BECHTOLSHEIM ANDREAS,10% owner,,S,31688.0,200.9606,6368039.49,17
 ANET,2026-12-03,BECHTOLSHEIM ANDREAS,10% owner,,S,23214.0,201.9957,4689128.18,179174979.0
 ANET,2026-12-03,BECHTOLSHEIM ANDREAS,10% owner,,S,11457.0,202.8287,2323808.42,179163522.0
 ANET,2026-12-03,BECHTOLSHEIM ANDREAS,10% owner,,S,8366.0,203.8565,1705463.48,179155156.0
+ANET,2026-12-11,Nightingale Todd,officer,President and COO,S,1000.0,187.33,187330.0,83004.0
 ANF,2026-07-16,Lipesky Scott D.,officer,EVP and COO,S,10000.0,100.0,1000000.0,182534.0
 ANF,2026-07-28,Lipesky Scott D.,officer,EVP and COO,S,10000.0,105.0,1050000.0,172534.0
 ANF,2026-08-04,Lipesky Scott D.,officer,EVP and COO,S,10000.0,110.0,1100000.0,162534.0
 ANF,2026-08-10,Lipesky Scott D.,officer,EVP and COO,S,10000.0,115.0,1150000.0,152534.0
-ANF,2026-08-28,Rust Jay,officer,"EVP, Chief HR Officer",S,5000.0,147.5,737500.0,15651.0
-ANF,2026-08-28,Robinson Kenneth B.,director,,S,800.0,149.69,119752.0,7169.0
-ANF,2026-08-28,Lipesky Scott D.,officer,EVP and COO,S,5000.0,149.0,745000.0,147534.0
-ANF,2026-08-28,HENCHEL GREGORY J,officer,"EVP, Chief Legal Off & Secy",S,30000.0,146.65,4399500.0,33681.0
-ANF,2026-09-04,Lipesky Scott D.,officer,EVP and COO,S,2000.0,146.82,293640.0,145534.0
-ANF,2026-11-27,TRAVIS NIGEL,director,,S,2862.0,184.95,529326.9,21593.0
-ANF,2026-11-27,Nunez Arturo,director,,S,780.0,174.89,136414.2,2089.0
-ANF,2026-11-27,Lipesky Scott D.,officer,EVP and COO,S,10000.0,181.76,1817600.0,135534.0
-ANF,2026-11-27,Frericks Joseph,officer,"GVP, Corporate Controller",S,1600.0,184.67,295472.0,7655.0
-ANF,2026-11-27,Desai Samir,officer,EVP;Chief Digital&Tech Officer,S,20276.0,180.0,3649680.0,79349.0
-ANF,2026-11-27,Ball Robert J.,officer,"EVP, CFO",S,3000.0,182.0,546000.0,8217.0
-ANF,2026-11-30,Nunez Arturo,director,,S,500.0,184.39,92195.0,1589.0
-ANF,2026-12-03,McCluskey Helen,director,,S,6736.0,182.96,1232418.56,30103.0
 ANGX,2026-08-12,Sarowitz Steven I,director,,P,246153.0,3.7063,912316.86,575641.0
 ANGX,2026-08-13,Harmon Jeffrey,officer,Chief Content Officer,P,178700.0,4.0828,729596.36,205024.0
 ANGX,2026-08-13,Sarowitz Steven I,director,,P,107662.0,4.1173,443276.75,683303.0
@@ -1749,33 +1718,8 @@ APLD,2026-11-27,Zhang Jason Gechen,officer,President,P,75000.0,12.91,968250.0,29
 APLD,2026-11-30,MILLER DOUGLAS S,director,,P,20000.0,13.79,275800.0,219309.0
 APMD,2026-08-03,Morningside Venture Investments Ltd,10% owner,,P,312500.0,16.0,5000000.0,7152713.0
 APMD,2026-08-03,SEKHRI PAUL J,director,,P,12500.0,16.0,200000.0,12500.0
-APP,2026-06-16,Vivas Eduardo,director,,S,153.0,494.84,75710.52,6948844.25
-APP,2026-06-16,Vivas Eduardo,director,,S,3754.0,495.49,1860069.46,6945090.25
-APP,2026-06-16,Vivas Eduardo,director,,S,4695.0,496.49,2331020.55,6940395.25
-APP,2026-06-16,Vivas Eduardo,director,,S,13628.0,497.5,6779930.0,6926767.25
-APP,2026-06-16,Vivas Eduardo,director,,S,19421.0,498.52,9681756.92,6907346.25
-APP,2026-06-16,Vivas Eduardo,director,,S,17871.0,499.46,8925849.66,6889475.25
-APP,2026-06-16,Vivas Eduardo,director,,S,4869.0,500.39,2436398.91,6884606.25
-APP,2026-06-16,Vivas Eduardo,director,,S,5895.0,501.43,2955929.85,6878711.25
-APP,2026-06-16,Vivas Eduardo,director,,S,6991.0,502.61,3513746.51,6871720.25
-APP,2026-06-16,Vivas Eduardo,director,,S,11122.0,503.5,5599927.0,6860598.25
-APP,2026-06-16,Vivas Eduardo,director,,S,9693.0,504.42,4889343.06,6850905.25
-APP,2026-06-16,Vivas Eduardo,director,,S,9319.0,505.46,4710381.74,6841586.25
-APP,2026-06-16,Vivas Eduardo,director,,S,8198.0,506.45,4151877.1,6833388.25
-APP,2026-06-16,Vivas Eduardo,director,,S,4222.0,507.43,2142369.46,6829166.25
-APP,2026-06-16,Vivas Eduardo,director,,S,2156.0,508.5,1096326.0,6827010.25
-APP,2026-06-16,Vivas Eduardo,director,,S,6523.0,509.54,3323729.42,6820487.25
-APP,2026-06-16,Vivas Eduardo,director,,S,6456.0,510.43,3295336.08,6814031.25
-APP,2026-06-16,Vivas Eduardo,director,,S,6177.0,511.59,3160091.43,6807854.25
-APP,2026-06-16,Vivas Eduardo,director,,S,10683.0,512.54,5475464.82,6797171.25
-APP,2026-06-16,Vivas Eduardo,director,,S,5260.0,513.39,2700431.4,6791911.25
-APP,2026-06-16,Vivas Eduardo,director,,S,5311.0,514.35,2731712.85,6786600.25
-APP,2026-06-16,Vivas Eduardo,director,,S,408.0,515.14,210177.12,6786192.25
-APP,2026-06-16,Vivas Eduardo,director,,S,100.0,516.81,51681.0,6786092.25
-APP,2026-06-16,Vivas Eduardo,director,,S,70.0,517.6,36232.0,6786022.25
-APP,2026-06-16,Vivas Eduardo,director,,S,547.0,518.22,283466.34,6785475.25
-APP,2026-06-16,Vivas Eduardo,director,,S,40.0,519.5,20780.0,6785435.25
-APP,2026-06-16,Vivas Eduardo,director,,S,348.0,520.3,181064.4,6785087.25
+APOG,2026-10-27,Christian Matthew Sean,officer,"President, Architectural Serv",S,1200.0,44.94,53928.0,36381.0
+APOG,2026-11-04,Alvord Christina M,director,,P,52.0,46.47,2416.44,9165.0
 APP,2026-07-06,WEBB MAYNARD G JR,director,,S,380.0,516.25,196175.0,123140.0
 APP,2026-07-06,WEBB MAYNARD G JR,director,,S,202.0,517.19,104472.38,122938.0
 APP,2026-07-06,WEBB MAYNARD G JR,director,,S,182.0,518.63,94390.66,122756.0
@@ -2198,6 +2142,7 @@ ARDT,2026-11-19,CHAI TRUST CO LLC,10% owner,,S,7136719.0,13.7025,97790892.1,7010
 ARDT,2026-11-25,CHAI TRUST CO LLC,10% owner,,S,1070508.0,13.7025,14668635.87,69039272.0
 ARDX,2026-06-18,Williams Laura A,officer,Chief Patient Officer,S,81898.0,5.989,490487.12,378195.0
 ARDX,2026-07-15,RAAB MICHAEL,"director, officer",President & CEO,S,41668.0,5.062,210923.42,1678366.0
+ARDX,2026-08-21,Hohenleitner Susan,officer,Chief Financial Officer,S,1558.0,3.8569,6009.05,227520.0
 ARDX,2026-08-21,Reilly Joseph James,officer,See Remarks,S,2872.0,3.8569,11077.02,146964.0
 ARDX,2026-08-21,Reilly Joseph James,officer,See Remarks,S,1110.0,3.8569,4281.16,145854.0
 ARDX,2026-08-21,Bishop John E,officer,See Remarks,S,17281.0,3.8569,66651.09,319564.0
@@ -2326,7 +2271,6 @@ ARTV,2026-11-17,Horan Christopher,officer,Chief Tech Operations Officer,S,20546.
 ARTV,2026-11-17,Bush Jennifer,officer,"COO, CLO, Compliance Officer",S,19217.0,3.9119,75174.98,338503.0
 ARTV,2026-11-17,Banerjee Subhashis,officer,Chief Medical Officer,S,4037.0,3.9119,15792.34,164701.0
 ARTV,2026-11-17,Aslan Fred,"director, officer",Chief Executive Officer,S,119771.0,3.9119,468532.17,1337657.0
-ARVN,2026-06-17,Cacace Angela M,officer,Chief Scientific Officer,S,2576.0,7.595,19564.72,180390.0
 ARVN,2026-06-24,Saik Andrew,officer,Chief Financial Officer,S,5696.0,8.159,46473.66,187432.0
 ARVN,2026-11-09,Loomis David K,officer,"VP, Chief Accounting Officer",S,232.0,6.3594,1475.38,39961.0
 ARWR,2026-08-18,OLUKOTUN ADEOYE Y,director,,S,2000.0,86.96,173920.0,31600.0
@@ -2368,7 +2312,6 @@ ASAN,2026-09-30,Colendich Katie Marie,officer,"GC, Corporate Secretary",S,6318.0
 ASAN,2026-10-09,Rogers Daniel Mark,"director, officer",Chief Executive Officer,S,18021.0,10.0383,180900.2,1456698.0
 ASAN,2026-10-22,Rogers Daniel Mark,"director, officer",Chief Executive Officer,S,19676.0,11.5164,226596.69,1437022.0
 ASC,2026-11-16,Tikka Kirsi,director,,S,15000.0,19.0,285000.0,28945.0
-ASMB,2026-06-17,Bjorkquist Jeanette M,officer,PFO and PAO,S,29.0,23.25,674.25,14560.0
 ASMB,2026-11-02,Bjorkquist Jeanette M,officer,PFO and PAO,S,718.0,19.6077,14078.33,17682.0
 ASMB,2026-11-02,Bjorkquist Jeanette M,officer,PFO and PAO,S,9.0,20.348,183.13,17673.0
 ASMB,2026-11-02,White Nicole S,officer,Chief Manufacturing Officer,S,2564.0,19.6077,50274.14,59286.0
@@ -2447,7 +2390,7 @@ ATEC,2026-12-08,Sponsel David,officer,"EVP, SALES",S,20380.0,7.03,143271.4,48519
 ATEN,2026-08-11,Weber Robert Scott,officer,General Counsel,S,14086.0,27.86,392435.96,50586.0
 ATEN,2026-08-25,Wolf Dana Elizabeth,director,,S,2652.0,25.65,68023.8,57409.0
 ATEN,2026-11-23,Wolf Dana Elizabeth,director,,S,2652.0,32.14,85235.28,54757.0
-ATEX,2026-06-17,Marquez Elena,officer,Chief Financial Officer,S,4291.0,79.5,341134.5,18387.0
+ATEN,2026-12-14,Weber Robert Scott,officer,General Counsel,S,898.0,37.87,34007.26,48761.0
 ATEX,2026-06-18,Kuhn Thomas R.,director,,S,1654.0,79.52,131526.08,17731.0
 ATEX,2026-06-18,Lang Scott A.,"director, officer",President and CEO,S,170.0,80.25,13642.5,76527.0
 ATEX,2026-08-14,Heard William,director,,S,46400.0,90.1098,4181094.72,1670338.0
@@ -2552,6 +2495,7 @@ ATRC,2026-11-30,Dahlquist Karl S.,officer,Chief Legal Officer,S,5964.0,55.32,329
 ATRC,2026-12-02,Doraiswamy Vinayak,officer,Chief Scientific Officer,S,6000.0,54.79,328740.0,80511.0
 ATRC,2026-12-04,Doraiswamy Vinayak,officer,Chief Scientific Officer,S,6000.0,66.0,396000.0,74511.0
 ATRC,2026-12-07,Noznesky Justin J,officer,Chief Mktg & Strategy Officer,S,17032.0,60.21,1025496.72,83187.0
+ATRC,2026-12-11,Telman Deborah H,director,,S,5800.0,60.0,348000.0,22528.0
 ATTO,2026-08-05,WALSH COLIN,director,,P,85000.0,21.0,1785000.0,85000.0
 ATTO,2026-08-05,WALSH COLIN,director,,S,988.0,22.03,21765.64,84012.0
 ATTO,2026-08-05,WALSH COLIN,director,,S,447.0,21.87,9775.89,83565.0
@@ -2691,32 +2635,6 @@ AVAV,2026-09-15,Shackley Brian Charles,officer,"SVP, Chief Accounting Officer",S
 AVAV,2026-09-15,PAGE STEPHEN F,director,,S,250.0,152.27,38067.5,48253.0
 AVEX,2026-11-18,Morrison Christine M.,officer,Chief Legal Officer,P,7737.0,13.23,102360.51,35941.0
 AVEX,2026-11-23,Wells Charles Roger IV,"director, officer",Chief Executive Officer,P,10614.0,11.77,124926.78,104614.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,192.0,377.1,72403.2,277949.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,372.0,378.585,140833.62,277577.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,776.0,379.427,294435.35,276801.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,457.0,380.401,173843.26,276344.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,368.0,381.317,140324.66,275976.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,273.0,382.803,104505.22,275703.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,202.0,383.754,77518.31,275501.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,171.0,386.15,66031.65,275330.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,300.0,388.026,116407.8,275030.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,104.0,388.75,40430.0,274926.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,40.0,389.67,15586.8,274886.0
-AVGO,2026-06-16,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,72.0,390.906,28145.23,274814.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,76.0,383.996,29183.7,274738.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,29.0,385.163,11169.73,274709.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,220.0,386.149,84952.78,274489.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,110.0,388.956,42785.16,274379.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,242.0,390.586,94521.81,274137.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,274.0,391.734,107335.12,273863.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,408.0,393.044,160361.95,273455.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,368.0,394.093,145026.22,273087.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,643.0,395.37,254222.91,272444.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,695.0,396.236,275384.02,271749.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,797.0,397.228,316590.72,270952.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,570.0,398.25,227002.5,270382.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,357.0,399.179,142506.9,270025.0
-AVGO,2026-06-17,Brazeal Mark David,officer,Chief Legal & Corp Affairs Ofc,S,36.0,400.29,14410.44,269989.0
 AVGO,2026-06-24,SAMUELI HENRY,director,,S,23253.0,377.61,8780565.33,36901123.0
 AVGO,2026-06-24,SAMUELI HENRY,director,,S,33346.0,378.51,12621794.46,36867777.0
 AVGO,2026-06-24,SAMUELI HENRY,director,,S,30911.0,379.76,11738761.36,36836866.0
@@ -2975,9 +2893,30 @@ AXSM,2026-07-01,TABUTEAU HERRIOT,"director, officer, 10% owner",Chief Executive 
 AXSM,2026-08-05,TABUTEAU HERRIOT,"director, officer, 10% owner",Chief Executive Officer,S,45004.0,212.01,9541298.04,7229.0
 AXSM,2026-08-06,TABUTEAU HERRIOT,"director, officer, 10% owner",Chief Executive Officer,S,4660.0,213.95,997007.0,7229.0
 AXSM,2026-09-03,Jacobson Mark L.,officer,Chief Operating Officer,S,10000.0,208.65,2086500.0,0.0
+AXTI,2025-11-10,YOUNG MORRIS S,"director, officer",CEO,S,10000.0,10.0,100000.0,203794.0
+AXTI,2025-11-20,YOUNG MORRIS S,"director, officer",CEO,S,10000.0,11.0,110000.0,193794.0
+AXTI,2025-12-10,YOUNG MORRIS S,"director, officer",CEO,S,10000.0,15.0,150000.0,183794.0
+AXTI,2025-12-10,YOUNG MORRIS S,"director, officer",CEO,S,1300.0,15.0,19500.0,1700.0
+AXTI,2025-12-10,YOUNG MORRIS S,"director, officer",CEO,S,1300.0,15.0118,19515.34,1300.0
+AXTI,2025-12-10,YOUNG MORRIS S,"director, officer",CEO,S,1300.0,15.0,19500.0,1300.0
+AXTI,2025-12-10,YOUNG MORRIS S,"director, officer",CEO,S,1300.0,14.99,19487.0,1300.0
+AXTI,2026-01-06,YOUNG MORRIS S,"director, officer",CEO,S,10000.0,20.0976,200976.0,173794.0
+AXTI,2026-03-02,YOUNG MORRIS S,"director, officer",CEO,S,60000.0,42.4969,2549814.0,113794.0
+AXTI,2026-03-02,YOUNG MORRIS S,"director, officer",CEO,S,1700.0,40.785,69334.5,0.0
+AXTI,2026-03-02,YOUNG MORRIS S,"director, officer",CEO,S,1300.0,40.89,53157.0,0.0
+AXTI,2026-03-02,YOUNG MORRIS S,"director, officer",CEO,S,1300.0,40.8101,53053.13,0.0
+AXTI,2026-03-02,YOUNG MORRIS S,"director, officer",CEO,S,1300.0,40.9216,53198.08,0.0
+AXTI,2026-03-06,YOUNG MORRIS S,"director, officer",CEO,S,34770.0,39.6003,1376902.43,79024.0
+AXTI,2026-03-09,YOUNG MORRIS S,"director, officer",CEO,S,40000.0,36.2837,1451348.0,39024.0
+AXTI,2026-03-09,YOUNG MORRIS S,"director, officer",CEO,S,945.0,36.425,34421.62,0.0
+AXTI,2026-03-09,YOUNG MORRIS S,"director, officer",CEO,S,945.0,36.4905,34483.52,0.0
+AXTI,2026-03-09,YOUNG MORRIS S,"director, officer",CEO,S,945.0,36.45,34445.25,0.0
+AXTI,2026-03-10,YOUNG MORRIS S,"director, officer",CEO,S,39024.0,43.4704,1696388.89,0.0
 AXTI,2026-06-10,LEBLANC LEONARD J,director,,S,500.0,89.59,44795.0,119129.0
 AXTI,2026-08-07,LEBLANC LEONARD J,director,,S,2000.0,88.315,176630.0,117129.0
 AXTI,2026-08-17,LEBLANC LEONARD J,director,,S,4000.0,96.0701,384280.4,113129.0
+AXTI,2026-12-11,CHEN JESSE,director,,S,1500.0,33.8,50700.0,48775.0
+AXTI,2026-12-15,CHEN JESSE,director,,S,2000.0,32.09,64180.0,46775.0
 AZTA,2025-05-09,Lin Lawrence Y.,officer,"EVP, CFO and Treasurer",P,1000.0,27.0,27000.0,124698.0
 AZTA,2026-07-31,Starr Ephraim,officer,"SVP, Gen Counsel & Secretary",P,335.0,24.1676,8096.15,68728.0
 BAH,2026-08-13,Metzfield Dennis,officer,"VP, PAO & Controller",S,469.0,77.92,36544.48,4989.0
@@ -3053,6 +2992,74 @@ BB,2026-10-09,Kurtz Philip S.,officer,CLO & Corp. Secretary,S,6164.0,8.45,52085.
 BB,2026-10-21,GIAMATTEO JOHN JOSEPH,"director, officer","CEO & President, Secure Comm.",S,151000.0,9.4,1419400.0,641494.0
 BB,2026-10-22,GIAMATTEO JOHN JOSEPH,"director, officer","CEO & President, Secure Comm.",S,99000.0,8.74,865260.0,542494.0
 BB,2026-11-03,Chaikof David,director,,P,5000.0,8.18,40900.0,5000.0
+BBD,2026-06-24,Neto Jose Ramos Rocha,officer,Vice President Officer,P,57.0,17.68,1007.76,84.0
+BBD,2026-07-01,Bueno Julio Cesar,officer,CLO and Executive Officer,P,110400.0,18.1,1998240.0,280153.0
+BBD,2026-07-01,Bueno Julio Cesar,officer,CLO and Executive Officer,P,41.0,18.11,742.51,280194.0
+BBD,2026-08-13,Ramalho Miranda Jose Augusto,officer,Executive Officer,S,9300.0,0.06,558.0,60.0
+BBD,2026-08-13,Ramalho Miranda Jose Augusto,officer,Executive Officer,S,60.0,0.06,3.6,0.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,15400.0,16.62,255948.0,6065384.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,17100.0,16.72,285912.0,6082484.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,21600.0,16.7,360720.0,6104084.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,26000.0,16.67,433420.0,6130084.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,31099.0,16.66,518109.34,6161183.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,34000.0,16.71,568140.0,6195183.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,36000.0,16.74,602640.0,6231183.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,38500.0,16.68,642180.0,6269683.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,40301.0,16.73,674235.73,6309984.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,40400.0,16.69,674276.0,6350384.0
+BBD,2026-08-25,Alvarez Denise Aguiar,director,,P,44600.0,16.63,741698.0,6394984.0
+BBD,2026-08-25,Ramalho Miranda Jose Augusto,officer,Executive Officer,S,6300.0,16.61,104643.0,157291.0
+BBD,2026-08-25,Ramalho Miranda Jose Augusto,officer,Executive Officer,S,77.0,16.61,1278.97,157214.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,3400.0,17.14,58276.0,6398384.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,3700.0,17.16,63492.0,6402084.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,48200.0,17.15,826630.0,6450284.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,59646.0,17.17,1024121.82,6509930.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,91700.0,17.2,1577240.0,6601630.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,172400.0,17.26,2975624.0,6774030.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,187900.0,17.21,3233759.0,6961930.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,215500.0,17.24,3715220.0,7177430.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,232000.0,17.25,4002000.0,7409430.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,289254.0,17.19,4972276.26,7698684.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,308900.0,17.22,5319258.0,8007584.0
+BBD,2026-08-31,Alvarez Denise Aguiar,director,,P,337400.0,17.23,5813402.0,8344984.0
+BBD,2026-09-01,Alvarez Rubens Aguiar,director,,P,2200.0,17.32,38104.0,1847200.0
+BBD,2026-09-01,Alvarez Rubens Aguiar,director,,P,26300.0,17.3,454990.0,1873500.0
+BBD,2026-09-01,Alvarez Rubens Aguiar,director,,P,27700.0,17.36,480872.0,1901200.0
+BBD,2026-09-01,Alvarez Rubens Aguiar,director,,P,34700.0,17.35,602045.0,1935900.0
+BBD,2026-09-01,Alvarez Rubens Aguiar,director,,P,56100.0,17.33,972213.0,1992000.0
+BBD,2026-09-01,Alvarez Rubens Aguiar,director,,P,1698000.0,17.37,29494260.0,3690000.0
+BBD,2026-09-08,Fernandes Oswaldo Tadeu,officer,Executive Officer,S,16300.0,18.41,300083.0,268805.0
+BBD,2026-09-08,Fernandes Oswaldo Tadeu,officer,Executive Officer,S,12.0,18.41,220.92,268793.0
+BBD,2026-09-08,Paris Roberto de Jesus,officer,Executive Officer,S,25000.0,18.25,456250.0,296127.0
+BBD,2026-09-10,Scarpelli Cassiano Ricardo,officer,Executive Officer,S,70000.0,18.5,1295000.0,359.505
+BBD,2026-09-10,Paris Roberto de Jesus,officer,Executive Officer,S,25000.0,18.5,462500.0,271127.0
+BBD,2026-09-18,Caffarelli Paulo Rogerio,director,,P,31266.0,17.98,562162.68,31266.0
+BBD,2026-09-18,Favarao Vinicius Urias,officer,Executive Officer,P,60492.0,17.98,1087646.16,341683.0
+BBD,2026-09-18,de Oliveira Tulio Xavier,officer,Executive Officer,P,55444.0,17.98,996883.12,856009.0
+BBD,2026-09-18,Machado Silvana Rosa,officer,Executive Officer,P,62048.0,17.98,1115623.04,235449.0
+BBD,2026-09-18,Paris Roberto de Jesus,officer,Executive Officer,P,96702.0,17.98,1738701.96,367829.0
+BBD,2026-09-18,Mantarro Renata Geiser,officer,Executive Officer,P,54760.0,17.98,984584.8,300088.0
+BBD,2026-09-18,Fernandes Oswaldo Tadeu,officer,Executive Officer,P,79782.0,17.98,1434480.36,348575.0
+BBD,2026-09-18,Tescarolo Marcos Valerio,officer,Executive Officer,P,57012.0,17.98,1025075.76,296836.0
+BBD,2026-09-18,Bueno Julio Cesar,officer,Executive Officer,P,56355.0,17.98,1013262.9,336549.0
+BBD,2026-09-18,Freiberger Fernando,officer,Executive Officer,P,49550.0,17.98,890909.0,238935.0
+BBD,2026-09-18,Ramalho Miranda Jose Augusto,officer,Executive Officer,P,63719.0,17.98,1145667.62,220933.0
+BBD,2026-09-18,Nunes Regina Helena Jorge,director,,P,31266.0,17.98,562162.68,31266.0
+BBD,2026-09-18,Marcilio Juliano Ribeiro,officer,Executive Officer,P,60779.0,17.98,1092806.42,329067.0
+BBD,2026-09-18,Alvarez Rubens Aguiar,director,,P,46874.0,17.98,842794.52,264605.0
+BBD,2026-09-18,Alvarez Denise Aguiar,director,,P,130596.0,17.98,2348116.08,6002223.0
+BBD,2026-09-18,Pavarina Denise Pauli,director,,P,46874.0,17.98,842794.52,412864.0
+BBD,2026-09-18,da Cunha Paulo Roberto Simoes,director,,P,46874.0,17.98,842794.52,264605.0
+BBD,2026-09-18,de Oliveira Andre Luis Duarte,officer,Executive Officer,P,309111.0,17.98,5557815.78,553173.0
+BBD,2026-09-18,Panico Alexandre,officer,Executive Officer,P,43620.0,17.98,784287.6,184984.0
+BBD,2026-09-18,de Souza Cintia Scovine Barcelos,officer,Executive Officer,P,60093.0,17.98,1080472.14,275197.0
+BBD,2026-09-18,Pedras Carlos Henrique Villela,officer,Executive Officer,P,55850.0,17.98,1004183.0,163646.0
+BBD,2026-09-28,Di Marcello Francesco,officer,Executive Officer,P,56800.0,17.65,1002520.0,112644.0
+BBD,2026-09-28,Di Marcello Francesco,officer,Executive Officer,P,50.0,17.66,883.0,112694.0
+BBD,2026-09-29,Di Marcello Francesco,officer,Executive Officer,P,10.0,17.56,175.6,112704.0
+BBD,2026-09-29,Di Marcello Francesco,officer,Executive Officer,P,300.0,17.55,5265.0,113004.0
+BBD,2026-11-26,de Minas Mauricio Machado,director,,S,85000.0,15.2,1292000.0,330540.0
+BBD,2026-11-26,de Souza Cintia Scovine Barcelos,officer,Executive Officer,S,39500.0,15.26,602770.0,235697.0
 BBNX,2026-06-24,Hopman Mark,officer,Chief Commercial Officer,S,1258.0,15.0083,18880.44,129354.0
 BBNX,2026-06-24,Jones Christy,director,,S,1406.0,15.0,21090.0,25994.0
 BBNX,2026-06-26,Feider Stephen,officer,Chief Financial Officer,S,5104.0,17.0467,87006.36,165931.0
@@ -3083,6 +3090,7 @@ BBNX,2026-12-02,Mensinger Mike,officer,Chief Product Officer,S,4376.0,15.7647,68
 BBNX,2026-12-02,Feider Stephen,officer,Chief Financial Officer,S,6676.0,15.7647,105245.14,152702.0
 BBNX,2026-12-02,Saint Sean,"director, officer",President & CEO,S,16869.0,15.7647,265934.72,381560.0
 BBNX,2026-12-02,Hopman Mark,officer,Chief Commercial Officer,S,5327.0,15.7647,83978.56,48816.0
+BBNX,2026-12-11,Saint Sean,"director, officer",President & CEO,S,5722.0,20.0,114440.0,375838.0
 BBOT,2026-11-13,Cobo Marc,officer,Principal Accounting Officer,S,78.0,2.37,184.86,13734.0
 BBOT,2026-11-18,Beltran Pedro,"director, officer",President and CEO,S,1870.0,1.841,3442.67,41659.0
 BBW,2026-08-24,John Sharon Price,director,,S,6818.0,40.0336,272949.08,181653.0
@@ -3389,6 +3397,7 @@ BH,2026-11-30,"BIGLARI, SARDAR","director, officer, 10% owner",Chairman and CEO,
 BH,2026-11-30,"BIGLARI, SARDAR","director, officer, 10% owner",Chairman and CEO,P,320.0,361.22,115590.4,1449378.0
 BH,2026-12-03,"BIGLARI, SARDAR","director, officer, 10% owner",Chairman and CEO,P,40.0,369.99,14799.6,1449418.0
 BH,2026-12-03,"BIGLARI, SARDAR","director, officer, 10% owner",Chairman and CEO,P,363.0,1839.86,667869.18,133254.7
+BH,2026-12-15,"BIGLARI, SARDAR","director, officer, 10% owner",Chairman and CEO,P,2000.0,1991.0,3982000.0,135254.7
 BHC,2026-08-19,Lenar Aimee J.,officer,"President, US Pharma",S,36827.0,7.03,258893.81,334853.0
 BHE,2026-08-11,De Greef-Safft Anne,director,,S,2116.0,82.26,174062.16,37136.0
 BHE,2026-08-11,De Greef-Safft Anne,director,,S,3884.0,82.02,318565.68,0.0
@@ -3417,9 +3426,6 @@ BIAF,2026-09-30,HRT FINANCIAL LP,10% owner,,P,12125.0,6.7775,82177.19,126146.0
 BIAF,2026-09-30,HRT FINANCIAL LP,10% owner,,S,20432.0,6.7638,138197.96,126146.0
 BIAF,2026-10-01,HRT FINANCIAL LP,10% owner,,P,17873.0,6.5436,116953.76,116658.0
 BIAF,2026-10-01,HRT FINANCIAL LP,10% owner,,S,41529.0,6.4466,267720.85,116658.0
-BIIB,2026-08-03,Minor Lloyd,director,,S,593.0,203.34,120580.62,3282.0
-BIIB,2026-08-04,Minor Lloyd,director,,S,593.0,200.96,119169.28,2689.0
-BIIB,2026-12-04,Keeney Adam,officer,Head of Corporate Development,S,1450.0,308.0,446600.0,4915.0
 BIOA,2026-06-29,Barton Shane,officer,Principal Accounting Officer,S,42350.0,25.2084,1067575.74,0.0
 BIOA,2026-06-30,Barton Shane,officer,Principal Accounting Officer,S,20216.0,25.1868,509176.35,0.0
 BIRK,2026-08-17,Chu James Michael,director,,S,28146226.0,39.18,1102769134.68,71270287.0
@@ -3774,7 +3780,6 @@ BRVE,2026-08-07,Murdoch Travis,"director, officer",CEO and President,P,83333.0,1
 BRVE,2026-08-07,Lubner David Charles,director,,P,55555.0,18.0,999990.0,55555.0
 BTDR,2026-08-12,Potter Michael G,officer,Chief Financial Officer,P,25000.0,9.04,226000.0,25000.0
 BTDR,2026-08-14,Basit Haris Fozan,officer,Chief Strategy Officer,P,25000.0,8.84,221000.0,35000.0
-BTDR,2026-11-18,Naas Lars Eivind Haugnes,director,,P,9000.0,3.7994,34194.6,84655.0
 BTGO,2026-06-11,Reginelli Edward,officer,CFO,S,91.0,5.1189,465.82,591604.0
 BTGO,2026-06-11,Mettler Jody,officer,Chief Operating Officer,S,79.0,5.1189,404.39,38536.0
 BTGO,2026-07-08,Reginelli Edward,officer,CFO,S,94.0,4.9737,467.53,591510.0
@@ -3808,6 +3813,8 @@ BV,2026-08-06,Cornog William L,director,,P,10000.0,11.24,112400.0,15000.0
 BV,2026-12-09,KKR Group Partnership L.P.,10% owner,,S,21533123.0,9.03,194444100.69,0.0
 BV,2026-12-09,KKR BrightView Aggregator L.P.,10% owner,,S,21533123.0,9.03,194444100.69,0.0
 BV,2026-12-10,Gottsegen Jonathan Mark,officer,"EVP, CLO & Corporate Secretary",S,40000.0,9.84,393600.0,159747.0
+BV,2026-12-15,Cornog William L,director,,P,6000.0,9.19,55140.0,76000.0
+BV,2026-12-15,Cornog William L,director,,P,3000.0,9.2,27600.0,18000.0
 BW,2026-08-12,Young Kenneth M,"director, officer",Chief Executive Officer,P,7000.0,9.65,67550.0,1709254.0
 BW,2026-08-13,Moeller Philip D,director,,P,5000.0,9.5,47500.0,240809.0
 BW,2026-11-11,Tato Joseph A,director,,P,1696.0,5.265,8929.44,209034.0
@@ -4361,6 +4368,8 @@ CDNA,2026-11-30,Novack Jeffrey Adam,officer,Secretary and General Counsel,S,2333
 CDNA,2026-12-01,Hanna John Walter JR,"director, officer",President and CEO,S,1385.0,79.5293,110148.08,643552.0
 CDNA,2026-12-01,Hanna John Walter JR,"director, officer",President and CEO,S,1560.0,80.5943,125727.11,641992.0
 CDNA,2026-12-01,Hanna John Walter JR,"director, officer",President and CEO,S,79.0,81.155,6411.24,641913.0
+CDNA,2026-12-14,Kennedy Keith,officer,CFO & COO,S,300.0,81.6652,24499.56,200944.0
+CDNA,2026-12-14,Kennedy Keith,officer,CFO & COO,S,1797.0,82.7417,148686.83,199147.0
 CDNL,2026-08-14,Lee Richard Melvin Jr.,director,,P,27000.0,36.59,987930.0,61254.0
 CDNL,2026-08-14,Lee Richard Melvin Jr.,director,,P,7000.0,37.73,264110.0,68254.0
 CDNL,2026-08-14,Rowe Michael Bruce Jr.,officer,Chief Financial Officer,P,7000.0,36.53,255710.0,7000.0
@@ -4688,6 +4697,8 @@ CHYM,2026-12-01,FRANKEL ADAM B,officer,General Counsel,S,3601.0,34.5,124234.5,34
 CHYM,2026-12-02,King Ryan A,"director, officer",Co-Founder,S,357579.0,35.0275,12525098.42,37812.0
 CHYM,2026-12-02,FRANKEL ADAM B,officer,General Counsel,S,8000.0,35.0,280000.0,342715.0
 CHYM,2026-12-04,FRANKEL ADAM B,officer,General Counsel,S,8000.0,36.0,288000.0,342715.0
+CHYM,2026-12-11,Asmerom Amine,officer,Chief Accounting Officer,S,16646.0,33.8501,563468.76,269480.0
+CHYM,2026-12-11,Asmerom Amine,officer,Chief Accounting Officer,S,15200.0,34.4261,523276.72,254280.0
 CIEN,2026-07-15,SMITH GARY B,"director, officer","President, CEO",S,2952.0,421.1036,1243097.83,251934.0
 CIEN,2026-07-15,Rothenstein David M,officer,SVP and Chief Strategy Officer,S,2500.0,420.9137,1052284.25,182731.0
 CIEN,2026-07-15,Gage Brodie,officer,SVP Global Products & Supply,S,1200.0,449.15,538980.0,39607.0
@@ -4719,14 +4730,15 @@ CIEN,2026-11-16,Graff Marc D.,officer,EVP & Chief Financial Officer,S,1240.0,265
 CIEN,2026-11-16,Rothenstein David M,officer,EVP & Chief Strategy Officer,S,2500.0,260.8915,652228.75,170381.0
 CIEN,2026-11-16,SMITH GARY B,"director, officer",President & CEO,S,2952.0,260.8443,770012.37,219551.0
 CIEN,2026-12-01,SMITH GARY B,"director, officer",President & CEO,S,2952.0,291.306,859935.31,216599.0
-CIFR,2026-05-11,Newsome James E,director,,S,3342.0,20.96,70048.32,132288.0
-CIFR,2026-06-16,Newsome James E,director,,S,3758.0,26.6,99962.8,128530.0
 CIFR,2026-06-18,GROSSMAN CARY M,director,,S,15000.0,29.43,441450.0,143829.0
 CIFR,2026-07-08,Page Tyler,"director, officer",Chief Executive Officer,S,112500.0,21.19,2383875.0,9084225.0
 CIFR,2026-07-09,Page Tyler,"director, officer",Chief Executive Officer,S,112500.0,22.68,2551500.0,8971725.0
 CING,2026-12-08,Werth Peter J.,director,,S,17340.0,5.006,86804.04,100109.0
 CING,2026-12-09,Werth Peter J.,director,,S,17340.0,4.9338,85552.09,82769.0
 CING,2026-12-10,Werth Peter J.,director,,S,17340.0,4.785,82971.9,65429.0
+CING,2026-12-11,Werth Peter J.,director,,S,17340.0,4.511,78220.74,48089.0
+CING,2026-12-14,Werth Peter J.,director,,S,17340.0,4.52,78376.8,30749.0
+CING,2026-12-15,Werth Peter J.,director,,S,11277.0,4.46,50295.42,19472.0
 CLBT,2026-07-02,Hogan Thomas E.,"director, officer",Chief Executive Officer,S,103188.0,15.7566,1625892.04,590777.0
 CLBT,2026-07-08,Barter David,officer,Chief Financial Officer,S,41734.0,16.3756,683419.29,334219.0
 CLBT,2026-08-12,Hogan Thomas E.,"director, officer",Chief Executive Officer,S,139713.0,15.3861,2149638.19,790548.0
@@ -4753,6 +4765,7 @@ CLF,2026-12-10,Koci Keith,officer,"EVP & President, CC Services",P,8900.0,11.19,
 CLF,2026-12-10,GONCALVES LOURENCO,"director, officer",Chairman and CEO,P,100000.0,11.1287,1112870.0,3115486.0
 CLF,2026-12-10,Goncalves Celso L Jr,"director, officer",President and CFO,P,100000.0,11.0404,1104040.0,284541.613
 CLFD,2026-07-01,Beranek Cheryl,"director, officer",Chief Executive Officer,S,1778.0,40.06,71226.68,492973.0
+CLFD,2026-12-14,Jones Walter Louis JR,director,,P,1900.0,26.18,49742.0,10582.0
 CLMT,2026-07-01,Sajkowski Daniel J,director,,S,4240.0,36.16,153318.4,77718.0
 CLMT,2026-09-25,Mawer Stephen P,director,,S,24555.0,0.0,0.0,348410.0
 CLMT,2026-11-18,Raymond Paul C,director,,S,10000.0,30.31,303100.0,18973.0
@@ -4760,7 +4773,6 @@ CLNE,2026-06-23,Corbus Barclay,"director, officer",PRESIDENT AND CEO,P,14000.0,1
 CLNE,2026-06-25,Scully Stephen,director,,P,25000.0,1.749,43725.0,360244.0
 CLNE,2026-08-10,Corbus Barclay,"director, officer",PRESIDENT AND CEO,P,25000.0,1.62,40500.0,1375021.0
 CLNE,2026-11-10,Littlefair Andrew J,director,,S,100000.0,1.8391,183910.0,1882832.0
-CLOV,2026-06-17,Reynoso Jamie L.,officer,"CEO,  Medicare Advantage",S,2360.0,4.78,11280.8,2841211.0
 CLOV,2026-07-01,Toy Andrew,"director, officer",Chief Executive Officer,S,313476.0,5.32,1667692.32,9609825.0
 CLOV,2026-07-06,Reynoso Jamie L.,officer,"CEO,  Medicare Advantage",S,6229.0,5.26,32764.54,2834982.0
 CLOV,2026-07-08,Reynoso Jamie L.,officer,"CEO,  Medicare Advantage",S,2384.0,4.68,11157.12,2832598.0
@@ -4918,13 +4930,14 @@ CMP,2026-12-07,"KM&T Investment Holdings, LLC",10% owner,,S,36200.0,21.62,782644
 CMP,2026-12-08,"KM&T Investment Holdings, LLC",10% owner,,S,35000.0,21.21,742350.0,6785087.0
 CMP,2026-12-09,"KM&T Investment Holdings, LLC",10% owner,,S,36250.0,21.51,779737.5,6748837.0
 CMP,2026-12-10,"KM&T Investment Holdings, LLC",10% owner,,S,33002.0,20.64,681161.28,6715835.0
+CMP,2026-12-11,"KM&T Investment Holdings, LLC",10% owner,,S,37000.0,21.02,777740.0,6678835.0
+CMP,2026-12-14,"KM&T Investment Holdings, LLC",10% owner,,S,34862.0,20.68,720946.16,6643973.0
 CNC,2026-08-18,KOSTER CHRISTOPHER,officer,Secretary & General Counsel,S,47603.0,65.36,3111332.08,305353.991
 CNC,2026-08-26,KOSTER CHRISTOPHER,officer,Secretary & General Counsel,S,56500.0,66.9,3779850.0,248853.991
 CNC,2026-11-24,COUGHLIN CHRISTOPHER J,director,,S,3.0,64.77,194.31,21606.0
 CNH,2026-11-12,Simonelli Lorenzo,director,,P,45600.0,12.4251,566584.56,45600.0
 CNM,2026-07-06,Hope James D,director,,P,2067.0,46.014,95110.94,11805.0
 CNXC,2026-07-08,Caldwell Christopher A,"director, officer",President and CEO,P,1000.0,21.2497,21249.7,358382.0
-COCO,2026-06-17,Sadowsky Kenneth,director,,S,3900.0,82.916,323372.4,580296.0
 COCO,2026-11-03,BAKER COREY,officer,Chief Financial Officer,S,1000.0,60.0,60000.0,24951.0
 COCO,2026-11-04,BAKER COREY,officer,Chief Financial Officer,S,5000.0,65.0,325000.0,24951.0
 COCO,2026-11-18,Sadowsky Kenneth,director,,S,3900.0,64.43,251277.0,576396.0
@@ -5373,20 +5386,6 @@ CRDO,2026-07-08,Fleming Daniel W.,officer,Chief Financial Officer,S,1593.0,247.8
 CRDO,2026-07-08,Fleming Daniel W.,officer,Chief Financial Officer,S,1237.0,249.043,308066.19,505102.0
 CRDO,2026-07-08,Fleming Daniel W.,officer,Chief Financial Officer,S,394.0,249.6092,98346.02,504708.0
 CRDO,2026-07-08,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,3790.0,258.71,980510.9,140358.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,2504.0,236.3432,591803.37,5879866.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,3723.0,237.2592,883316.0,5876143.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,3852.0,238.3311,918051.4,5872291.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,4995.0,239.3329,1195467.84,5867296.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,4231.0,240.2426,1016466.44,5863065.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,1995.0,241.4111,481615.14,5861070.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,1000.0,242.4225,242422.5,5860070.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,1000.0,243.5453,243545.3,5859070.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,1558.0,244.8692,381506.21,5857512.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,1342.0,245.7254,329763.49,5856170.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,700.0,246.5886,172612.02,5855470.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,300.0,247.6533,74295.99,5855170.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,100.0,248.57,24857.0,5855070.0
-CRDO,2026-07-14,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,200.0,250.28,50056.0,5854870.0
 CRDO,2026-07-15,Lam Yat Tung,"director, officer",Chief Operating Officer,S,2276.0,218.3645,496997.6,397724.0
 CRDO,2026-07-15,Lam Yat Tung,"director, officer",Chief Operating Officer,S,1224.0,219.2742,268391.62,396500.0
 CRDO,2026-07-15,Lam Yat Tung,"director, officer",Chief Operating Officer,S,2662.0,220.5379,587071.89,393838.0
@@ -5590,6 +5589,14 @@ CRDO,2026-10-27,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,25
 CRDO,2026-10-27,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,7812.0,166.307,1299190.28,5557597.0
 CRDO,2026-10-27,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,4700.0,167.3031,786324.57,5552897.0
 CRDO,2026-10-27,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,500.0,168.016,84008.0,5552397.0
+CRDO,2026-12-11,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,1500.0,85.7993,128698.95,5550897.0
+CRDO,2026-12-11,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,1100.0,87.0024,95702.64,5549797.0
+CRDO,2026-12-11,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,10916.0,88.0715,961388.49,5538881.0
+CRDO,2026-12-11,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,6884.0,89.2584,614454.83,5531997.0
+CRDO,2026-12-11,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,6300.0,89.9308,566564.04,5525697.0
+CRDO,2026-12-11,Cheng Chi Fung,"director, officer",Chief Technology Officer,S,800.0,90.8175,72654.0,5524897.0
+CRH,2026-11-03,Talbot Siobhan,director,,P,2000.0,94.63,189260.0,10507.0
+CRH,2026-11-06,FEARON RICHARD H,director,,P,6000.0,94.95,569700.0,150842.0
 CRL,2026-06-29,FOSTER JAMES C,director,,S,75000.0,225.0,16875000.0,31596.0
 CRL,2026-08-05,Parisotto Shannon M,officer,"CEVP, Disc & Safety Assessment",S,5046.0,263.0,1327098.0,4807.0
 CRL,2026-08-06,Knell Michael Gunnar,officer,"SVP, Finance and CAO",S,1274.0,259.07,330055.18,14878.0
@@ -5627,6 +5634,7 @@ CRM,2026-12-08,Harris Parker,"director, officer",Co-Founder,S,63669.0,183.2276,1
 CRM,2026-12-08,Harris Parker,"director, officer",Co-Founder,S,13092.0,183.9157,2407824.34,173196.0
 CRM,2026-12-08,Harris Parker,"director, officer",Co-Founder,S,4854.0,185.2269,899091.37,168342.0
 CRM,2026-12-08,Harris Parker,"director, officer",Co-Founder,S,2875.0,186.0036,534760.35,165467.0
+CRM,2026-12-14,Niles Sabastian,officer,President and CLO,S,372.0,166.27,61852.44,19442.0
 CRMD,2026-11-13,Todisco Joseph,"director, officer",Chief Executive Officer,P,80000.0,4.89,391200.0,854749.0
 CRMD,2026-11-16,Kaplan Myron,director,,P,25000.0,4.88,122000.0,256487.0
 CRMD,2026-11-18,Lefkowitz Steven W,director,,P,11500.0,4.53,52095.0,137451.0
@@ -5642,6 +5650,29 @@ CRNC,2026-10-07,Salinas Jennifer,officer,EVP Chief Admin Officer,S,66153.0,8.0,5
 CRNC,2026-10-07,Schanz Nils,officer,EVP Product & Technology,S,52439.0,8.0,419512.0,290243.0
 CRNC,2026-10-09,Krzanich Brian M,"director, officer",Chief Executive Officer,S,131715.0,8.26,1087965.9,1568673.0
 CRNC,2026-12-09,Salinas Jennifer,officer,EVP Chief Admin Officer,S,43956.0,8.0518,353924.92,950449.0
+CROX,2026-08-07,Rees Andrew,"director, officer",Chief Executive Officer,S,5796.0,137.4143,796453.28,737497.0
+CROX,2026-08-07,Rees Andrew,"director, officer",Chief Executive Officer,S,4204.0,137.9603,579985.1,733293.0
+CROX,2026-08-07,Rees Andrew,"director, officer",Chief Executive Officer,S,928.0,139.0372,129026.52,732365.0
+CROX,2026-08-10,Rees Andrew,"director, officer",Chief Executive Officer,S,9576.0,138.3812,1325138.37,722789.0
+CROX,2026-08-10,Rees Andrew,"director, officer",Chief Executive Officer,S,8696.0,139.3938,1212168.48,714093.0
+CROX,2026-08-10,Rees Andrew,"director, officer",Chief Executive Officer,S,800.0,140.0163,112013.04,713293.0
+CROX,2026-09-10,SMACH THOMAS J,director,,P,1000.0,109.265,109265.0,112063.0
+CROX,2026-09-10,SMACH THOMAS J,director,,P,3000.0,109.4215,328264.5,93249.0
+CROX,2026-09-15,SMACH THOMAS J,director,,P,680.0,111.49,75813.2,680.0
+CROX,2026-09-15,KAPLAN BETH J,director,,P,885.0,112.1215,99227.53,15259.0
+CROX,2026-10-30,Campbell Rupert George,officer,"EVP, Brand President, HEYDUDE",S,2645.0,150.8713,399054.59,68573.0
+CROX,2026-10-30,FRASCH RONALD,director,,S,15000.0,153.5106,2302659.0,61180.0
+CROX,2026-11-02,TREFF DOUGLAS J,director,,S,3416.0,150.7006,514793.25,83471.0
+CROX,2026-11-02,TREFF DOUGLAS J,director,,S,3101.0,151.8064,470751.65,80370.0
+CROX,2026-11-02,TREFF DOUGLAS J,director,,S,7185.0,152.8515,1098238.03,73185.0
+CROX,2026-11-02,TREFF DOUGLAS J,director,,S,1100.0,153.7014,169071.54,72085.0
+CROX,2026-11-03,Rees Andrew,"director, officer",Chief Executive Officer,S,18049.0,152.245,2747870.0,695244.0
+CROX,2026-11-03,Rees Andrew,"director, officer",Chief Executive Officer,S,17251.0,153.2782,2644202.23,677993.0
+CROX,2026-11-03,Rees Andrew,"director, officer",Chief Executive Officer,S,4700.0,153.9411,723523.17,673293.0
+CROX,2026-11-04,TREFF DOUGLAS J,director,,S,10714.0,159.2147,1705826.3,61371.0
+CROX,2026-12-08,MEHLMAN ANNE,officer,EVP & Crocs Brand President,S,3997.0,157.041,627692.88,181211.0
+CROX,2026-12-08,MEHLMAN ANNE,officer,EVP & Crocs Brand President,S,2479.0,158.1399,392028.81,178732.0
+CROX,2026-12-08,MEHLMAN ANNE,officer,EVP & Crocs Brand President,S,800.0,158.605,126884.0,177932.0
 CRS,2026-08-21,Younessi Ramin,director,,S,438.0,493.153,216001.01,1953.46
 CRS,2026-08-25,Thene Tony R,"director, officer","Chairman, President and CEO",S,429.0,489.332,209923.43,78464.0
 CRS,2026-08-25,Thene Tony R,"director, officer","Chairman, President and CEO",S,2251.0,488.669,1099993.92,76213.0
@@ -5695,19 +5726,6 @@ CRVS,2026-11-11,Arcara Jeffrey,officer,Chief Business Officer,P,3000.0,11.4602,3
 CRVS,2026-11-12,Arcara Jeffrey,officer,Chief Business Officer,P,497.0,11.115,5524.15,3497.0
 CRVS,2026-11-13,Arcara Jeffrey,officer,Chief Business Officer,P,503.0,10.37,5216.11,4000.0
 CRVS,2026-11-13,Arcara Jeffrey,officer,Chief Business Officer,P,500.0,10.7087,5354.35,4500.0
-CRWD,2026-09-24,Kurtz George,"director, officer",PRESIDENT AND CEO,S,2344.0,259.47,608197.68,7609160.0
-CRWD,2026-09-24,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1474.0,260.3,383682.2,7607686.0
-CRWD,2026-09-24,Kurtz George,"director, officer",PRESIDENT AND CEO,S,2424.0,261.26,633294.24,7605262.0
-CRWD,2026-09-24,Kurtz George,"director, officer",PRESIDENT AND CEO,S,2758.0,262.25,723285.5,7602504.0
-CRWD,2026-09-24,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1000.0,263.24,263240.0,7601504.0
-CRWD,2026-09-25,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1600.0,252.15,403440.0,7599904.0
-CRWD,2026-09-25,Kurtz George,"director, officer",PRESIDENT AND CEO,S,560.0,253.3,141848.0,7599344.0
-CRWD,2026-09-25,Kurtz George,"director, officer",PRESIDENT AND CEO,S,960.0,254.2,244032.0,7598384.0
-CRWD,2026-09-25,Kurtz George,"director, officer",PRESIDENT AND CEO,S,3424.0,255.22,873873.28,7594960.0
-CRWD,2026-09-25,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1856.0,256.14,475395.84,7593104.0
-CRWD,2026-09-25,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1040.0,257.11,267394.4,7592064.0
-CRWD,2026-09-25,Kurtz George,"director, officer",PRESIDENT AND CEO,S,400.0,258.06,103224.0,7591664.0
-CRWD,2026-09-25,Kurtz George,"director, officer",PRESIDENT AND CEO,S,160.0,259.05,41448.0,7591504.0
 CRWD,2026-09-28,Kurtz George,"director, officer",PRESIDENT AND CEO,S,204.0,248.24,50640.96,7591300.0
 CRWD,2026-09-28,Kurtz George,"director, officer",PRESIDENT AND CEO,S,382.0,249.81,95427.42,7590918.0
 CRWD,2026-09-28,Kurtz George,"director, officer",PRESIDENT AND CEO,S,460.0,251.76,115809.6,7590458.0
@@ -6343,37 +6361,29 @@ CRWD,2026-12-10,Kurtz George,"director, officer",PRESIDENT AND CEO,S,615.0,244.8
 CRWD,2026-12-10,Kurtz George,"director, officer",PRESIDENT AND CEO,S,676.0,246.29,166492.04,7033912.0
 CRWD,2026-12-10,Kurtz George,"director, officer",PRESIDENT AND CEO,S,296.0,247.37,73221.52,7033616.0
 CRWD,2026-12-10,Kurtz George,"director, officer",PRESIDENT AND CEO,S,504.0,248.38,125183.52,7033112.0
-CRWV,2026-09-01,McVeety Kristen J,officer,GC and Secretary,S,55506.0,81.1642,4505100.09,223807.0
-CRWV,2026-09-01,McVeety Kristen J,officer,GC and Secretary,S,94307.0,81.8457,7718622.43,129500.0
-CRWV,2026-09-01,McVeety Kristen J,officer,GC and Secretary,S,6187.0,82.4966,510406.46,123313.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,935.0,230.64,215648.4,7032177.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,3300.0,231.46,763818.0,7028877.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1007.0,232.54,234167.78,7027870.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1038.0,233.56,242435.28,7026832.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,936.0,234.65,219632.4,7025896.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,692.0,235.42,162910.64,7025204.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1241.0,236.57,293583.37,7023963.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,595.0,237.46,141288.7,7023368.0
+CRWD,2026-12-11,Kurtz George,"director, officer",PRESIDENT AND CEO,S,256.0,238.42,61035.52,7023112.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,2000.0,227.79,455580.0,7021112.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,2700.0,228.88,617976.0,7018412.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,600.0,229.91,137946.0,7017812.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,300.0,230.88,69264.0,7017512.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,500.0,232.55,116275.0,7017012.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,487.0,234.37,114138.19,7016525.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,1113.0,235.36,261955.68,7015412.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,600.0,236.05,141630.0,7014812.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,600.0,237.31,142386.0,7014212.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,400.0,238.27,95308.0,7013812.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,600.0,239.62,143772.0,7013212.0
+CRWD,2026-12-14,Kurtz George,"director, officer",PRESIDENT AND CEO,S,100.0,240.55,24055.0,7013112.0
 CRWV,2026-09-08,McVeety Kristen J,officer,GC and Secretary,S,55945.0,93.5362,5232882.71,164868.0
 CRWV,2026-09-08,McVeety Kristen J,officer,GC and Secretary,S,41555.0,94.4744,3925883.69,123313.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,4160.0,93.3484,388329.34,1282969.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,8808.0,94.5955,833197.16,1274161.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,26286.0,95.7868,2517851.82,1247875.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,8464.0,96.5674,817346.47,1239411.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,2340.0,98.0236,229375.22,1237071.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,7995.0,98.7501,789507.05,1229076.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,39261.0,99.8548,3920399.3,1189815.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,20926.0,100.8456,2110295.03,1168889.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,15861.0,101.9711,1617363.62,1153028.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,55614.0,102.9593,5725978.51,1097414.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,10155.0,103.7171,1053247.15,1087259.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,130.0,104.435,13576.55,1087129.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,2240.0,93.3484,209100.42,105452.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,4742.0,94.5955,448571.86,100710.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,14154.0,95.7868,1355766.37,86556.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,4556.0,96.5674,439961.07,82000.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,1260.0,98.0236,123509.74,80740.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,4305.0,98.7501,425119.18,76435.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,21139.0,99.8548,2110830.62,55296.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,11274.0,100.8455,1136932.17,44022.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,8539.0,101.9711,870731.22,35483.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,29945.0,102.9593,3083116.24,5538.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,5468.0,103.7172,567125.65,70.0
-CRWV,2026-09-08,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,70.0,104.435,7310.45,0.0
-CRWV,2026-09-08,Goldberg Chen,officer,"EVP, Product & Engineering",S,13042.0,92.97,1212514.74,59932.0
-CRWV,2026-09-08,Goldberg Chen,officer,"EVP, Product & Engineering",S,9382.0,100.0,938200.0,50550.0
 CRWV,2026-09-14,Agrawal Nitin,officer,Chief Financial Officer,S,63408.0,83.64,5303445.12,191528.0
 CRWV,2026-09-14,Agrawal Nitin,officer,Chief Financial Officer,S,3168.0,84.88,268899.84,188360.0
 CRWV,2026-09-15,Intrator Michael N,"director, officer, 10% owner",CEO and President,S,75594.0,81.044,6126440.14,1011535.0
@@ -6443,6 +6453,7 @@ CRWV,2026-12-01,Agrawal Nitin,officer,Chief Financial Officer,S,600.0,49.1767,29
 CRWV,2026-12-01,Agrawal Nitin,officer,Chief Financial Officer,S,1021.0,50.735,51800.43,117296.0
 CRWV,2026-12-01,Agrawal Nitin,officer,Chief Financial Officer,S,3500.0,51.7524,181133.4,113796.0
 CRWV,2026-12-01,Agrawal Nitin,officer,Chief Financial Officer,S,100.0,52.39,5239.0,113696.0
+CRWV,2026-12-11,Agrawal Nitin,officer,Chief Financial Officer,S,64857.0,42.2664,2741271.9,113225.0
 CSCO,2026-08-14,Patel Jeetendra I,officer,President and CPO,S,1300.0,110.6415,143833.95,236463.244
 CSCO,2026-08-14,Patel Jeetendra I,officer,President and CPO,S,4870.0,111.5793,543391.19,231593.244
 CSCO,2026-08-14,Patel Jeetendra I,officer,President and CPO,S,900.0,112.6133,101351.97,230693.244
@@ -6526,6 +6537,9 @@ CSHR,2026-11-18,Masters Daniel,"director, 10% owner",,S,20790.0,3.5128,73031.11,
 CSHR,2026-12-01,Masters Daniel,"director, 10% owner",,S,33333.0,3.9886,132952.0,21376912.0
 CSHR,2026-12-02,Masters Daniel,"director, 10% owner",,S,33333.0,3.8489,128295.38,21343579.0
 CSHR,2026-12-03,Masters Daniel,"director, 10% owner",,S,33334.0,3.2171,107238.81,21310245.0
+CSHR,2026-12-11,Masters Daniel,"director, 10% owner",,S,60790.0,2.9992,182321.37,21431825.0
+CSHR,2026-12-14,Masters Daniel,"director, 10% owner",,S,60790.0,3.0347,184479.41,21371035.0
+CSHR,2026-12-15,Masters Daniel,"director, 10% owner",,S,60790.0,2.9422,178856.34,21310245.0
 CSQR,2026-11-11,Cook Steven R. E.,officer,Chief Financial Officer,P,2027.8053,17.26,34999.92,382979.8053
 CSQR,2026-11-11,Kelley Philip M,director,,P,10000.0,17.24,172400.0,20000.0
 CSQR,2026-11-11,MULLEE SPENCER EDWARD,"director, officer",Chief Executive Officer,P,13573.0,18.2,247028.6,3585000.0
@@ -6539,8 +6553,6 @@ CSTL,2026-07-01,MAETZOLD DEREK J,"director, officer",Pres. & Chief Exec. Officer
 CSTL,2026-07-01,MAETZOLD DEREK J,"director, officer",Pres. & Chief Exec. Officer,S,278.0,24.29,6752.62,12368.0
 CSTL,2026-07-01,MAETZOLD DEREK J,"director, officer",Pres. & Chief Exec. Officer,S,278.0,24.29,6752.62,12368.0
 CSTL,2026-07-01,MAETZOLD DEREK J,"director, officer",Pres. & Chief Exec. Officer,S,278.0,24.29,6752.62,12368.0
-CSTL,2026-07-01,Oelschlager Kristen M,officer,Chief Operating Officer,S,8186.0,24.4,199738.4,22274.0
-CSTL,2026-07-01,Oelschlager Kristen M,officer,Chief Operating Officer,S,400.0,24.78,9912.0,21874.0
 CSTL,2026-07-14,MAETZOLD DEREK J,"director, officer",Pres. & Chief Exec. Officer,S,550.0,22.92,12606.0,21479.0
 CSTL,2026-07-14,MAETZOLD DEREK J,"director, officer",Pres. & Chief Exec. Officer,S,1357.0,22.92,31102.44,39353.0
 CSTL,2026-07-14,MAETZOLD DEREK J,"director, officer",Pres. & Chief Exec. Officer,S,1153.0,22.92,26426.76,33449.0
@@ -6657,6 +6669,7 @@ CSTL,2026-12-01,Juvenal Tobin W,officer,Chief Commercial Officer,S,31805.0,35.28
 CSTL,2026-12-01,Juvenal Tobin W,officer,Chief Commercial Officer,S,3491.0,35.049,122356.06,25699.0
 CSTL,2026-12-07,Juvenal Tobin W,officer,Chief Commercial Officer,S,1207.0,35.083,42345.18,24492.0
 CSTL,2026-12-07,Juvenal Tobin W,officer,Chief Commercial Officer,S,5370.0,36.546,196252.02,19122.0
+CSTL,2026-12-11,Oelschlager Kristen M,officer,Chief Operating Officer,S,4722.0,35.19,166167.18,18077.0
 CTEV,2026-08-10,Mintz William B.,officer,"SVP,  Chief Strategy Officer",S,8431.0,34.24,288677.44,71195.0
 CTEV,2026-08-14,Misencik Tiffani,officer,"SVP, Chief Growth Officer",S,8850.0,40.067,354592.95,123723.0
 CTEV,2026-08-27,Dalton Travis,"director, officer","Pres., CEO & Executive Chair",P,4500.0,38.8052,174623.4,50372.0
@@ -6665,6 +6678,8 @@ CTEV,2026-09-21,Garis Douglas Michael,officer,EVP&CFO,S,7877.0,30.5021,240265.04
 CTEV,2026-09-21,Garis Douglas Michael,officer,EVP&CFO,S,1148.0,31.1934,35810.02,185416.0
 CTEV,2026-10-15,Misencik Tiffani,officer,"SVP, Chief Growth Officer",S,5812.0,23.8111,138390.11,107917.0
 CTEV,2026-10-23,ARES MANAGEMENT LLC,10% owner,,P,50000.0,23.5328,1176640.0,1913105.0
+CTEV,2026-10-23,ARES MANAGEMENT LLC,10% owner,,P,50000.0,23.5328,1176640.0,1913105.0
+CTEV,2026-10-26,ARES MANAGEMENT LLC,10% owner,,P,20834.0,24.0696,501466.05,1933939.0
 CTEV,2026-10-26,ARES MANAGEMENT LLC,10% owner,,P,20834.0,24.0696,501466.05,1933939.0
 CTEV,2026-11-09,ARES MANAGEMENT LLC,10% owner,,P,50000.0,24.4221,1221105.0,1983939.0
 CTEV,2026-11-09,ARES MANAGEMENT LLC,10% owner,,P,50000.0,24.4221,1221105.0,1983939.0
@@ -6831,14 +6846,6 @@ CWK,2026-08-13,Sayed Laurida,officer,See Remarks,S,16000.0,13.88,222080.0,5461.0
 CWK,2026-09-08,Robinson Nathaniel,officer,See Remarks,S,12500.0,13.39,167375.0,58376.0
 CWK,2026-11-10,Robinson Nathaniel,officer,See Remarks,S,12518.0,13.98,175001.64,45858.0
 CWK,2026-11-30,JOHNSTON NEIL O,officer,See Remarks,S,10000.0,14.31,143100.0,307017.0
-CXM,2026-06-16,Thomas Ragy,"director, 10% owner",,S,6086.0,5.3,32255.8,740710.0
-CXM,2026-06-16,Macwan Sanjay,officer,Chief Information Officer,S,27277.0,5.3,144568.1,552933.0
-CXM,2026-06-16,Corso Joy,officer,Chief Administrative Officer,S,33635.0,5.3,178265.5,1175616.0
-CXM,2026-06-16,READ RORY P,"director, officer",President & CEO,S,143654.0,5.3,761366.2,3419190.0
-CXM,2026-06-16,Misra Amitabh,officer,Chief Technology Officer,S,29180.0,5.3,154654.0,854779.0
-CXM,2026-06-16,Suri Karthik,officer,Chief Product & CSO,S,23507.0,5.3,124587.1,1153324.0
-CXM,2026-06-16,Scott Jacob,officer,GENERAL COUNSEL AND CORP. SEC.,S,16380.0,5.3,86814.0,651136.0
-CXM,2026-06-17,Suri Karthik,officer,Chief Product & CSO,S,41852.0,5.14,215119.28,1111472.0
 CXM,2026-06-22,Scott Jacob,officer,GENERAL COUNSEL AND CORP. SEC.,S,2724.0,4.97,13538.28,648412.0
 CXM,2026-08-10,Scott Jacob,officer,GENERAL COUNSEL AND CORP. SEC.,S,71585.0,6.97,498947.45,576827.0
 CXM,2026-09-15,Misra Amitabh,officer,Chief Technology Officer,S,40000.0,5.73,229200.0,814779.0
@@ -6896,6 +6903,10 @@ CYTK,2026-12-01,Malik Fady Ibraham,officer,EVP Research & Development,S,3500.0,6
 DAKT,2026-07-01,Anderson Sheila Mae,officer,CDAO,S,3636.0,20.01,72756.36,48370.94
 DAKT,2026-07-17,Wiemann Bradley T,officer,Executive Vice President,S,4000.0,19.22,76880.0,125945.723
 DAKT,2026-10-31,Wendler Brett David,officer,VP of Design & Development,P,206.0,16.03,3302.18,47385.0
+DAKT,2026-12-14,Jayaraman Ramesh,officer,President and CEO,P,1000.0,14.605,14605.0,6364.0
+DAKT,2026-12-14,Jayaraman Ramesh,officer,President and CEO,P,1500.0,14.61,21915.0,7864.0
+DAKT,2026-12-14,Jayaraman Ramesh,officer,President and CEO,P,1000.0,14.68,14680.0,8864.0
+DAKT,2026-12-14,Sriram Vandana,officer,Chief Financial Officer,P,1400.0,14.55,20370.0,1400.0
 DBI,2026-09-11,Haley Mark,officer,"SVP, Controller & PAO",S,1800.0,6.0128,10823.04,17698.0
 DBI,2026-09-14,Haley Mark,officer,"SVP, Controller & PAO",S,17698.0,6.3678,112697.32,0.0
 DBI,2026-09-17,SONNENBERG HARVEY L,director,,S,24000.0,6.15,147600.0,28314.0
@@ -6903,9 +6914,7 @@ DBVT,2026-07-29,Mohideen Pharis,officer,Chief Medical Officer,S,464.0,2.7,1252.8
 DBVT,2026-11-20,Mohideen Pharis,officer,Chief Medical Officer,S,3248.0,1.92,6236.16,141283.0
 DBVT,2026-11-23,Mohideen Pharis,officer,Chief Medical Officer,S,8120.0,1.86,15103.2,133163.0
 DBX,2026-05-28,Webster Eric T,officer,Chief Business Officer,S,17780.0,26.2241,466264.5,429106.0
-DBX,2026-07-31,Schubach Sarah Elizabeth,officer,Chief Accounting Officer,S,1632.0,31.61,51587.52,124266.0
 DBX,2026-08-18,Webster Eric T,officer,Chief Business Officer,S,15830.0,34.0931,539693.77,416236.0
-DBX,2026-08-18,Dasdan Ali,officer,Chief Technology Officer,S,11332.0,34.1274,386731.7,471052.0
 DBX,2026-08-20,Schubach Sarah Elizabeth,officer,Chief Accounting Officer,S,1631.0,34.01,55470.31,116781.0
 DBX,2026-08-31,Schubach Sarah Elizabeth,officer,Chief Accounting Officer,S,1631.0,35.5,57900.5,115150.0
 DBX,2026-09-04,Campbell Lisa M,director,,S,4598.0,34.7822,159928.56,19471.0
@@ -6961,11 +6970,6 @@ DDOG,2026-08-13,Agarwal Amit,director,,S,2195.0,250.0211,548796.31,7340.0
 DDOG,2026-08-13,Agarwal Amit,director,,S,1200.0,251.4506,301740.72,6140.0
 DDOG,2026-08-13,Agarwal Amit,director,,S,4100.0,252.2872,1034377.52,2040.0
 DDOG,2026-08-13,Agarwal Amit,director,,S,400.0,253.1615,101264.6,1640.0
-DDOG,2026-08-13,Jacobson Matthew,director,,S,20097.0,248.7894,4999920.57,564035.0
-DDOG,2026-08-13,Jacobson Matthew,director,,S,16651.0,252.1984,4199355.56,547384.0
-DDOG,2026-08-13,Jacobson Matthew,director,,S,3164.0,253.0124,800531.23,544220.0
-DDOG,2026-08-14,Jacobson Matthew,director,,S,17867.0,256.2064,4577639.75,526353.0
-DDOG,2026-08-14,Jacobson Matthew,director,,S,1645.0,256.7448,422345.2,524708.0
 DDOG,2026-08-19,Pomel Olivier,"director, officer",Chief Executive Officer,S,3443.0,232.9754,802134.3,656358.0
 DDOG,2026-08-19,Pomel Olivier,"director, officer",Chief Executive Officer,S,19219.0,233.6794,4491084.39,637139.0
 DDOG,2026-08-19,Pomel Olivier,"director, officer",Chief Executive Officer,S,5792.0,234.8418,1360203.71,631347.0
@@ -7145,6 +7149,13 @@ DDOG,2026-12-03,Blitzer Adam,officer,Chief Operating Officer,S,1700.0,195.5754,3
 DDOG,2026-12-03,Blitzer Adam,officer,Chief Operating Officer,S,600.0,196.4532,117871.92,213181.0
 DDOG,2026-12-03,Blitzer Adam,officer,Chief Operating Officer,S,900.0,197.7633,177986.97,212281.0
 DDOG,2026-12-03,Blitzer Adam,officer,Chief Operating Officer,S,200.0,198.54,39708.0,212081.0
+DDOG,2026-12-11,Walters Sean Michael,officer,Chief Revenue Officer,S,8017.0,165.3499,1325610.15,212080.0
+DDOG,2026-12-11,Walters Sean Michael,officer,Chief Revenue Officer,S,800.0,166.2736,133018.88,211280.0
+DDOG,2026-12-11,Walters Sean Michael,officer,Chief Revenue Officer,S,1000.0,167.419,167419.0,210280.0
+DDOG,2026-12-11,Walters Sean Michael,officer,Chief Revenue Officer,S,1195.0,168.4097,201249.59,209085.0
+DDOG,2026-12-11,Walters Sean Michael,officer,Chief Revenue Officer,S,800.0,169.5775,135662.0,208285.0
+DDOG,2026-12-11,Walters Sean Michael,officer,Chief Revenue Officer,S,200.0,170.85,34170.0,208085.0
+DDOG,2026-12-11,Walters Sean Michael,officer,Chief Revenue Officer,S,200.0,171.955,34391.0,207885.0
 DELL,2026-09-16,"SL SPV-2, L.P.","director, 10% owner",,S,606.0,561.56,340305.36,138718.0
 DELL,2026-09-16,"SL SPV-2, L.P.","director, 10% owner",,S,819.0,562.65,460810.35,137899.0
 DELL,2026-09-16,"SL SPV-2, L.P.","director, 10% owner",,S,2507.0,563.48,1412644.36,135392.0
@@ -7513,8 +7524,6 @@ DNLI,2026-09-02,Thornberry Nancy,director,,S,615.0,23.74,14600.1,19686.0
 DNLI,2026-09-04,Chin Peter Scott,officer,Chief Medical Officer,S,1654.0,22.29,36867.66,204538.0
 DNLI,2026-12-03,Watts Ryan J.,"director, officer",President and CEO,S,33369.0,22.08,736787.52,296833.0
 DNLI,2026-12-04,Chin Peter Scott,officer,Chief Medical Officer,S,6792.0,22.91,155604.72,197746.0
-DNTH,2026-06-17,Veness Adam M,officer,"SVP, General Counsel and Sec.",S,16771.0,80.34,1347382.14,13229.0
-DNTH,2026-06-17,Veness Adam M,officer,"SVP, General Counsel and Sec.",S,13229.0,81.38,1076576.02,0.0
 DNTH,2026-07-09,Savitz Ryan,officer,"EVP, CFO & CBO",S,10354.0,100.22,1037677.88,20895.0
 DNTH,2026-07-09,Savitz Ryan,officer,"EVP, CFO & CBO",S,15329.0,101.24,1551907.96,5566.0
 DNTH,2026-07-09,Savitz Ryan,officer,"EVP, CFO & CBO",S,5566.0,101.97,567565.02,0.0
@@ -7627,15 +7636,6 @@ DPC,2026-06-26,Charles Dirkson R,director,,P,903448.0,33.0,29813784.0,903448.0
 DPC,2026-06-26,Charles Dirkson R,director,,P,212121.0,33.0,6999993.0,511466.0
 DPC,2026-06-26,Brooks Henry F,director,,P,10604.0,33.0,349932.0,10604.0
 DPC,2026-06-26,Egan David John,"director, officer",CFO & Executive Director,P,275363.0,33.0,9086979.0,294529.0
-DSP,2026-06-16,Vanderhook Christopher,"director, officer, 10% owner",Chief Operating Officer,S,5000.0,11.1714,55857.0,7500.0
-DSP,2026-06-16,Vanderhook Timothy,"director, officer, 10% owner",CEO and Chairman,S,5000.0,11.1714,55857.0,7500.0
-DSP,2026-06-16,Capital V LLC,10% owner,,S,15000.0,11.1714,167571.0,22500.0
-DSP,2026-06-17,Vanderhook Christopher,"director, officer, 10% owner",Chief Operating Officer,S,5000.0,11.0884,55442.0,2500.0
-DSP,2026-06-17,Vanderhook Timothy,"director, officer, 10% owner",CEO and Chairman,S,5000.0,11.0884,55442.0,2500.0
-DSP,2026-06-17,Capital V LLC,10% owner,,S,15000.0,11.0884,166326.0,7500.0
-DSP,2026-06-18,Vanderhook Christopher,"director, officer, 10% owner",Chief Operating Officer,S,2500.0,10.9646,27411.5,0.0
-DSP,2026-06-18,Vanderhook Timothy,"director, officer, 10% owner",CEO and Chairman,S,2500.0,10.9646,27411.5,0.0
-DSP,2026-06-18,Capital V LLC,10% owner,,S,7500.0,10.9646,82234.5,0.0
 DSP,2026-07-06,MADDEN LARRY,officer,Chief Financial Officer,S,10097.0,12.776,128999.27,449058.0
 DSP,2026-07-07,MADDEN LARRY,officer,Chief Financial Officer,S,9149.0,12.8609,117664.37,439909.0
 DSP,2026-07-08,MADDEN LARRY,officer,Chief Financial Officer,S,11273.0,12.6949,143109.61,428636.0
@@ -7789,7 +7789,6 @@ DYN,2026-12-07,Friedl-Naderer Johanna,officer,Chief Commercial Officer,S,149.0,1
 DYN,2026-12-07,Cox John,"director, officer",CEO & President,S,4530.0,18.04,81721.2,347464.0
 EAF,2026-11-09,Shivaram Sachin M,director,,P,5000.0,10.0,50000.0,10000.0
 EAF,2026-11-20,Keizer Henry R.,director,,P,5000.0,7.5,37500.0,7797.0
-EAT,2026-08-25,Fuller Daniel S,officer,"SVP, Chief Legal Officer",S,1909.0,253.54,484007.86,30177.0
 EAT,2026-08-28,DePinto Joseph Michael,director,,S,25000.0,230.39,5759750.0,77812.0
 EAT,2026-09-01,Ware Michaela M,officer,"EVP, Chief Financial Officer",S,3030.0,233.48,707444.4,17494.37
 EAT,2026-09-04,Allen Frances L.,director,,S,500.0,234.5,117250.0,12707.0
@@ -8034,7 +8033,6 @@ ENTA,2026-12-04,Luly Jay R.,"director, officer",President and CEO,S,4699.0,10.08
 ENTG,2026-08-11,Rice Susan G.,officer,"SVP, Global Human Resources",S,2062.0,149.52,308310.24,66976.004
 ENTG,2026-08-13,Colella Joseph,officer,SVP and General Counsel,S,3916.0,164.48,644103.68,50296.89
 ENTG,2026-08-14,Blachier Olivier,officer,"President, Materials Solutions",S,2000.0,160.66,321320.0,34996.76
-EOLS,2026-09-02,MOATAZEDI DAVID,"director, officer",See Remarks,S,105108.0,9.0385,950018.66,499592.0
 EOSE,2026-06-30,Puri Sumeet,officer,Chief Accounting Officer,S,8823.0,5.86,51702.78,173112.0
 EOSE,2026-06-30,Buczkowski Michelle,officer,Chief Administration Officer,S,11469.0,5.87,67323.03,59242.0
 EOSE,2026-06-30,Silberman Michael W,officer,Chief Legal Officer,S,14998.0,5.87,88038.26,298277.0
@@ -8367,6 +8365,13 @@ EZPW,2026-07-06,ESPINOSA PABLO LAGOS,director,,S,10000.0,35.5426,355426.0,207543
 EZPW,2026-08-24,Bryant Ellen H,officer,Chief Legal Officer,S,30000.0,34.77,1043100.0,117786.0
 FAC,2026-11-13,Scuteri Jeffrey T. Jr.,officer,Principal Accounting Officer,S,30000.0,3.93,117900.0,15000.0
 FAC,2026-11-16,Scuteri Jeffrey T. Jr.,officer,Principal Accounting Officer,S,6647.0,3.77,25059.19,8353.0
+FATE,2026-08-04,TAHL CINDY,officer,See Remarks,S,38800.0,2.4589,95405.32,589355.0
+FATE,2026-08-04,Valamehr Bahram,"director, officer",President and CEO,S,43947.0,2.4598,108100.83,591815.0
+FATE,2026-11-03,Adawi Kamal,officer,Chief Financial Officer,S,6582.0,2.0548,13524.69,93418.0
+FBIN,2026-08-06,Singh Jesse G,"director, officer",Chief Executive Officer,P,14444.0,51.4576,743253.57,14444.0
+FBIN,2026-08-06,Singh Jesse G,"director, officer",Chief Executive Officer,P,5281.0,52.2301,275827.16,19725.0
+FBIN,2026-08-07,Singh Jesse G,"director, officer",Chief Executive Officer,P,19560.0,50.9336,996261.22,39285.0
+FBIN,2026-08-07,Novak Matthew Edward,officer,"EVP, Chief Supply Chain",S,600.0,51.13,30678.0,10250.0
 FCEL,2026-07-06,Achanta Shankar,officer,"EVP, Chf. Product &Tech Ofc.",S,2500.0,28.71,71775.0,2618.0
 FCEL,2026-07-16,Livingston III Homer John,director,,P,26343.0,18.7893,494966.53,26343.0
 FCEL,2026-09-14,Livingston III Homer John,director,,P,16404.1994,15.0544,246955.38,42747.1994
@@ -8560,7 +8565,6 @@ FISN,2026-11-13,Muller Richard,officer,Chief Technology Officer,P,15000.0,2.1131
 FISN,2026-11-13,Goldman Tepper Leslie,director,,P,5000.0,1.9497,9748.5,5000.0
 FISN,2026-11-13,Goldman Tepper Leslie,director,,P,127.6714,1.9699,251.5,5127.67
 FISN,2026-11-16,JANOVER BLAKE,director,,P,5000.0,2.2158,11079.0,5000.0
-FISV,2026-06-17,Todd Paul M,officer,Chief Financial Officer,P,10060.0,49.7,499982.0,184107.0
 FISV,2026-08-07,FRITZ LANCE M,director,,P,10000.0,51.95,519500.0,27207.0
 FIVE,2026-06-29,Lynch Robert,director,,P,530.0,176.055,93309.15,1506.0
 FIVE,2026-09-04,BULL KENNETH R,officer,COO,S,1500.0,240.73,361095.0,84074.0
@@ -8696,6 +8700,7 @@ FLNC,2026-06-23,Zahurancik John,officer,SVP & CCSO,S,15974.0,22.0257,351838.53,7
 FLNC,2026-09-21,BULLS HERMAN E,director,,P,10000.0,7.36,73600.0,169550.0
 FLNC,2026-09-21,von Heynitz Harald,director,,P,7000.0,7.36,51520.0,65550.0
 FLNC,2026-11-30,BULLS HERMAN E,director,,P,25000.0,5.27,131750.0,194550.0
+FLNC,2026-12-11,Falu Ricardo Manuel,director,,P,9805.0,5.0987,49992.75,9805.0
 FLO,2026-10-08,Cox Cindy,officer,Chief Human Resources Officer,S,4400.0,5.8947,25936.68,41030.0
 FLOC,2026-11-04,Fairbanks Jonathan B.,"director, 10% owner",,P,15140.0,19.3477,292924.18,30765.0
 FLOC,2026-11-05,EDWARDS JOSEPH R,"director, officer",President and CEO,P,20000.0,19.4866,389732.0,315920.0
@@ -8828,6 +8833,7 @@ FLYW,2026-12-01,Massaro Michael,"director, officer",Chief Executive Officer,S,11
 FLYW,2026-12-04,Kansal Mohit,officer,Chief Payments Officer,S,11386.0,24.1689,275187.1,442256.0
 FLYW,2026-12-04,Kansal Mohit,officer,Chief Payments Officer,S,175.0,24.475,4283.12,442081.0
 FLYW,2026-12-07,Butterfield Peter,officer,General Counsel and CCO,S,12149.0,23.9027,290393.9,580988.0
+FLYW,2026-12-11,Pitigoi Cosmin,officer,Chief Financial Officer,S,82000.0,22.6509,1857373.8,712894.0
 FMC,2026-09-09,Pfeiffer Nicholas,officer,Corporate Controller,S,1251.0,12.775,15981.52,28513.0
 FMC,2026-11-03,Scanlan Jacqueline,officer,Executive VP & Chief HRO,S,4930.0,6.55,32291.5,58628.0
 FMC,2026-11-10,Tack Luc Jules R,"director, 10% owner",,P,2514.0,5.6,14078.4,31111680.0
@@ -9104,7 +9110,6 @@ FRPT,2026-08-26,Cyr William B.,"director, officer",Chief Executive Officer,S,568
 FRPT,2026-08-26,Cyr William B.,"director, officer",Chief Executive Officer,S,1110.0,75.4,83694.0,106530.0
 FRPT,2026-08-26,Cyr William B.,"director, officer",Chief Executive Officer,S,979.0,75.4,73816.6,96677.0
 FRPT,2026-09-14,GEORGE WALTER N.,director,,P,1000.0,64.92,64920.0,51746.0
-FRSH,2026-06-17,Lawrence Philippa,officer,Chief Accounting Officer,S,10530.0,9.18,96665.4,465823.0
 FRSH,2026-07-01,PADGETT BARRY L.,director,,S,6618.0,10.49,69422.82,47270.0
 FRSH,2026-07-02,Taylor Jennifer H,director,,S,6618.0,10.44,69091.92,62673.0
 FRSH,2026-07-06,Lawrence Philippa,officer,Chief Accounting Officer,S,3470.0,10.13,35151.1,456144.0
@@ -9226,6 +9231,8 @@ FTH,2026-06-30,STEPHENSON BRIAN C,officer,Chief Financial Officer,P,1638.0,23.88
 FTH,2026-06-30,STEPHENSON BRIAN C,officer,Chief Financial Officer,P,4255.0,24.98,106289.9,41688.0
 FTH,2026-07-01,STEPHENSON BRIAN C,officer,Chief Financial Officer,P,4400.0,23.4,102960.0,46088.0
 FTH,2026-07-01,STEPHENSON BRIAN C,officer,Chief Financial Officer,P,600.0,24.22,14532.0,46688.0
+FTH,2026-11-24,Ramasastry Saira,director,,S,1500.0,8.21,12315.0,0.0
+FTH,2026-12-11,Holmen Bob,director,,P,2000.0,6.87,13740.0,3279.0
 FTK,2026-09-11,Wilks Matthew,director,,P,1319493.0,26.01,34320012.93,1477285.0
 FTK,2026-09-11,"ProFrac GDM, LLC",10% owner,,S,2306806.0,26.01,60000024.06,3693194.0
 FTK,2026-11-13,Agadi Harshavardhan V,director,,S,15000.0,25.2695,379042.5,187364.0
@@ -9407,6 +9414,9 @@ GEO,2026-08-13,Koren Lindsay L.,director,,S,3500.0,31.305,109567.5,14674.5
 GEO,2026-08-20,Albence Matthew,officer,"Senior VP, Client Relations",S,10000.0,31.686,316860.0,99398.549
 GEO,2026-08-21,Brack Ronald A.,officer,See Remarks,S,7000.0,32.0,224000.0,71614.0
 GEO,2026-09-11,Albence Matthew,officer,"Senior VP, Client Relations",S,11797.0,31.455,371074.63,87601.549
+GEV,2026-12-11,ANGEL STEPHEN F,director,,P,80.0,690.56,55244.8,4043.0
+GEV,2026-12-11,ANGEL STEPHEN F,director,,P,412.0,694.25,286031.0,4455.0
+GEV,2026-12-11,ANGEL STEPHEN F,director,,P,1008.0,696.25,701820.0,5463.0
 GEVO,2026-08-06,Gruber Patrick R.,director,,S,247642.0,1.5095,373815.6,3323788.0
 GEVO,2026-08-06,Bowron Kimberly T,officer,Chief of Staff,S,10257.0,1.5458,15855.27,686038.0
 GEVO,2026-08-06,Agiri Oluwagbemileke Yusuf,officer,CFO,S,18223.0,1.5384,28034.26,472893.0
@@ -9419,11 +9429,6 @@ GEVO,2026-09-03,Gruber Patrick R.,director,,S,3333.0,1.7016,5671.43,3320455.0
 GEVO,2026-12-07,Gendenjamts Davaajargal,officer,VP Acctg and Treasurer,S,3323.0,1.6289,5412.83,105542.0
 GEVO,2026-12-11,Werpy Todd Allen,director,,P,75000.0,1.4996,112470.0,137583.0
 GFI,2026-06-23,MacKenzie John Fraser,director,,P,500.0,33.31,16655.0,500.0
-GH,2026-08-12,Monroe Terilyn J.,officer,Chief People Officer,S,3704.0,163.4141,605285.83,65575.0
-GH,2026-08-12,Monroe Terilyn J.,officer,Chief People Officer,S,9934.0,164.2712,1631870.1,55641.0
-GH,2026-08-12,Monroe Terilyn J.,officer,Chief People Officer,S,19014.0,165.1578,3140310.41,36627.0
-GH,2026-08-12,Monroe Terilyn J.,officer,Chief People Officer,S,13248.0,166.1069,2200584.21,23379.0
-GH,2026-08-12,Monroe Terilyn J.,officer,Chief People Officer,S,400.0,167.9188,67167.52,22979.0
 GH,2026-08-17,Tariq Musa,director,,S,116.0,156.45,18148.2,11316.0
 GH,2026-08-21,Talasaz AmirAli,"director, officer",Co-Chief Executive Officer,S,9023.0,168.1958,1517630.7,65977.0
 GH,2026-08-21,Talasaz AmirAli,"director, officer",Co-Chief Executive Officer,S,20888.0,169.1618,3533451.68,45089.0
@@ -9451,8 +9456,9 @@ GH,2026-12-01,Eltoukhy Helmy,"director, officer",Co-Chief Executive Officer,S,22
 GH,2026-12-01,Eltoukhy Helmy,"director, officer",Co-Chief Executive Officer,S,5400.0,163.2281,881431.74,1910049.0
 GH,2026-12-01,Eltoukhy Helmy,"director, officer",Co-Chief Executive Officer,S,1100.0,164.7709,181247.99,1908949.0
 GH,2026-12-02,Saia John G.,officer,Chief Legal Officer,S,33242.0,170.9253,5681898.82,42348.0
+GH,2026-12-14,Hidalgo Medina Manuel,director,,S,780.0,162.595,126824.1,5484.0
+GH,2026-12-14,Hidalgo Medina Manuel,director,,S,625.0,162.9,101812.5,4859.0
 GIII,2026-09-14,GOLDFARB MORRIS,"director, officer",CEO,P,40000.0,27.94,1117600.0,4527675.0
-GKOS,2026-06-16,Navratil Tomas,officer,CHIEF DEVELOPMENT OFFICER,S,1537.0,130.68,200855.16,88833.0
 GKOS,2026-07-01,Navratil Tomas,officer,CHIEF DEVELOPMENT OFFICER,S,716.0,139.06,99566.96,87634.0
 GKOS,2026-07-06,Thurman Alex R.,officer,SVP & CHIEF FINANCIAL OFFICER,S,10000.0,150.0,1500000.0,43681.0
 GKOS,2026-07-09,Thurman Alex R.,officer,SVP & CHIEF FINANCIAL OFFICER,S,10000.0,155.0,1550000.0,43681.0
@@ -9617,8 +9623,6 @@ GLSI,2026-07-24,Patel Snehal,"director, officer, 10% owner",CEO and CFO,P,1100.0
 GLSI,2026-07-27,Patel Snehal,"director, officer, 10% owner",CEO and CFO,P,1500.0,13.62,20430.0,5609202.0
 GLSI,2026-07-28,Patel Snehal,"director, officer, 10% owner",CEO and CFO,P,1500.0,13.59,20385.0,5610702.0
 GLSI,2026-07-29,Patel Snehal,"director, officer, 10% owner",CEO and CFO,P,700.0,13.1,9170.0,5611402.0
-GLUE,2026-06-17,Champoux Jennifer,officer,Chief Operating Officer,S,2176.0,19.0,41344.0,62371.0
-GLUE,2026-06-17,Townson Sharon,officer,Chief Scientific Officer,S,3000.0,19.0,57000.0,67845.0
 GLUE,2026-06-23,Janku Filip,officer,Chief Medical Officer,S,11845.0,20.2214,239522.48,59992.0
 GLUE,2026-06-23,Champoux Jennifer,officer,Chief Operating Officer,S,2175.0,20.0,43500.0,62371.0
 GLUE,2026-06-23,Townson Sharon,officer,Chief Scientific Officer,S,3000.0,20.0,60000.0,67845.0
@@ -9671,9 +9675,6 @@ GME,2026-10-05,Robinson Mark Haymond,officer,General Counsel and Secretary,S,388
 GME,2026-10-12,Moore Daniel William,officer,PFO and PAO,S,15480.0,27.0,417960.0,92348.0
 GME,2026-10-13,Cohen Ryan,"director, officer","President, CEO and Chairman",P,67130.0,26.75,1795727.5,41715652.0
 GME,2026-10-13,Cohen Ryan,"director, officer","President, CEO and Chairman",P,777000.0,27.0,20979000.0,42492652.0
-GMEX,2026-09-03,HRT FINANCIAL LP,10% owner,,P,3839.0,0.791,3036.65,10497.0
-GMEX,2026-09-04,HRT FINANCIAL LP,10% owner,,P,3189.0,0.772,2461.91,13686.0
-GMEX,2026-09-08,HRT FINANCIAL LP,10% owner,,S,40841.0,0.71,28997.11,27155.0
 GMRS,2026-09-14,Van Horne Edward,officer,President & COO,S,262278.0,12.2,3199791.6,575004.0
 GMRS,2026-09-14,Tierney Brian Scott,officer,EVP & CFO,S,265794.0,12.2,3242686.8,554955.0
 GMRS,2026-09-14,Loporcaro Nicola,"director, officer",Chairman & CEO,S,1457102.0,12.2,17776644.4,2855580.0
@@ -10044,7 +10045,6 @@ GSHD,2026-08-20,Jones Serena,10% owner,,S,3893.0,68.75,267643.75,6107.0
 GSHD,2026-08-20,Jones Serena,10% owner,,S,1107.0,69.87,77346.09,5000.0
 GSHD,2026-08-20,Jones Serena,10% owner,,S,5000.0,70.0,350000.0,0.0
 GSHD,2026-09-22,Durable Capital Partners LP,10% owner,,P,150000.0,47.32,7098000.0,2720260.0
-GSIT,2026-12-04,Schirle Douglas M.,officer,CFO,P,10000.0,2.957,29570.0,80494.0
 GSM,2026-08-14,Garcia Cos Muntanola Beatriz,officer,CHIEF FINANCE OFFICER,S,32292.0,4.3,138855.6,31693.0
 GSM,2026-11-06,"Girardeau David Marie, Gabriel",officer,SEE REMARKS,P,15500.0,2.62,40610.0,70664.0
 GSM,2026-11-06,CROCKETT BRUCE LARMOUR,director,,P,8000.0,2.669,21352.0,54000.0
@@ -10114,15 +10114,8 @@ GTM,2026-10-02,Roth James M,officer,Chief Revenue Officer,S,20773.0,3.7003,76866
 GTM,2026-10-02,McGrane Ashley,officer,General Counsel and Corp Sec,S,2461.0,3.7541,9238.84,140669.0
 GTM,2026-10-09,O'Brien Michael Graham,officer,CFO,S,5000.0,4.001,20005.0,329132.0
 GTM,2026-11-03,McGrane Ashley,officer,General Counsel and Corp Sec,S,773.0,4.25,3285.25,142988.0
-GTN,2026-11-17,Hare Richard B,director,,S,24000.0,5.68,136320.0,100765.0
 GVA,2026-08-06,HERNANDEZ CARLOS M,director,,P,400.0,123.99,49596.0,5033.0
 GVA,2026-11-18,Tatusko Michael G,officer,Senior Vice President,S,1899.0,122.62,232855.38,27279.28
-GWRE,2026-07-20,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,147.42,176904.0,193776.0
-GWRE,2026-07-27,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,142.31,170772.0,192576.0
-GWRE,2026-08-03,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,155.92,187104.0,191376.0
-GWRE,2026-08-10,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,169.5,203400.0,190176.0
-GWRE,2026-08-17,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,172.88,207456.0,188976.0
-GWRE,2026-08-19,Mullen John P,officer,President,S,14400.0,185.0,2664000.0,116715.0
 GWRE,2026-08-24,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,187.82,225384.0,187776.0
 GWRE,2026-08-27,Peterson David Franklin,officer,Chief Accounting Officer,S,2500.0,200.0,500000.0,9787.0
 GWRE,2026-08-31,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,204.44,245328.0,186576.0
@@ -10155,6 +10148,7 @@ GWRE,2026-11-23,Rosenbaum Michael George,"director, officer",Chief Executive Off
 GWRE,2026-11-30,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,147.9,177480.0,267666.0
 GWRE,2026-12-07,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,139.55,167460.0,266466.0
 GWRE,2026-12-14,Rosenbaum Michael George,"director, officer",Chief Executive Officer,S,1200.0,131.18,157416.0,265266.0
+GWRE,2026-12-15,Vollert Karl Alexander,director,,S,175.0,136.57,23899.75,2129.0
 HAWK,2026-09-11,MONEY ARTHUR L,director,,S,50000.0,16.41,820500.0,54545.0
 HAWK,2026-09-15,Turner Michael S.,officer,Chief Legal Officer,S,8250.0,16.2888,134382.6,197777.0
 HAWK,2026-09-15,Searle Craig Chih-Meng,officer,Chief Financial Officer,S,9228.0,16.2888,150313.05,209228.0
@@ -10331,16 +10325,6 @@ HOOD,2026-09-03,Quirk Steven M.,officer,Chief Brokerage Officer,S,800.0,121.6975
 HOOD,2026-09-03,Quirk Steven M.,officer,Chief Brokerage Officer,S,3599.0,122.9652,442551.75,81351.0
 HOOD,2026-09-03,Quirk Steven M.,officer,Chief Brokerage Officer,S,2700.0,123.8826,334483.02,78651.0
 HOOD,2026-09-03,Quirk Steven M.,officer,Chief Brokerage Officer,S,812.0,124.5807,101159.53,77839.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,100.0,113.45,11345.0,519843.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,100.0,115.84,11584.0,519743.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,200.0,117.165,23433.0,519543.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,300.0,118.3733,35511.99,519243.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,900.0,119.6022,107641.98,518343.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,400.0,120.7725,48309.0,517943.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,800.0,121.6575,97326.0,517143.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,3800.0,122.996,467384.8,513343.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,2700.0,123.9133,334565.91,510643.0
-HOOD,2026-09-03,Gallagher Daniel Martin Jr,officer,Chief Legal Officer,S,700.0,124.6192,87233.44,509943.0
 HOOD,2026-09-08,Treseder Oluwadara Johnson,director,,S,1875.0,125.0,234375.0,70567.0
 HOOD,2026-09-10,Bhatt Baiju,director,,S,2400.0,112.7717,270652.08,40973.0
 HOOD,2026-09-10,Bhatt Baiju,director,,S,15984.0,113.7372,1817975.4,24989.0
@@ -10399,6 +10383,10 @@ HOOD,2026-12-03,Verma Shiv,officer,Chief Financial Officer,S,538.0,70.722,38048.
 HOOD,2026-12-03,Verma Shiv,officer,Chief Financial Officer,S,662.0,72.0411,47691.21,72025.0
 HOOD,2026-12-03,Verma Shiv,officer,Chief Financial Officer,S,3100.0,72.9908,226271.48,68925.0
 HOOD,2026-12-03,Verma Shiv,officer,Chief Financial Officer,S,700.0,73.7114,51597.98,68225.0
+HOOD,2026-12-11,Bhatt Baiju,director,,S,31655.0,67.1048,2124202.44,40600.0
+HOOD,2026-12-11,Bhatt Baiju,director,,S,40000.0,67.8364,2713456.0,600.0
+HOOD,2026-12-11,Bhatt Baiju,director,,S,600.0,68.5808,41148.48,0.0
+HOOD,2026-12-11,Malka Meyer,director,,P,222000.0,67.3053,14941776.6,4386927.0
 HOS,2026-11-10,HORNBECK TODD M,"director, officer",PRESIDENT & CEO,P,189569.877,5.275,999981.1,5859217.989
 HOS,2026-11-11,HORNBECK TODD M,"director, officer",PRESIDENT & CEO,P,91295.972,5.477,500028.04,5950513.961
 HOS,2026-11-13,HORNBECK TODD M,"director, officer",PRESIDENT & CEO,P,85912.291,5.8199,500000.94,6036426.252
@@ -10406,14 +10394,6 @@ HOS,2026-11-20,HORNBECK TODD M,"director, officer",PRESIDENT & CEO,P,202300.0,5.
 HOS,2026-11-20,Fink Benjamin Matthew,director,,P,47000.0,4.9,230300.0,63990.0
 HOV,2026-06-22,HOVNANIAN ARA K,"director, officer, 10% owner",Chairman of the Board & CEO,S,12880.0,125.7847,1620106.94,0.0
 HOV,2026-06-25,SORSBY J LARRY,director,,S,1032.075,142.57,147142.93,187415.925
-HP,2026-07-22,Lennox Michael,officer,"EVP, WESTERN HEMISPHERE LAND",S,5000.0,35.0,175000.0,186037.0
-HP,2026-08-10,Lennox Michael,officer,"EVP, WESTERN HEMISPHERE LAND",S,5000.0,40.0,200000.0,181037.0
-HP,2026-08-14,Momper Sara Marie,officer,"VP, CAO",S,5054.0,44.28,223791.12,16958.0
-HP,2026-08-17,Hair Cara M.,officer,"SVP, CORP. SERVICES & CLO",S,11149.0,44.27,493566.23,136095.0
-HP,2026-08-20,HELMERICH HANS,director,,S,25000.0,43.9,1097500.0,471735.0
-HP,2026-08-20,HELMERICH HANS,director,,S,65000.0,43.9,2853500.0,1150915.0
-HP,2026-08-20,HELMERICH HANS,director,,S,4470.0,43.9,196233.0,20000.0
-HP,2026-09-01,Lennox Michael,officer,"EVP, WESTERN HEMISPHERE LAND",S,10000.0,45.0,450000.0,171037.0
 HPE,2026-12-08,MYERS MARIE,officer,EVP & CFO,S,69239.0,45.1678,3127373.3,175382.0
 HPE,2026-12-09,RUSSO FIDELMA,officer,"EVP, Pres,GM, Hybrid Cloud CTO",S,40308.0,46.08,1857392.64,30169.0
 HPE,2026-12-09,MacDonald Neil B,officer,"EVP, Pres, GM, Server",S,27874.0,46.08,1284433.92,57344.945
@@ -10510,7 +10490,6 @@ HTFL,2026-11-17,Rogers Campbell,officer,Chief Medical Officer,S,24188.0,46.39,11
 HTFL,2026-11-17,Rogers Campbell,officer,Chief Medical Officer,S,5654.0,46.39,262289.06,5654.0
 HTFL,2026-11-17,Rogers Campbell,officer,Chief Medical Officer,S,6503.0,46.39,301674.17,6503.0
 HTFL,2026-12-10,Farquhar John C.M.,"director, officer",Chief Executive Officer,S,30342.0,43.74,1327159.08,251983.0
-HUBS,2026-06-16,Halligan Brian,director,,S,8500.0,184.42,1567570.0,93500.0
 HUBS,2026-07-21,Halligan Brian,director,,S,8500.0,221.09,1879265.0,85000.0
 HUBS,2026-08-04,FISHER ERIKA ASHLEY,officer,Chief Legal Officer,S,702.0,235.22,165124.44,14581.0
 HUBS,2026-08-10,Dischler Gerald,director,,P,925.0,215.93,199735.25,1940.0
@@ -10524,14 +10503,12 @@ HUM,2026-11-10,Frederick Wayne A.I.,director,,S,440.0,440.575,193853.0,0.0
 HUN,2026-08-03,Huntsman Peter R,"director, officer","Chairman, President  & CEO",P,100000.0,9.81,981000.0,7256341.0
 HUN,2026-11-23,Wright Scott J,officer,Division President,S,10317.0,8.441,87085.8,183850.0
 HUN,2026-11-30,DULA SONIA,director,,S,34019.0,9.3912,319479.23,550.0
-HUT,2026-06-17,Semah Victor,officer,Chief Legal Officer,S,10000.0,125.0,1250000.0,31378.0
 HUT,2026-08-24,Glennan Sean Joseph,officer,Chief Financial Officer,S,5807.0,78.7,457010.9,18616.0
 HUT,2026-08-24,Glennan Sean Joseph,officer,Chief Financial Officer,S,638.0,79.33,50612.54,17978.0
 HUT,2026-09-24,SHATTUCK MAYO A III,director,,S,20000.0,100.0,2000000.0,89408.0
 HYLN,2026-08-27,Cubbage Vincent T.,director,,P,50000.0,3.4,170000.0,1131363.0
 HYLN,2026-11-19,Boehm Rodger L,director,,P,30000.0,2.06,61800.0,30000.0
 HYLN,2026-11-20,Boehm Rodger L,director,,P,10000.0,1.86,18600.0,40000.0
-HYMC,2026-06-16,Thomas David Brian,officer,"SVP, General Manager",S,25000.0,26.32,658000.0,168374.0
 HYMC,2026-10-28,Rhodes Blake,director,,P,3000.0,16.6917,50075.1,7068.0
 HYMC,2026-11-09,Jennings Rebecca,officer,SVP & General Counsel,S,9605.0,21.4602,206125.22,196924.0
 IART,2026-11-24,Mosebrook Jeffrey,officer,"SVP, Finance & PAO",S,2000.0,13.52,27040.0,32516.0
@@ -11119,23 +11096,7 @@ IPGP,2026-11-03,Valentin Gapontsev Trust I,10% owner,,S,14632.0,75.18,1100033.76
 IPX,2026-07-10,Arima Anastasios,"director, officer",Chief Executive Officer,P,138720.0,3.5844,497227.97,12455502.0
 IPX,2026-07-10,Hannigan Todd,"director, officer",Executive Chairman,P,225000.0,3.5786,805185.0,26333334.0
 IPX,2026-07-13,Hannigan Todd,"director, officer",Executive Chairman,P,300000.0,3.5866,1075980.0,26633334.0
-IRD,2026-07-23,YERXA BENJAMIN R,"director, officer",President,S,7429.0,2.97,22064.13,704106.0
-IRD,2026-07-23,SCHACHLE JOSEPH K,officer,Chief Operating Officer,S,4644.0,2.94,13653.36,291440.0
-IRD,2026-07-23,Magrath George,"director, officer",Chief Executive Officer,S,9475.0,2.9473,27925.67,1731869.0
-IRD,2026-07-23,Gagnon Robert E.,officer,Chief Financial Officer,S,7783.0,2.9477,22941.95,584375.0
-IRD,2026-09-03,Gagnon Robert E.,officer,Chief Financial Officer,S,28000.0,4.5433,127212.4,556375.0
-IRD,2026-09-30,Foundation Fighting Blindness Retinal Degeneration Fund,director,,S,556000.0,4.9568,2755980.8,3236171.0
-IRD,2026-10-23,SCHACHLE JOSEPH K,officer,Chief Operating Officer,S,4767.0,3.565,16994.35,286673.0
-IRD,2026-10-23,YERXA BENJAMIN R,"director, officer",President,S,7669.0,3.5514,27235.69,696437.0
-IRD,2026-10-23,YERXA BENJAMIN R,"director, officer",President,S,25520.0,3.5317,90128.98,670917.0
-IRD,2026-10-23,Gagnon Robert E.,officer,Chief Financial Officer,S,14000.0,3.5464,49649.6,542375.0
-IRD,2026-10-23,Magrath George,"director, officer",Chief Executive Officer,S,9591.0,3.585,34383.74,2038894.0
-IRD,2026-11-03,Magrath George,"director, officer",Chief Executive Officer,S,28258.0,3.8992,110183.59,2010636.0
-IRD,2026-12-01,Gagnon Robert E.,officer,Chief Financial Officer,S,7000.0,4.5798,32058.6,535375.0
-IRD,2026-12-03,Foundation Fighting Blindness Retinal Degeneration Fund,director,,S,500000.0,4.6,2300000.0,2736171.0
 IREN,2025-09-16,Guzowski Christopher,director,,S,11958.0,36.32,434314.56,39168.0
-IRON,2026-06-16,Yu Jonathan Yen-Wen,officer,Chief Operating Officer,S,11651.0,68.7582,801101.79,61285.0
-IRON,2026-06-16,Yu Jonathan Yen-Wen,officer,Chief Operating Officer,S,6961.0,69.918,486699.2,54324.0
 IRON,2026-06-18,Khara Rahul,officer,Chief Legal Officer,S,5400.0,69.9423,377688.42,54273.0
 IRON,2026-06-18,Khara Rahul,officer,Chief Legal Officer,S,1600.0,70.7257,113161.12,52673.0
 IRON,2026-06-18,Khara Rahul,officer,Chief Legal Officer,S,500.0,71.622,35811.0,52173.0
@@ -11222,13 +11183,13 @@ IT,2026-11-25,Rinello John J,officer,"EVP, Global Business Sales",S,656.0,188.17
 IT,2026-12-02,Genovese Yvonne,officer,"EVP, Bus. & Tech. Insights",S,769.0,185.89,142949.41,4915.0
 IT,2026-12-04,Safian Craig,officer,EVP & CFO,S,2474.0,194.235,480537.39,80636.0
 IT,2026-12-07,Rinello John J,officer,"EVP, Global Business Sales",S,820.0,188.015,154172.3,1360.0
+IT,2026-12-11,GRABE WILLIAM O,director,,S,892.0,178.23,158981.16,36501.0
 ITG,2026-07-02,Braun III Francis A,director,,P,1200.0,16.0,19200.0,1200.0
 ITG,2026-11-13,Brooks Michael George,director,,P,90000.0,5.62,505800.0,90000.0
 ITG,2026-11-13,Parrott Andrew,"director, officer",Chief Executive Officer,P,17500.0,5.62,98350.0,27343.0
 ITG,2026-11-13,Braun III Francis A,director,,P,3500.0,5.42,18970.0,12200.0
 ITG,2026-11-13,Giacalone Peter,director,,P,90000.0,5.65,508500.0,90000.0
 ITG,2026-11-13,LAPERCH WILLIAM G,director,,P,8809.807,5.68,50039.7,16309.807
-JACK,2026-06-18,King Mark James,"director, officer",Exec Chairman & Interim CEO,S,5911.0,12.53,74064.83,193178.0
 JACK,2026-07-21,King Mark James,"director, officer",Exec Chairman & Interim CEO,S,5626.0,14.7,82702.2,187552.0
 JACK,2026-08-14,King Mark James,"director, officer",Exec Chairman & Interim CEO,S,5647.0,18.5899,104977.17,181905.0
 JACK,2026-09-22,King Mark James,"director, officer",Exec Chairman & Interim CEO,S,5627.0,13.61,76583.47,176278.0
@@ -11275,6 +11236,7 @@ JHX,2026-11-25,Singh Jesse G,director,,S,26469.0,29.06,769189.14,117772.0
 JHX,2026-12-01,Singh Jesse G,director,,S,58427.0,29.06,1697888.62,117772.0
 JHX,2026-12-02,Singh Jesse G,director,,S,1501.0,29.02,43559.02,117772.0
 JHX,2026-12-04,Singh Jesse G,director,,S,5576.0,29.07,162094.32,117772.0
+JHX,2026-12-14,Beastrom Timothy,officer,Chief Legal Officer,S,4995.0,25.22,125973.9,17767.0
 JILL,2026-08-19,Webb Mark W.,officer,"EVP, CFO & COO",S,3745.0,20.3,76023.5,173048.2
 JILL,2026-08-20,Webb Mark W.,officer,"EVP, CFO & COO",S,2891.0,20.25,58542.75,170157.2
 JILL,2026-08-21,Webb Mark W.,officer,"EVP, CFO & COO",S,2448.0,20.12,49253.76,172605.2
@@ -11410,6 +11372,7 @@ KIDS,2026-11-30,Bailey David R,"director, officer",President and CEO,S,10000.0,3
 KIDS,2026-12-07,Hite Fred,"director, officer",COO and CFO,S,10000.0,33.18,331800.0,267477.0
 KIDS,2026-12-10,Odle Gregory A,officer,President of Scoliosis,S,15451.0,31.8,491341.8,172284.0
 KIDS,2026-12-11,Odle Gregory A,officer,President of Scoliosis,S,7049.0,32.54,229374.46,165235.0
+KIDS,2026-12-14,Hauser Joseph W,officer,Pres. Trauma & Def. Correction,S,5000.0,32.78,163900.0,189767.0
 KLAC,2026-08-04,Wilkinson Mary Beth,officer,"EVP, CLO and Secretary",S,4295.0,191.59,822879.05,35911.832
 KLAC,2026-08-04,Kirloskar Virendra A,officer,SVP & Chief Accounting Officer,S,1565.0,191.59,299838.35,12476.4479
 KLAC,2026-08-05,Wilkinson Mary Beth,officer,"EVP, CLO and Secretary",S,13802.0,195.5,2698291.0,22109.832
@@ -11424,6 +11387,7 @@ KLAC,2026-08-12,Higgins Bren D.,officer,EVP & Chief Financial Officer,S,31500.0,
 KLAC,2026-08-13,Lorig Brian,officer,"EVP, KLA Global Services",S,59586.0,208.13,12401634.18,77681.0919
 KLAC,2026-09-15,WALLACE RICHARD P,officer,President and CEO,S,72019.0,171.88,12378625.72,706924.5499
 KLAC,2026-11-10,WALLACE RICHARD P,officer,President and CEO,S,72014.0,149.02,10731526.28,634910.5499
+KLAC,2026-12-14,Higgins Bren D.,officer,EVP & Chief Financial Officer,S,22545.0,140.56,3168925.2,285270.4359
 KLAR,2026-08-26,Siemiatkowski Sebastian,"director, officer",Chief Executive Officer,P,692506.0,14.3669,9949164.45,25344322.0
 KLIC,2026-06-18,Wong Lester A,officer,Interim CEO and CFO,S,60000.0,121.7092,7302552.0,50743.0
 KMTS,2026-07-15,Webster Brian Daniel,"director, officer",See Remarks,S,11216.0,22.0105,246869.77,560721.0
@@ -11728,6 +11692,41 @@ KRT,2026-09-08,Cheng Marvin,"officer, 10% owner","VP-Manufacturing, Secy",S,2000
 KRT,2026-11-09,Guo Jian,"director, officer",Chief Financial Officer,P,162.0,37.06,6003.72,162.0
 KRT,2026-12-02,Yu Alan,"director, officer, 10% owner",Chief Executive Officer,P,12163.0,34.1268,415084.27,6109344.0
 KRT,2026-12-03,Yu Alan,"director, officer, 10% owner",Chief Executive Officer,P,20575.0,35.0858,721890.33,6129919.0
+KRYS,2026-06-25,Thomas John Charles,officer,"EVP, General Counsel",S,1000.0,347.27,347270.0,0.0
+KRYS,2026-08-14,ROSSI DINO A,director,,S,341.0,325.5985,111029.09,74659.0
+KRYS,2026-08-14,ROSSI DINO A,director,,S,2287.0,326.6028,746940.6,72372.0
+KRYS,2026-08-14,ROSSI DINO A,director,,S,5226.0,327.3939,1710960.52,67146.0
+KRYS,2026-08-14,ROSSI DINO A,director,,S,1687.0,328.5152,554205.14,65459.0
+KRYS,2026-08-14,ROSSI DINO A,director,,S,7428.0,329.6015,2448279.94,58031.0
+KRYS,2026-08-14,ROSSI DINO A,director,,S,4896.0,330.3558,1617422.0,53135.0
+KRYS,2026-08-14,ROSSI DINO A,director,,S,3095.0,331.4333,1025786.06,50040.0
+KRYS,2026-08-14,ROSSI DINO A,director,,S,40.0,333.23,13329.2,50000.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,520.0,354.54,184360.8,1326625.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,2006.0,355.5719,713277.23,1324619.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,3267.0,356.3679,1164253.93,1321352.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,3962.0,357.5742,1416708.98,1317390.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,3180.0,358.4203,1139776.55,1314210.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,3392.0,359.3862,1219037.99,1310818.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,2320.0,360.466,836281.12,1308498.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,1242.0,361.61,449119.62,1307256.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,1992.0,362.6527,722404.18,1305264.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,565.0,363.3404,205287.33,1304699.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,1329.0,364.4771,484390.07,1303370.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,826.0,365.4139,301831.88,1302544.0
+KRYS,2026-09-04,Krishnan Suma,"director, officer, 10% owner","President, R&D",S,399.0,366.556,146255.84,1302145.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,520.0,354.54,184360.8,1372023.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,2029.0,355.5719,721455.39,1369994.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,3297.0,356.3687,1174947.6,1366697.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,3981.0,357.5738,1423501.3,1362716.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,3143.0,358.4182,1126508.4,1359573.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,3357.0,359.3861,1206459.14,1356216.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,2266.0,360.463,816809.16,1353950.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,1214.0,361.6091,438993.45,1352736.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,2010.0,362.6504,728927.3,1350726.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,573.0,363.3424,208195.2,1350153.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,1358.0,364.4794,494963.03,1348795.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,847.0,365.4163,309507.61,1347948.0
+KRYS,2026-09-04,Krishnan Krish S,"director, officer, 10% owner",President and CEO,S,405.0,366.5567,148455.46,1347543.0
 KSS,2026-07-16,Steinmetz Mari,officer,"Sr. EVP, Chief People Officer",S,53.0,17.17,910.01,243119.0
 KSS,2026-08-03,Raymond Christie,officer,"Sr. EVP, Chief Marketing Off.",S,15000.0,20.0,300000.0,261720.0
 KSS,2026-08-03,Kent Jennifer J.,officer,"Sr. EVP, CLO & Corp. Sec.",S,22942.0,20.0,458840.0,234452.0
@@ -11815,7 +11814,6 @@ KURA,2026-11-17,Leoni Mollie,officer,Chief Medical Officer,S,22241.0,7.45,165695
 KURA,2026-11-17,Powl Brian T.,officer,Chief Commercial Officer,S,15254.0,7.45,113642.3,113265.0
 KURA,2026-11-17,FORD KATHLEEN,officer,Chief Operating Officer,S,3668.0,7.46,27363.28,132276.0
 KURA,2026-11-19,Powl Brian T.,officer,Chief Commercial Officer,S,448.0,7.27,3256.96,112817.0
-KVYO,2026-06-18,Whalen Amanda,officer,Chief Financial Officer,S,14000.0,13.23,185220.0,852192.0
 KVYO,2026-07-16,Whalen Amanda,officer,Chief Financial Officer,S,14000.0,17.75,248500.0,838192.0
 KVYO,2026-08-11,SUMMIT PARTNERS L P,10% owner,,S,5000000.0,17.71,88550000.0,0.0
 KVYO,2026-08-14,Whalen Amanda,officer,Chief Financial Officer,S,14000.0,18.47,258580.0,824192.0
@@ -12094,14 +12092,12 @@ LB,2026-08-07,LandBridge Holdings LLC,"director, 10% owner",,S,1250000.0,75.05,9
 LB,2026-08-07,Capobianco David N,"director, 10% owner",,S,1250000.0,75.05,93812500.0,0.0
 LB,2026-12-07,LandBridge Holdings LLC,"director, 10% owner",,S,1500000.0,80.0,120000000.0,0.0
 LB,2026-12-07,Capobianco David N,"director, 10% owner",,S,1500000.0,80.0,120000000.0,0.0
-LBRT,2026-07-01,Stock Michael,officer,Chief Financial Officer,S,9999.0,25.89,258874.11,773711.0
 LBRT,2026-07-28,Murti Arjun N,director,,P,14053.317,17.79,250008.51,41620.876
 LBRT,2026-08-03,Stock Michael,officer,Chief Financial Officer,S,3333.0,17.95,59827.35,770378.0
 LBRT,2026-08-04,Stock Michael,officer,Chief Financial Officer,S,3333.0,20.0,66660.0,767045.0
 LBRT,2026-09-01,Stock Michael,officer,Chief Financial Officer,S,6666.0,19.84,132253.44,760379.0
 LBRT,2026-10-01,Stock Michael,officer,Chief Financial Officer,S,3333.0,18.17,60560.61,757046.0
 LBRT,2026-10-06,Stock Michael,officer,Chief Financial Officer,S,3333.0,20.0,66660.0,753713.0
-LBRT,2026-10-26,Babcock Ken,director,,P,14500.0,15.4,223300.0,83258.0
 LBRT,2026-11-02,Stock Michael,officer,Chief Financial Officer,S,3333.0,16.74,55794.42,750380.0
 LBRT,2026-11-03,Gosney Ryan T,officer,Chief Accounting Officer,P,3000.0,15.0,45000.0,236327.0
 LBRT,2026-11-03,Gusek Ron,"director, officer",CEO and President,P,25000.0,15.0934,377335.0,1068702.0
@@ -12318,6 +12314,8 @@ LIFE,2026-11-16,Wang Lingke,"director, officer",President,S,22607.0,33.55,758464
 LIFE,2026-11-16,Capozzi Christopher M.,officer,Chief Financial Officer,S,26048.0,33.55,873910.4,614311.0
 LIFE,2026-11-18,Colis Peter George,"director, officer",CEO and Secretary,S,23367.0,32.45,758259.15,1484766.0
 LIFE,2026-11-18,Colis Peter George,"director, officer",CEO and Secretary,S,5348.0,32.95,176216.6,1479418.0
+LIFE,2026-11-19,Wang Lingke,"director, officer",President,S,99995.0,32.11,3210839.45,1498138.0
+LIFE,2026-11-19,Wang Lingke,"director, officer",President,S,18338.0,32.62,598185.56,1479800.0
 LIFE,2026-11-19,Colis Peter George,"director, officer",CEO and Secretary,S,26314.0,32.1,844679.4,1484104.0
 LIFE,2026-11-19,Colis Peter George,"director, officer",CEO and Secretary,S,4686.0,32.62,152857.32,1479418.0
 LIFE,2026-11-20,Colis Peter George,"director, officer",CEO and Secretary,S,15621.0,31.48,491749.08,1494797.0
@@ -12516,7 +12514,9 @@ LOVE,2026-06-18,HEYER ANDREW R,director,,P,30000.0,14.68,440400.0,293259.0
 LOVE,2026-06-22,Nelson Shawn David,"director, officer",Chief Executive Officer,P,1830.0,13.64,24961.2,205644.0
 LOVE,2026-06-22,Fox Mary,officer,President,P,1720.0,14.41,24785.2,71674.0
 LOVE,2026-07-17,Mehra Vineet,director,,S,5000.0,18.3817,91908.5,17992.0
+LOVE,2026-12-14,Farag Andrew,officer,EVP and CFO,P,6899.0,6.015,41497.49,6899.0
 LOVE,2026-12-14,Fox Mary,officer,President,P,1625.0,6.055,9839.38,73299.0
+LOVE,2026-12-15,Nelson Shawn David,"director, officer",Chief Executive Officer,P,1700.0,5.98,10166.0,207344.0
 LPG,2026-06-30,Hansen Tim Truels,officer,Chief Commercial Officer,S,20000.0,35.3763,707526.0,157842.0
 LPG,2026-08-11,Hansen Tim Truels,officer,Chief Commercial Officer,S,25000.0,45.044,1126100.0,157675.0
 LPG,2026-09-08,Young Theodore B.,officer,Chief Financial Officer,S,9081.0,53.247,483536.01,124713.0
@@ -12740,6 +12740,7 @@ LZ,2026-08-21,Watson Noel Bertram,officer,Chief Operating Officer & CFO,S,83629.
 LZ,2026-11-17,Miller Nicole,officer,CHIEF LEGAL OFFICER,S,32914.0,4.81,158316.34,864452.0
 M,2026-06-24,Edwards Thomas Jr.,officer,"EVP, COO & CFO",S,16419.0,24.8935,408726.38,20000.0
 M,2026-06-25,Griscom Paul,officer,SVP and Controller,S,10077.0,25.6304,258277.54,25373.0
+M,2026-12-15,Bron Olivier,officer,"CEO, Bloomingdale's",S,9000.0,18.3789,165410.1,22318.0
 MAIR,2026-08-25,BERTARELLI ERNESTO,10% owner,,P,8770524.0,24.97,218999984.28,46387522.0
 MAIR,2026-08-25,La Force Andrew Hudson III,director,,P,20000.0,27.84,556800.0,36713.0
 MANE,2026-08-12,CHILDS JOHN W,director,,S,15000.0,106.14,1592100.0,279117.0
@@ -12846,14 +12847,6 @@ MATW,2026-08-20,Nauman J Michael,director,,P,1900.0,21.96,41724.0,9081.0
 MATW,2026-08-24,Nauman J Michael,director,,P,1000.0,21.08,21080.0,10081.0
 MATW,2026-09-11,Nauman J Michael,director,,P,1000.0,19.99,19990.0,11081.0
 MATW,2026-12-02,Gackenbach Steven D,officer,"Sr Advisor, Memorialization",S,13800.0,19.34,266892.0,111669.0
-MAX,2026-07-16,Yi Steven,"director, officer",See Remarks,S,82457.0,14.3901,1186564.48,2472023.0
-MAX,2026-07-17,Yi Steven,"director, officer",See Remarks,S,12333.0,14.1973,175095.3,2459690.0
-MAX,2026-07-20,Nonko Eugene,director,,S,4952.0,13.8701,68684.74,885622.0
-MAX,2026-07-20,Nonko Eugene,director,,S,9524.0,13.8238,131657.87,1080160.0
-MAX,2026-07-21,Nonko Eugene,director,,S,4952.0,14.3317,70970.58,880670.0
-MAX,2026-07-21,Nonko Eugene,director,,S,9524.0,14.3296,136475.11,1070636.0
-MAX,2026-07-22,Nonko Eugene,director,,S,4952.0,13.8123,68398.51,875718.0
-MAX,2026-07-22,Nonko Eugene,director,,S,9524.0,13.7127,130599.75,1061112.0
 MAX,2026-07-27,Nonko Eugene,director,,S,3282.0,13.2761,43572.16,872436.0
 MAX,2026-07-27,Nonko Eugene,director,,S,8205.0,13.2764,108932.86,1052907.0
 MAX,2026-07-28,Nonko Eugene,director,,S,6622.0,13.8592,91775.62,865814.0
@@ -12913,6 +12906,8 @@ MAX,2026-09-21,Nonko Eugene,director,,S,6667.0,10.5319,70216.18,861217.0
 MAX,2026-09-22,Nonko Eugene,director,,S,1067.0,10.7874,11510.16,800821.0
 MAX,2026-09-22,Nonko Eugene,director,,S,6667.0,10.7776,71854.26,854550.0
 MAX,2026-09-25,Yeh Kuanling Amy,officer,Chief Technology Officer,S,3000.0,9.4,28200.0,546091.0
+MAX,2026-10-08,Yi Steven,"director, officer",See Remarks,S,24000.0,10.0393,240943.2,2315740.0
+MAX,2026-10-09,Yi Steven,"director, officer",See Remarks,S,2033.0,11.0068,22376.82,2313707.0
 MAX,2026-10-12,Nonko Eugene,director,,S,1067.0,10.1447,10824.39,799754.0
 MAX,2026-10-12,Nonko Eugene,director,,S,6667.0,10.1495,67666.72,847883.0
 MAX,2026-10-13,Nonko Eugene,director,,S,1067.0,10.122,10800.17,798687.0
@@ -12966,6 +12961,12 @@ MAX,2026-11-24,Nonko Eugene,director,,S,3282.0,13.4957,44292.89,618160.0
 MAX,2026-11-24,Nonko Eugene,director,,S,8205.0,13.4997,110765.04,384874.0
 MAX,2026-11-25,Nonko Eugene,director,,S,3282.0,13.1372,43116.29,614878.0
 MAX,2026-11-25,Nonko Eugene,director,,S,8205.0,13.118,107633.19,376669.0
+MAX,2026-12-11,Yi Steven,"director, officer",See Remarks,S,21076.0,12.6533,266680.95,1872631.0
+MAX,2026-12-11,Yi Steven,"director, officer",See Remarks,S,28924.0,13.3409,385872.19,1843707.0
+MAX,2026-12-11,Nonko Eugene,director,,S,20016.0,12.6675,253552.68,594862.0
+MAX,2026-12-11,Nonko Eugene,director,,S,12285.0,13.403,164655.86,582577.0
+MAX,2026-12-11,Nonko Eugene,director,,S,35795.0,12.6682,453458.22,340874.0
+MAX,2026-12-11,Nonko Eugene,director,,S,15886.0,13.3556,212167.06,324988.0
 MAZE,2026-06-22,Coloma Jason V,"director, officer",Chief Executive Officer,S,1953.0,26.0015,50780.93,342944.0
 MAZE,2026-06-22,Coloma Jason V,"director, officer",Chief Executive Officer,S,2040.0,26.0,53040.0,25930.0
 MAZE,2026-06-23,Coloma Jason V,"director, officer",Chief Executive Officer,S,23865.0,26.0496,621673.7,319079.0
@@ -13027,24 +13028,6 @@ MBX,2026-11-10,Hoerter Steven L.,"director, officer","Chairman, President and CE
 MCHP,2026-08-17,Bjornholt James Eric,officer,SENIOR CORPORATE VP AND CFO,S,837.0,80.26,67177.62,30960.0
 MCHP,2026-08-25,Bjornholt James Eric,officer,SENIOR CORPORATE VP AND CFO,S,4112.0,75.32,309715.84,28573.0
 MCHP,2026-11-23,Bjornholt James Eric,officer,SENIOR CORPORATE VP AND CFO,S,3100.0,60.59,187829.0,28573.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,198.0,345.42,68393.16,6302.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,309.0,346.19,106972.71,5993.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,223.0,347.55,77503.65,5770.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,650.0,348.74,226681.0,5120.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,899.0,349.59,314281.41,4221.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,1142.0,350.62,400408.04,3079.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,477.0,351.51,167670.27,2602.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,98.0,352.51,34545.98,2504.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,252.0,353.85,89170.2,2252.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,127.0,354.84,45064.68,2125.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,85.0,355.65,30230.25,2040.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,48.0,356.65,17119.2,1992.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,108.0,357.91,38654.28,1884.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,113.0,359.35,40606.55,1771.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,29.0,360.67,10459.43,1742.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,105.0,362.22,38033.1,1637.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,134.0,363.07,48651.38,1503.0
-MDB,2026-06-16,BERRY MICHAEL J,officer,Chief Financial Officer,S,3.0,363.87,1091.61,1500.0
 MDB,2026-06-17,Cochran Hope F,director,,S,1566.0,344.05,538782.3,25444.0
 MDB,2026-06-30,MERRIMAN DWIGHT A,director,,S,1130.0,334.25,377702.5,982953.0
 MDB,2026-07-01,Cochran Hope F,director,,S,1000.0,350.0,350000.0,29326.0
@@ -13330,7 +13313,6 @@ META,2026-12-07,Olivan Javier,officer,Chief Operating Officer,S,408.0,638.48,260
 METC,2026-08-06,"DISCOVERY CAPITAL MANAGEMENT, LLC / CT",10% owner,,S,500000.0,9.57,4785000.0,4811360.0
 METC,2026-12-10,Jenkins Evan H,"director, officer","Director, CAO, and Secretary",P,8971.787,5.57,49972.85,32295.569
 MFP,2026-08-17,Nerbonne Robert A,director,,P,10900.0,45.05,491045.0,32371.0
-MGNI,2026-08-14,Caine Paul,director,,S,7500.0,25.0,187500.0,149901.0
 MGNI,2026-08-26,Harden Sarah Patricia,director,,S,30550.0,23.31,712120.5,133187.0
 MGNI,2026-08-28,Harden Sarah Patricia,director,,S,18436.0,24.0,442464.0,114751.0
 MGNI,2026-09-01,Buonasera David,officer,CHIEF TECHNOLOGY OFFICER,S,5371.0,23.42,125788.82,247363.0
@@ -13359,8 +13341,9 @@ MGNI,2026-11-17,Caine Paul,director,,S,17494.0,28.63,500853.22,107407.0
 MGNI,2026-11-19,Buonasera David,officer,CHIEF TECHNOLOGY OFFICER,S,1148.0,27.8,31914.4,229819.0
 MGNI,2026-12-07,Buckley Sean Patrick,officer,See Remarks,S,28703.0,30.09,863673.27,270250.0
 MGNI,2026-12-10,Saltz Aaron,officer,CHIEF LEGAL OFFICER,S,10188.0,31.1,316846.8,198977.0
+MGNI,2026-12-11,Buckley Sean Patrick,officer,See Remarks,S,20530.0,31.3,642589.0,249720.0
+MGNI,2026-12-15,Spillane Robert F,director,,S,9429.0,30.305,285745.84,57715.0
 MIR,2026-09-02,Schopfer Brian,officer,Chief Financial Officer,P,20000.0,15.6,312000.0,933290.0
-MIRM,2026-06-17,Howe Jolanda,officer,"SVP, GLOBAL CONTROLLER",S,2594.0,101.95,264458.3,5835.0
 MIRM,2026-07-01,Howe Jolanda,officer,"SVP, GLOBAL CONTROLLER",S,2721.0,120.0,326520.0,3114.0
 MIRM,2026-07-06,Peetz Christopher,"director, officer",CHIEF EXECUTIVE OFFICER,S,12134.0,121.65,1476101.1,202175.0
 MIRM,2026-07-06,Peetz Christopher,"director, officer",CHIEF EXECUTIVE OFFICER,S,4181.0,122.34,511503.54,197994.0
@@ -13407,8 +13390,6 @@ MLAB,2026-06-22,Sakys John,officer,CFO,S,2827.0,89.502,253022.15,19785.0
 MLAB,2026-08-13,Sullivan John James,director,,S,7093.0,112.8,800090.4,17834.0
 MLAB,2026-08-13,Kadia Siddhartha,officer,President and CEO,P,7093.0,112.8,800090.4,7093.0
 MLAB,2026-08-13,Tripeny R Tony,director,,P,900.0,113.69,102321.0,6298.0
-MLTX,2026-06-17,Bodenstedt Matthias,officer,Chief Financial Officer,S,15082.0,19.68,296813.76,1157349.0
-MLTX,2026-06-18,Bodenstedt Matthias,officer,Chief Financial Officer,S,2794.0,19.6,54762.4,1154555.0
 MLTX,2026-06-22,Bodenstedt Matthias,officer,Chief Financial Officer,S,39120.0,22.04,862204.8,1115435.0
 MLTX,2026-07-01,Santos da Silva Jorge,"director, officer",Chief Executive Officer,S,47775.0,20.03,956933.25,2877118.0
 MLTX,2026-07-09,Santos da Silva Jorge,"director, officer",Chief Executive Officer,S,33936.0,20.01,679059.36,2843182.0
@@ -13423,8 +13404,6 @@ MLYS,2026-06-30,Congleton Jon,"director, officer",Chief Executive Officer,S,5800
 MLYS,2026-06-30,Congleton Jon,"director, officer",Chief Executive Officer,S,17000.0,26.8174,455895.8,614321.0
 MLYS,2026-07-09,Rodman David Malcom,officer,Chief Medical Officer,S,2171.0,30.3,65781.3,57733.0
 MLYS,2026-07-13,Congleton Jon,"director, officer",Chief Executive Officer,S,10700.0,27.2375,291441.25,603621.0
-MLYS,2026-07-13,Rodman David Malcom,officer,Chief Medical Officer,S,14058.0,27.5798,387716.83,57733.0
-MLYS,2026-07-15,Rodman David Malcom,officer,Chief Medical Officer,S,6349.0,26.6112,168954.51,51384.0
 MLYS,2026-07-17,Rodman David Malcom,officer,Chief Medical Officer,S,416.0,26.53,11036.48,51384.0
 MLYS,2026-07-21,Warren Eric,officer,Chief Commercial Officer,S,7438.0,26.8735,199885.09,38400.0
 MLYS,2026-08-10,Rodman David Malcom,officer,Chief Medical Officer,S,2170.0,27.09,58785.3,51384.0
@@ -13446,6 +13425,7 @@ MNDY,2026-11-12,Abrahami Avishai,director,,S,900.0,76.1156,68504.04,266405.0
 MNDY,2026-11-12,Abrahami Avishai,director,,S,5800.0,77.0639,446970.62,260605.0
 MNDY,2026-11-12,Abrahami Avishai,director,,S,800.0,77.7167,62173.36,259805.0
 MNDY,2026-12-02,George James Case,officer,CRO,S,652.0,76.38,49799.76,8026.0
+MNDY,2026-12-14,George James Case,officer,CRO,S,819.0,63.79,52244.01,47769.0
 MNKD,2026-07-17,Thomson David,officer,EVP Genl Counsel & Secretary,S,24109.0,4.05,97641.45,797554.0
 MNKD,2026-07-17,Binder Steven B.,director,,S,52485.0,4.06,213089.1,824918.0
 MNKD,2026-08-07,Binder Steven B.,director,,S,39051.0,4.06,158547.06,785867.0
@@ -13506,9 +13486,6 @@ MOBI,2026-12-08,Ellison Douglas T,officer,Chief Commercial Officer,P,2000.0,17.3
 MOBI,2026-12-09,Ellison Douglas T,officer,Chief Commercial Officer,P,2000.0,18.0,36000.0,15310.0
 MOBX,2026-07-16,SANSONE PHILIP,"director, officer",Chief Executive Officer,S,9301.0,1.8669,17364.04,166130.0
 MOBX,2026-10-08,SANSONE PHILIP,"director, officer",Chief Executive Officer,S,2614.0,1.1223,2933.69,163516.0
-MOD,2026-06-16,ASHLEMAN ERIC D,director,,S,4550.0,286.266,1302510.3,52800.0
-MOD,2026-06-16,ASHLEMAN ERIC D,director,,S,4511.0,287.448,1296677.93,48289.0
-MOD,2026-06-16,ASHLEMAN ERIC D,director,,S,5939.0,291.122,1728973.56,42350.0
 MOD,2026-06-18,Agen Brian Jon,officer,"VP, CHRO",S,123.0,284.7984,35030.2,104502.0
 MOD,2026-06-18,Agen Brian Jon,officer,"VP, CHRO",S,577.0,286.0551,165053.79,103925.0
 MOD,2026-06-18,Agen Brian Jon,officer,"VP, CHRO",S,400.0,287.353,114941.2,103525.0
@@ -13766,7 +13743,6 @@ MRX,2026-11-17,Lowitt Ian T,"director, officer",Chief Executive Officer,S,100.0,
 MRX,2026-12-07,Van Den Born Simon,officer,President,S,4581.0,61.8517,283342.64,1428039.0
 MRX,2026-12-07,Van Den Born Simon,officer,President,S,7432.0,63.0024,468233.84,1420607.0
 MRX,2026-12-07,Van Den Born Simon,officer,President,S,10443.0,63.9313,667634.57,1410164.0
-MSTR,2026-06-17,Patten Jarrod M,director,,S,1500.0,121.31,181965.0,28406.0
 MSTR,2026-06-22,Le Phong,"director, officer",President & CEO,P,11000.0,90.796,998756.0,11000.0
 MSTR,2026-06-23,Patten Jarrod M,director,,S,1500.0,106.08,159120.0,28406.0
 MSTR,2026-07-22,Patten Jarrod M,director,,S,1250.0,100.0,125000.0,28406.0
@@ -13799,6 +13775,7 @@ MSTR,2026-11-04,Patten Jarrod M,director,,S,950.0,139.0,132050.0,29356.0
 MSTR,2026-11-04,Patten Jarrod M,director,,S,950.0,141.0,133950.0,28406.0
 MSTR,2026-12-08,Chow Thomas C.,officer,EVP & General Counsel,S,89.0,64.99,5784.11,2854.0
 MSTR,2026-12-08,Chow Thomas C.,officer,EVP & General Counsel,S,817.0,63.566,51933.42,2037.0
+MSTR,2026-12-11,Patten Jarrod M,director,,S,950.0,61.355,58287.25,28406.0
 MTRN,2026-08-07,Vijayvargiya Jugal K.,"director, officer",President and CEO,S,1375.0,287.668,395543.5,139660.0
 MTRN,2026-08-07,Vijayvargiya Jugal K.,"director, officer",President and CEO,S,287.0,288.288,82738.66,139373.0
 MTRN,2026-08-07,Vijayvargiya Jugal K.,"director, officer",President and CEO,S,11174.0,290.123,3241834.4,128199.0
@@ -14076,6 +14053,7 @@ MXL,2026-08-17,SEENDRIPU KISHORE,"director, officer, 10% owner","Chairman, Presi
 MYGN,2026-11-18,Davis Mark Steven,director,,S,6100.0,5.615,34251.5,100565.0
 NABL,2026-12-03,Pai Kathleen,officer,"EVP, Chief People Officer",S,6405.0,5.51,35291.55,609685.0
 NABL,2026-12-04,Pai Kathleen,officer,"EVP, Chief People Officer",S,6405.0,5.66,36252.3,603280.0
+NABL,2026-12-14,Pai Kathleen,officer,"EVP, Chief People Officer",S,7100.0,5.26,37346.0,596180.0
 NAMS,2026-06-22,Kooij Louise Frederika,officer,Chief Accounting Officer,S,39700.0,30.2,1198940.0,24653.0
 NAMS,2026-06-22,Kooij Louise Frederika,officer,Chief Accounting Officer,S,300.0,30.73,9219.0,24353.0
 NAMS,2026-07-20,Kooij Louise Frederika,officer,Chief Accounting Officer,S,70200.0,29.96,2103192.0,59153.0
@@ -14088,22 +14066,6 @@ NAMS,2026-09-30,Kastelein Johannes Jacob Pieter,"director, officer",Chief Scient
 NAMS,2026-11-24,Kastelein Johannes Jacob Pieter,"director, officer",Chief Scientific Officer,S,24784.0,25.03,620343.52,69302.0
 NAMS,2026-11-30,Kastelein Johannes Jacob Pieter,"director, officer",Chief Scientific Officer,S,49970.0,25.05,1251748.5,69302.0
 NAT,2026-12-01,Hansson Alexander,director,,P,200000.0,6.87,1374000.0,6500000.0
-NAVN,2026-06-16,Janmohamed Arif,director,,S,398546.0,19.13,7624184.98,2358312.0
-NAVN,2026-06-16,"Lightspeed Venture Partners Select II, L.P.",10% owner,,S,398546.0,19.13,7624184.98,2358312.0
-NAVN,2026-06-16,"Lightspeed Venture Partners X, L.P.",10% owner,,S,398546.0,19.13,7624184.98,2358312.0
-NAVN,2026-06-17,Janmohamed Arif,director,,S,47984.0,18.71,897780.64,2310328.0
-NAVN,2026-06-17,Janmohamed Arif,director,,S,29339.0,19.64,576217.96,2280989.0
-NAVN,2026-06-17,"Lightspeed Venture Partners Select II, L.P.",10% owner,,S,47984.0,18.71,897780.64,2310328.0
-NAVN,2026-06-17,"Lightspeed Venture Partners Select II, L.P.",10% owner,,S,29339.0,19.64,576217.96,2280989.0
-NAVN,2026-06-17,"Lightspeed Venture Partners X, L.P.",10% owner,,S,47984.0,18.71,897780.64,2310328.0
-NAVN,2026-06-17,"Lightspeed Venture Partners X, L.P.",10% owner,,S,29339.0,19.64,576217.96,2280989.0
-NAVN,2026-06-22,Sindicich Michael Eric,officer,President,S,2176.0,21.0604,45827.43,548318.0
-NAVN,2026-06-22,Twig Ilan Ezra,"director, officer",Chief Technology Officer,S,24726.0,21.0635,520816.1,805860.0
-NAVN,2026-06-22,Cohen Ariel M.,"director, officer",Chairperson and CEO,S,41530.0,21.0648,874821.14,1254731.0
-NAVN,2026-07-01,"Lightspeed Venture Partners Select II, L.P.",10% owner,,S,10569.0,24.65,260525.85,0.0
-NAVN,2026-07-01,"Lightspeed Venture Partners X, L.P.",10% owner,,S,10569.0,24.65,260525.85,0.0
-NAVN,2026-07-08,"Lightspeed Venture Partners Select II, L.P.",10% owner,,S,8983.0,25.36,227808.88,0.0
-NAVN,2026-07-08,"Lightspeed Venture Partners X, L.P.",10% owner,,S,8983.0,25.36,227808.88,0.0
 NAVN,2026-08-27,Cohen Ariel M.,"director, officer",Chairperson and CEO,S,168378.0,30.1441,5075603.27,1086242.0
 NAVN,2026-08-27,Cohen Ariel M.,"director, officer",Chairperson and CEO,S,75000.0,30.1441,2260807.5,0.0
 NAVN,2026-08-27,Cohen Ariel M.,"director, officer",Chairperson and CEO,S,75000.0,30.1441,2260807.5,0.0
@@ -14681,8 +14643,6 @@ NMAX,2026-09-22,CONYERS INVESTMENTS LLC,10% owner,,S,22000.0,11.072,243584.0,219
 NMAX,2026-09-23,CONYERS INVESTMENTS LLC,10% owner,,S,350.0,11.03,3860.5,21965289.0
 NMAX,2026-09-24,CONYERS INVESTMENTS LLC,10% owner,,S,441.0,11.02,4859.82,21964848.0
 NMAX,2026-09-25,CONYERS INVESTMENTS LLC,10% owner,,S,2191.0,11.05,24210.55,21962657.0
-NN,2026-06-16,Insley Susan Brasse,officer,Chief Operating Officer,S,849.0,19.36,16436.64,169424.0
-NN,2026-06-16,Sorond Mariam,"director, officer","CEO, President and Director",S,2830.0,18.3314,51877.86,1241665.0
 NN,2026-06-24,Insley Susan Brasse,officer,Chief Operating Officer,S,2370.0,17.1316,40601.89,167054.0
 NN,2026-06-29,Shams Sammaad,officer,Chief Accounting Officer,S,2006.0,17.8354,35777.81,70944.0
 NN,2026-09-03,Sorond Mariam,"director, officer","CEO, President and Director",S,2831.0,14.7166,41662.69,1168961.0
@@ -14694,11 +14654,13 @@ NN,2026-09-17,Shams Sammaad,officer,Chief Accounting Officer,S,1576.0,14.6415,23
 NN,2026-09-23,Gray Timothy,officer,Chief Financial Officer,S,11099.0,14.6444,162538.2,120687.0
 NN,2026-09-24,Insley Susan Brasse,officer,Chief Operating Officer,S,2370.0,14.2202,33701.87,163835.0
 NN,2026-12-01,Sorond Mariam,"director, officer","CEO, President and Director",S,69853.0,11.1883,781536.32,1099108.0
+NN,2026-12-14,Black James S,officer,General Counsel,S,1878.0,8.7204,16376.91,87932.0
 NNE,2026-09-01,Yu Jiang,"director, officer, 10% owner",President and Chairman,S,332569.0,17.4454,5801799.23,7891431.0
 NNE,2026-09-01,Walker James John,"director, officer",Chief Executive Officer,S,25000.0,17.4426,436065.0,660000.0
 NNE,2026-09-02,Yu Jiang,"director, officer, 10% owner",President and Chairman,S,141931.0,17.4849,2481649.34,7749500.0
 NNE,2026-09-03,Walker James John,"director, officer",Chief Executive Officer,S,25000.0,17.7667,444167.5,635000.0
 NNE,2026-12-03,Law Tsun Yee,director,,S,6396.0,9.8739,63153.46,75000.0
+NOG,2026-06-22,Akradi Bahram,director,,P,25760.0,19.3999,499741.42,1713444.0
 NOVT,2026-07-02,Glastra Matthijs,"director, officer",Chief Executive Officer,S,3024.0,160.13,484233.12,33237.0
 NOVT,2026-07-02,Glastra Matthijs,"director, officer",Chief Executive Officer,S,1672.0,161.28,269660.16,31565.0
 NOVT,2026-07-02,Glastra Matthijs,"director, officer",Chief Executive Officer,S,1167.0,162.01,189065.67,30398.0
@@ -14795,6 +14757,7 @@ NTAP,2026-11-10,O'Callahan Elizabeth M,officer,"EVP, Chief Admin. Officer",S,100
 NTAP,2026-11-16,CERNUDA CESAR,officer,President,S,2609.0,178.9,466750.1,47231.0
 NTAP,2026-12-01,Ahuja Deepak,director,,S,2707.0,172.15,466010.05,10107.0
 NTAP,2026-12-10,O'Callahan Elizabeth M,officer,"EVP, Chief Admin. Officer",S,1000.0,180.52,180520.0,29904.0
+NTAP,2026-12-11,De Lorenzo Daniel,officer,"SVP, Chief Accounting Officer",S,2537.0,172.49,437607.13,0.0
 NTCT,2026-08-11,DOWNING JOHN,officer,"EVP, Worldwide Sales Ops",S,8000.0,38.41,307280.0,127809.0
 NTCT,2026-08-17,Munshi Sanjay,officer,Chief Operating Officer,S,2269.0,39.27,89103.63,6729.0
 NTCT,2026-08-25,SZABADOS MICHAEL,director,,S,4000.0,37.7,150800.0,41654.0
@@ -14842,7 +14805,6 @@ NTLA,2026-08-21,LEONARD JOHN M,"director, officer",President and CEO,S,2785.0,13
 NTLA,2026-10-02,Dube Michael P,officer,"VP, Chief Accounting Officer",S,1864.0,12.43,23169.52,65022.0
 NTLA,2026-11-02,LEONARD JOHN M,"director, officer",President and CEO,S,9000.0,11.99,107910.0,1138064.0
 NTRA,2026-08-10,Fesko John,officer,"PRESIDENT, CHIEF BUS. OFFICER",S,6517.0,321.53,2095411.01,197257.0
-NTRA,2026-08-10,Sheena Jonathan,director,,S,6000.0,325.3237,1951942.2,230464.0
 NTRA,2026-09-01,Moshkevich Solomon,officer,"PRESIDENT, CLINICALDIAGNOSTICS",S,1000.0,319.7582,319758.2,128019.0
 NTRA,2026-09-01,Moshkevich Solomon,officer,"PRESIDENT, CLINICALDIAGNOSTICS",S,1400.0,320.9225,449291.5,126619.0
 NTRA,2026-09-01,Moshkevich Solomon,officer,"PRESIDENT, CLINICALDIAGNOSTICS",S,600.0,321.9067,193144.02,126019.0
@@ -15020,6 +14982,7 @@ NTRA,2026-11-11,Sheena Jonathan,director,,S,240.0,319.2167,76612.01,7740.0
 NTRA,2026-11-11,Sheena Jonathan,director,,S,120.0,320.0683,38408.2,7620.0
 NTRA,2026-11-11,Sheena Jonathan,director,,S,80.0,322.875,25830.0,7540.0
 NTRA,2026-11-11,Sheena Jonathan,director,,S,40.0,324.76,12990.4,7500.0
+NTRA,2026-12-14,Chapman Rowan E,director,,S,345.0,289.1,99739.5,4386.0
 NTSK,2026-07-08,"ICONIQ Strategic Partners VIII Holdings, L.P.",10% owner,,P,200.0,11.665,2333.0,200.0
 NTSK,2026-07-08,"ICONIQ Strategic Partners VIII Holdings, L.P.",10% owner,,P,610091.0,11.824,7213715.98,610291.0
 NTSK,2026-07-08,Griffith William J.G.,"director, 10% owner",,P,610291.0,11.824,7216080.78,610291.0
@@ -15138,6 +15101,8 @@ NVT,2026-08-05,Wozniak Beth,officer,Chair & CEO,S,3240.0,165.3376,535693.82,5561
 NVT,2026-08-05,Wacker Randolph A.,officer,SVP & Chief Accounting Officer,S,22524.713,164.62,3708018.25,27440.9256
 NVT,2026-08-10,van der Kolk Robert J.,officer,President of EMEA and APAC,S,5858.0,164.3201,962587.15,27386.8957
 NVT,2026-11-09,Parker Herbert K,director,,P,3000.0,113.145,339435.0,19853.0
+NWGL,2026-06-25,HRT FINANCIAL LP,10% owner,,P,172579.0,0.023,3969.32,496426.0
+NWGL,2026-06-26,HRT FINANCIAL LP,10% owner,,S,21150.0,0.249,5266.35,451934.0
 NWL,2026-08-06,Turner Bradford R,officer,Chief Legal & Admin. Officer,S,100000.0,6.16,616000.0,433398.0
 NWL,2026-11-16,Peterson Christopher H,"director, officer",President & CEO,S,50000.0,5.9,295000.0,2924478.0
 NWL,2026-12-02,Turner Bradford R,officer,Chief Legal & Admin. Officer,S,50000.0,7.01,350500.0,383398.0
@@ -15195,6 +15160,7 @@ OBIO,2026-08-03,Sherman Darren,"director, officer",See Remarks,S,15000.0,4.09,61
 OBIO,2026-08-26,Sherman Darren,"director, officer",See Remarks,P,2000.0,5.33,10660.0,2000.0
 OBIO,2026-09-01,Sherman Darren,"director, officer",See Remarks,S,15000.0,4.94,74100.0,1134402.0
 OBIO,2026-09-03,Hochman David P,"director, officer",See Remarks,P,10000.0,4.79,47900.0,1070746.0
+OBIO,2026-10-01,Sherman Darren,"director, officer",See Remarks,S,15000.0,6.36,95400.0,1119402.0
 OBIO,2026-11-02,Sherman Darren,"director, officer",See Remarks,S,15000.0,5.74,86100.0,1104402.0
 OBIO,2026-11-09,"RTW INVESTMENTS, LP",10% owner,,P,1200000.0,5.0,6000000.0,10756063.0
 OBIO,2026-11-09,Fain Eric S,director,,P,20000.0,5.0,100000.0,119630.0
@@ -15238,9 +15204,6 @@ OFRM,2026-11-18,Garner Jennifer Anne,director,,P,8000.0,11.698,93584.0,1796861.0
 OFRM,2026-11-18,Morris Scott James,director,,P,12000.0,11.81,141720.0,24307.0
 OFRM,2026-11-19,Garner Jennifer Anne,director,,P,2000.0,12.2136,24427.2,1798861.0
 OFRM,2026-12-01,Curtis Cassandra Nicole,"director, officer",Chief Innovation Officer,S,3535.0,12.0,42420.0,429305.0
-OKLO,2026-09-28,Hanson John,officer,Chief of Staff,S,1100.0,37.39,41129.0,361350.0
-OKLO,2026-09-28,Renner Alexandra,officer,Chief Product Officer,S,1100.0,37.39,41129.0,477595.0
-OKLO,2026-09-28,Goodwin William Carroll Murphy,officer,Chief Strategy Officer,S,1775.0,37.39,66367.25,46787.0
 OKLO,2026-10-01,Cochran Caroline,"director, officer, 10% owner","Co-Founder, COO",S,40000.0,36.64,1465600.0,358039.0
 OKLO,2026-10-01,Cochran Caroline,"director, officer, 10% owner","Co-Founder, COO",S,20000.0,37.07,741400.0,509479.0
 OKLO,2026-10-01,Cochran Caroline,"director, officer, 10% owner","Co-Founder, COO",S,40000.0,36.19,1447600.0,391533.0
@@ -15297,6 +15260,8 @@ OKLO,2026-12-01,DeWitte Jacob,"director, officer, 10% owner","Co-Founder, CEO",S
 OKLO,2026-12-04,Narayanadas Vivek,officer,General Counsel & Secretary,S,567.0,21.5892,12241.08,11741.0
 OKLO,2026-12-07,Narayanadas Vivek,officer,General Counsel & Secretary,S,224.0,19.26,4314.24,11517.0
 OKLO,2026-12-09,Narayanadas Vivek,officer,General Counsel & Secretary,S,348.0,20.0278,6969.67,11856.0
+OKLO,2026-12-14,Renner Alexandra,officer,Chief Product Officer,S,504.0,18.9225,9536.94,599148.0
+OKLO,2026-12-14,Hanson John,officer,Chief of Staff,S,489.0,18.9225,9253.1,362513.0
 OKTA,2026-06-18,Kelleher Eric Robert,officer,See Remarks,S,200.0,107.975,21595.0,23395.0
 OKTA,2026-06-18,Kelleher Eric Robert,officer,See Remarks,S,400.0,109.005,43602.0,22995.0
 OKTA,2026-06-18,Kelleher Eric Robert,officer,See Remarks,S,1000.0,111.0467,111046.7,21995.0
@@ -15356,6 +15321,7 @@ OKTA,2026-12-10,Addison Jonathan James,officer,Chief Revenue Officer,S,200.0,211
 OKTA,2026-12-10,Addison Jonathan James,officer,Chief Revenue Officer,S,200.0,212.82,42564.0,0.0
 OLED,2026-08-18,LACERTE LAWRENCE,director,,S,4653.0,84.94,395225.82,114810.0
 OLED,2026-08-18,LACERTE LAWRENCE,director,,S,314.0,85.56,26865.84,114496.0
+OLLI,2026-12-11,Helm Robert F,officer,SVP/CFO,S,5248.0,100.0,524800.0,4900.0
 OLMA,2026-07-23,Harmon Cyrus,director,,S,12500.0,11.579,144737.5,715270.0
 OLMA,2026-07-24,Harmon Cyrus,director,,S,12500.0,11.714,146425.0,702770.0
 OMCL,2026-07-15,LIPPS RANDALL A,"director, officer","CHAIRMAN, CEO",S,10000.0,47.0,470000.0,345861.0
@@ -15535,6 +15501,9 @@ ORKA,2026-12-01,Klein Lawrence Otto,"director, officer",Chief Executive Officer,
 ORKA,2026-12-01,Klein Lawrence Otto,"director, officer",Chief Executive Officer,S,7086.0,106.4715,754457.05,928416.0
 ORKA,2026-12-01,Klein Lawrence Otto,"director, officer",Chief Executive Officer,S,4560.0,107.6789,491015.78,923856.0
 ORKA,2026-12-01,Klein Lawrence Otto,"director, officer",Chief Executive Officer,S,728.0,108.6144,79071.28,923128.0
+ORKA,2026-12-11,Agarwal Arjun,officer,"Senior Vice President, Finance",S,6259.0,93.8435,587366.47,17419.0
+ORKA,2026-12-11,Agarwal Arjun,officer,"Senior Vice President, Finance",S,3200.0,94.7409,303170.88,14219.0
+ORKA,2026-12-15,Agarwal Arjun,officer,"Senior Vice President, Finance",S,560.0,109.95,61572.0,13659.0
 OSCR,2026-06-23,Schlosser Mario,director,,S,286988.0,28.95,8308302.6,1073878.0
 OSCR,2026-06-23,Schlosser Mario,director,,S,591213.0,29.58,17488080.54,482665.0
 OSCR,2026-06-23,Schlosser Mario,director,,S,1799.0,30.09,54131.91,480866.0
@@ -15897,22 +15866,18 @@ PAGS,2026-10-19,Magnani Alexandre Mr,director,,S,16209.0,11.183,181265.25,154490
 PAGS,2026-10-20,Magnani Alexandre Mr,director,,S,47100.0,11.216,528273.6,107390.0
 PAGS,2026-10-22,Magnani Alexandre Mr,director,,S,22706.0,11.3,256577.8,84684.0
 PAGS,2026-10-23,Magnani Alexandre Mr,director,,S,27294.0,11.429,311943.13,57390.0
-PAL,2026-08-13,Lal Rohit,director,,P,40000.0,5.43,217200.0,61903.0
-PAL,2026-08-13,Wright Bradley J.,officer,Chief Financial Officer,P,4000.0,5.55,22200.0,70200.0
-PAL,2026-08-13,Rice Amy F.,officer,President and COO,P,995.0,5.55,5522.25,18385.0
-PAL,2026-08-14,Lal Rohit,director,,P,10000.0,5.53,55300.0,71903.0
-PAL,2026-08-19,Rice Amy F.,officer,President and COO,S,5808.0,5.61,32582.88,34132.0
-PAL,2026-09-21,Lux Steven F,director,,P,6000.0,4.01,24060.0,617957.0
-PAL,2026-11-16,Lal Rohit,director,,P,70000.0,2.56,179200.0,141903.0
-PAL,2026-11-16,Gattoni James B,director,,P,25000.0,2.6,65000.0,59135.0
-PAL,2026-11-17,Rice Amy F.,officer,President and COO,P,3400.0,2.52,8568.0,37532.0
-PAL,2026-11-18,Schraudenbach John,director,,P,28000.0,2.79,78120.0,52135.0
-PAL,2026-11-18,COL DOUGLAS L,director,,P,30000.0,2.81,84300.0,73260.0
-PAL,2026-11-20,Wright Bradley J.,officer,Chief Financial Officer,P,5000.0,2.78,13900.0,75200.0
-PAL,2026-11-20,Wright Bradley J.,officer,Chief Financial Officer,P,1767.0,2.78,4912.26,2700.0
-PANL,2026-11-12,DU MOULIN RICHARD T,director,,S,50000.0,9.091,454550.0,230269.0
-PANL,2026-11-13,DU MOULIN RICHARD T,director,,S,50000.0,9.4224,471120.0,180269.0
-PANL,2026-11-16,DU MOULIN RICHARD T,director,,S,50000.0,9.1976,459880.0,130269.0
+PALI,2026-07-01,Baltera Robert Jr.,director,,P,20000.0,1.98,39600.0,356904.0
+PALI,2026-07-02,Baltera Robert Jr.,director,,P,10000.0,1.98,19800.0,366904.0
+PALI,2026-07-06,Baltera Robert Jr.,director,,P,20000.0,2.052,41040.0,386904.0
+PALI,2026-07-07,Baltera Robert Jr.,director,,P,30000.0,2.0348,61044.0,416904.0
+PALI,2026-07-07,Jones Mitchell Lawrence,officer,Chief Medical Officer,S,51880.0,2.0535,106535.58,94009.0
+PALI,2026-07-07,Finley John David,"director, officer","CEO, CFO",S,146798.0,2.0664,303343.39,217555.0
+PALI,2026-07-08,Baltera Robert Jr.,director,,P,20000.0,1.9899,39798.0,436904.0
+PALI,2026-07-09,Baltera Robert Jr.,director,,P,25000.0,1.956,48900.0,461904.0
+PALI,2026-10-01,Williams Donald Allen,director,,P,10000.0,1.42,14200.0,1580294.0
+PALI,2026-10-02,Williams Donald Allen,director,,P,10000.0,1.46,14600.0,1590294.0
+PALI,2026-11-17,Baltera Robert Jr.,director,,P,50000.0,1.0057,50285.0,511904.0
+PALI,2026-11-20,Williams Donald Allen,director,,P,20000.0,0.88,17600.0,1610294.0
 PANW,2026-06-23,Golechha Dipak,officer,"EVP, Chief Financial Officer",S,300.0,284.8,85440.0,149950.0
 PANW,2026-06-23,Golechha Dipak,officer,"EVP, Chief Financial Officer",S,200.0,286.675,57335.0,149750.0
 PANW,2026-06-23,Golechha Dipak,officer,"EVP, Chief Financial Officer",S,1300.0,288.957,375644.1,148450.0
@@ -16065,7 +16030,6 @@ PAYS,2026-10-09,Newcomer Mark,"director, officer, 10% owner",CEO,S,50000.0,15.33
 PAYS,2026-11-16,Herman Joan M,"director, officer","EVP, Operations",S,30000.0,9.2962,278886.0,579421.0
 PAYS,2026-11-25,Cunningham Bradley Kramer,officer,Chief Technology Officer,S,7500.0,10.5133,78849.75,307122.0
 PAYS,2026-11-27,Cunningham Bradley Kramer,officer,Chief Technology Officer,S,2500.0,11.03,27575.0,304622.0
-PAYS,2026-12-10,Turner Matthew Baker,officer,PRES. PATIENT AFFORDABILITY,S,5929.0,13.8013,81827.91,398333.0
 PBF,2026-07-10,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,100000.0,54.5186,5451860.0,15712128.0
 PBF,2026-07-20,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,100000.0,63.5001,6350010.0,15612128.0
 PBF,2026-07-20,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,120000.0,64.3509,7722108.0,15492128.0
@@ -16172,11 +16136,6 @@ PCT,2026-09-04,Musa Fernando,director,,P,15479.0,6.38,98756.02,175983.0
 PCT,2026-11-13,Musa Fernando,"director, officer",Executive Chairman,P,57600.0,1.71,98496.0,386957.0
 PCT,2026-11-16,Olson Dustin,"director, officer",Chief Executive Officer,P,220000.0,1.69,371800.0,1529960.0
 PCT,2026-11-20,Coombs Daniel M,director,,P,55000.0,1.61,88550.0,211843.0
-PCVX,2026-06-18,PICKERING GRANT,"director, officer",CHIEF EXECUTIVE OFFICER,S,225.0,52.51,11814.75,496939.0
-PCVX,2026-06-18,PICKERING GRANT,"director, officer",CHIEF EXECUTIVE OFFICER,S,22236.0,52.5,1167390.0,474703.0
-PCVX,2026-06-18,PICKERING GRANT,"director, officer",CHIEF EXECUTIVE OFFICER,S,1000.0,52.5,52500.0,135215.0
-PCVX,2026-06-18,PICKERING GRANT,"director, officer",CHIEF EXECUTIVE OFFICER,S,1000.0,52.5,52500.0,135215.0
-PCVX,2026-06-18,GUGGENHIME ANDREW,officer,PRESIDENT AND CFO,S,10000.0,53.0,530000.0,104395.0
 PCVX,2026-06-26,PICKERING GRANT,"director, officer",CHIEF EXECUTIVE OFFICER,S,6683.0,54.275,362719.83,468020.0
 PCVX,2026-06-26,PICKERING GRANT,"director, officer",CHIEF EXECUTIVE OFFICER,S,9137.0,55.265,504956.3,458883.0
 PCVX,2026-06-26,PICKERING GRANT,"director, officer",CHIEF EXECUTIVE OFFICER,S,6417.0,56.121,360128.46,452466.0
@@ -16332,6 +16291,9 @@ PGY,2026-09-28,Dobres Jonathan,officer,Chief Financial Officer,S,590.0,17.04,100
 PGY,2026-10-02,Rosen Tami,director,,S,1986.0,17.83,35410.38,13414.0
 PGY,2026-11-10,Dobres Jonathan,officer,Chief Financial Officer,S,10217.0,17.0716,174420.54,0.0
 PGY,2026-12-02,Vieira Cory,officer,Chief Accounting Officer,S,3143.0,15.0,47145.0,27225.0
+PGY,2026-12-12,Rosen Tami,director,,S,7121.0,15.17,108025.57,31281.0
+PGY,2026-12-12,Dobres Jonathan,officer,Chief Financial Officer,S,587.0,15.17,8904.79,538.0
+PGY,2026-12-12,DAS SANJIV,officer,President,S,13404.0,15.17,203338.68,184210.0
 PHR,2026-07-06,Hui Yvonne,officer,Principal Accounting Officer,S,1371.0,10.84,14861.64,23908.0
 PHR,2026-07-14,Egbuonu-Davis Lisa,director,,S,536.0,10.7,5735.2,37780.0
 PHR,2026-07-16,Hui Yvonne,officer,Principal Accounting Officer,S,1247.0,10.92,13617.24,21724.0
@@ -16412,16 +16374,13 @@ PI,2026-12-04,DIORIO CHRIS PH.D.,"director, officer",CHIEF EXECUTIVE OFFICER,S,5
 PI,2026-12-04,DIORIO CHRIS PH.D.,"director, officer",CHIEF EXECUTIVE OFFICER,S,2600.0,188.638,490458.8,358634.0
 PI,2026-12-04,DIORIO CHRIS PH.D.,"director, officer",CHIEF EXECUTIVE OFFICER,S,1400.0,189.8717,265820.38,357234.0
 PI,2026-12-04,DIORIO CHRIS PH.D.,"director, officer",CHIEF EXECUTIVE OFFICER,S,400.0,191.0775,76431.0,356834.0
+PI,2026-12-11,SYLEBRA CAPITAL LLC,director,,S,32700.0,192.1664,6283841.28,653052.0
+PI,2026-12-14,SYLEBRA CAPITAL LLC,director,,S,21953.0,191.607,4206348.47,631099.0
+PI,2026-12-15,SYLEBRA CAPITAL LLC,director,,S,3100.0,190.8896,591757.76,627999.0
+PI,2026-12-15,SYLEBRA CAPITAL LLC,director,,S,20246.0,192.2237,3891761.03,607753.0
 PICS,2026-11-18,Pruett William Rodney,director,,P,50000.0,4.65,232500.0,175000.0
 PICS,2026-11-18,Teixeira Linares Marcio Antonio,director,,P,60000.0,4.99,299400.0,60000.0
 PICS,2026-11-19,Costa de Moura Mauricio,director,,P,4962.0,4.99,24760.38,4962.0
-PINS,2026-06-30,Silbermann Benjamin,"director, 10% owner",,S,46875.0,21.4497,1005454.69,0.0
-PINS,2026-07-01,Silbermann Benjamin,"director, 10% owner",,S,46875.0,21.6411,1014426.56,0.0
-PINS,2026-07-07,Silbermann Benjamin,"director, 10% owner",,S,46875.0,22.6326,1060903.12,0.0
-PINS,2026-07-08,Silbermann Benjamin,"director, 10% owner",,S,46875.0,22.2209,1041604.69,0.0
-PINS,2026-07-14,Silbermann Benjamin,"director, 10% owner",,S,46875.0,22.2503,1042982.81,0.0
-PINS,2026-07-15,Rajaram Gokul,director,,S,1050.0,22.85,23992.5,38296.0
-PINS,2026-07-15,Silbermann Benjamin,"director, 10% owner",,S,46875.0,23.028,1079437.5,0.0
 PINS,2026-07-21,Silbermann Benjamin,"director, 10% owner",,S,46875.0,22.5371,1056426.56,0.0
 PINS,2026-07-22,Silbermann Benjamin,"director, 10% owner",,S,46875.0,22.5654,1057753.12,0.0
 PINS,2026-08-07,Brau Donnelly Julia,officer,Chief Financial Officer,S,59096.0,23.4824,1387715.91,817409.0
@@ -17270,12 +17229,12 @@ PRCH,2026-12-01,Neagle Matthew,officer,Chief Operating Officer,S,55650.0,21.8751
 PRCH,2026-12-01,Neagle Matthew,officer,Chief Operating Officer,S,600.0,22.1917,13315.02,1624256.0
 PRCH,2026-12-02,Tabak Shawn,officer,CHIEF FINANCIAL OFFICER,S,3924.0,21.8206,85624.03,172135.0
 PRCH,2026-12-03,TULLOCH MAURICE,director,,S,100134.0,21.7863,2181549.36,119992.0
+PRCH,2026-12-11,Neagle Matthew,officer,Chief Operating Officer,S,56250.0,23.1901,1304443.12,1568006.0
 PRCT,2026-08-07,Wood Larry L,"director, officer","President, CEO",P,23900.0,20.85,498315.0,23900.0
 PRCT,2026-09-09,Nouri Alaleh,officer,"EVP, CLO, CORP. SEC.",S,297.0,20.953,6223.04,127737.0
 PRCT,2026-09-09,Templin Barry L,officer,"EVP, Chief Technology Officer",S,373.0,20.953,7815.47,94826.0
 PRCT,2026-09-09,Waters Kevin,officer,"EVP, CFO",S,373.0,20.953,7815.47,180355.0
 PRCT,2026-11-06,Sharma Pooja,officer,Chief Strat/Marketing Officer,S,4710.0,19.714,92852.94,106471.0
-PRCT,2026-12-08,Templin Barry L,officer,"EVP, Chief Technology Officer",S,372.0,26.384,9814.85,94454.0
 PRCT,2026-12-08,Nouri Alaleh,officer,"EVP, CLO, CORP. SEC.",S,296.0,26.384,7809.66,127441.0
 PRCT,2026-12-08,Waters Kevin,officer,"EVP, CFO",S,372.0,26.384,9814.85,179983.0
 PRE,2026-08-20,Yeung Danny Sheng Wu,"director, officer",Chief Executive Officer,P,7500.0,18.31,137325.0,95235.0
@@ -17318,12 +17277,21 @@ PRM,2026-06-26,WINDACRE PARTNERSHIP LLC,10% owner,,S,20000.0,36.25,725000.0,1900
 PRM,2026-06-26,WINDACRE PARTNERSHIP LLC,10% owner,,S,548479.0,34.51,18928010.29,18461121.0
 PRM,2026-06-29,WINDACRE PARTNERSHIP LLC,10% owner,,S,437500.0,33.0,14437500.0,18023621.0
 PRM,2026-06-30,WINDACRE PARTNERSHIP LLC,10% owner,,S,1875000.0,33.9,63562500.0,16148621.0
+PRMB,2026-08-07,"ORCP III DE TopCo GP, LLC",10% owner,,S,20410340.0,24.37,497399985.8,95800466.0
+PRMB,2026-08-07,Lee Tony W,"director, 10% owner",,S,20410340.0,24.37,497399985.8,95800466.0
+PRMB,2026-08-10,FOSS ERIC J,"director, officer",Exec. Chair and CEO,P,83900.0,23.7967,1996543.13,573706.0
+PRMB,2026-08-10,FOSS ERIC J,"director, officer",Exec. Chair and CEO,P,100.0,24.3,2430.0,573806.0
+PRMB,2026-11-17,Ausher Jason R,officer,Chief Accounting Officer,S,48577.0,24.2386,1177438.47,102897.0
+PRMB,2026-11-18,"ORCP III DE TopCo GP, LLC",10% owner,,S,26366806.0,23.32,614873915.92,69433660.0
+PRMB,2026-11-18,Lee Tony W,"director, 10% owner",,S,26366806.0,23.32,614873915.92,69433660.0
 PROK,2026-08-18,Pereira Brian JG,director,,S,229338.0,1.3712,314468.27,445897.0
 PROK,2026-08-18,Pereira Brian JG,director,,S,27826.0,1.3712,38155.01,54103.0
 PROK,2026-08-19,Pereira Brian JG,director,,S,222949.0,1.4407,321202.62,222948.0
 PROK,2026-08-19,Pereira Brian JG,director,,S,27051.0,1.4407,38972.38,27052.0
 PROK,2026-08-20,Pereira Brian JG,director,,S,222948.0,1.4199,316563.87,0.0
 PROK,2026-08-20,Pereira Brian JG,director,,S,27052.0,1.4199,38411.13,0.0
+PROK,2026-12-11,Control Empresarial de Capitales S.A. de C.V.,10% owner,,P,8474576.0,1.18,9999999.68,82317299.0
+PROK,2026-12-11,Legorreta Pablo G.,"director, 10% owner",,P,24364405.0,1.18,28749997.9,46982314.0
 PSN,2026-08-07,Ball George L.,director,,P,20000.0,47.97,959400.0,170383.0
 PTEN,2026-08-25,STEWART JAMES CARL,director,,S,207000.0,11.54,2388780.0,0.0
 PTEN,2026-09-01,Drummond Robert Wayne Jr,director,,S,1605.0,12.85,20624.25,1127168.0
@@ -17347,6 +17315,7 @@ PTON,2026-11-25,Kirol Charles Peter,officer,Chief Operating Officer,S,145000.0,5
 PTRN,2026-06-18,KL Pattern Holdings LP,10% owner,,S,9200000.0,18.145,166934000.0,18976542.0
 PTRN,2026-12-03,KL Pattern Holdings LP,,,S,5000000.0,22.17,110850000.0,13976542.0
 PUBM,2026-05-18,Gimbel Lisa,officer,CHIEF ACCOUNTING OFFICER,S,1396.0,17.0397,23787.42,16927.0
+PUBM,2026-06-18,Goel Rajeev K.,"director, officer, 10% owner",CHIEF EXECUTIVE OFFICER,S,43077.0,11.2953,486567.64,0.0
 PUBM,2026-07-01,Goel Rajeev K.,"director, officer, 10% owner",CHIEF EXECUTIVE OFFICER,S,17176.0,13.9142,238990.3,0.0
 PUBM,2026-07-02,Pantelick Steven,officer,CHIEF FINANCIAL OFFICER,S,23548.0,13.6485,321394.88,64820.0
 PUBM,2026-07-02,Goel Rajeev K.,"director, officer, 10% owner",CHIEF EXECUTIVE OFFICER,S,50354.0,13.6485,687256.57,47301.0
@@ -17663,6 +17632,12 @@ QLYS,2026-11-20,POSEY BRUCE K,officer,CHIEF LEGAL OFFICER,S,750.0,195.0,146250.0
 QLYS,2026-11-23,POSEY BRUCE K,officer,CHIEF LEGAL OFFICER,S,1250.0,200.0,250000.0,65407.0
 QLYS,2026-11-25,Hank Jeffrey P,director,,S,1000.0,185.44,185440.0,14576.0
 QLYS,2026-11-27,POSEY BRUCE K,officer,CHIEF LEGAL OFFICER,S,1250.0,205.0,256250.0,64157.0
+QLYS,2026-12-07,Thakar Sumedh S,"director, officer",CEO & PRESIDENT,S,700.0,236.4657,165525.99,213217.0
+QLYS,2026-12-14,Thakar Sumedh S,"director, officer",CEO & PRESIDENT,S,1000.0,232.8068,232806.8,214217.0
+QLYS,2026-12-14,Thakar Sumedh S,"director, officer",CEO & PRESIDENT,S,300.0,234.61,70383.0,213917.0
+QLYS,2026-12-14,Thakar Sumedh S,"director, officer",CEO & PRESIDENT,S,500.0,237.982,118991.0,212717.0
+QLYS,2026-12-14,Thakar Sumedh S,"director, officer",CEO & PRESIDENT,S,600.0,238.995,143397.0,212117.0
+QLYS,2026-12-14,Thakar Sumedh S,"director, officer",CEO & PRESIDENT,S,100.0,241.01,24101.0,212017.0
 QMCO,2026-07-02,Nash Laura A.,officer,Chief Accounting Officer,S,260.0,10.51,2732.6,10770.0
 QMCO,2026-07-02,Meyrath Hugues,"director, officer",President & CEO,S,6232.0,10.51,65498.32,118468.0
 QMCO,2026-08-03,Craythorne Anthony,officer,Chief Revenue Officer,S,1478.0,10.7281,15856.13,13522.0
@@ -17732,6 +17707,7 @@ QUIK,2026-09-15,TAUSS GARY H,director,,S,1500.0,10.44,15660.0,19654.0
 QUIK,2026-09-17,Nader Elias,officer,"CFO, SVP FINANCE",S,8291.0,10.2135,84680.13,88845.0
 QUIK,2026-09-17,Faith Brian C,"director, officer",PRESIDENT AND CEO,S,17255.0,10.2135,176233.94,271065.0
 QUIK,2026-09-17,SAXE TIMOTHY,officer,SR. VP AND CTO,S,10364.0,10.2135,105852.71,152214.0
+QUIK,2026-12-14,SULLIVAN JAMES,officer,SVP Finance and CFO,P,1000.0,11.025,11025.0,1000.0
 QURE,2026-06-17,Kapusta Matthew C,"director, officer","CEO, Managing Director",S,23977.0,42.61,1021659.97,699262.0
 QURE,2026-06-17,Kapusta Matthew C,"director, officer","CEO, Managing Director",S,6023.0,43.7,263205.1,693239.0
 QURE,2026-06-17,Kapusta Matthew C,"director, officer","CEO, Managing Director",S,32581.0,45.02,1466796.62,660658.0
@@ -17932,6 +17908,8 @@ RBLX,2026-12-08,Baszucki David,"director, officer, 10% owner",President & CEO,S,
 RBLX,2026-12-08,Baszucki David,"director, officer, 10% owner",President & CEO,S,138189.0,68.5764,9476504.14,0.0
 RBLX,2026-12-11,Baszucki David,"director, officer, 10% owner",President & CEO,S,20833.0,72.6211,1512915.38,2666679.0
 RBLX,2026-12-11,Baszucki David,"director, officer, 10% owner",President & CEO,S,46063.0,72.6211,3345145.73,0.0
+RBLX,2026-12-14,Baszucki David,"director, officer, 10% owner",President & CEO,S,20833.0,73.098,1522850.63,2577095.0
+RBLX,2026-12-14,Baszucki David,"director, officer, 10% owner",President & CEO,S,46063.0,73.098,3367113.17,0.0
 RBRK,2026-06-23,Wassenaar Yvonne,director,,S,676.0,75.0,50700.0,5359.0
 RBRK,2026-06-26,Mhatre Ravi,director,,S,3979.0,71.49,284458.71,0.0
 RBRK,2026-07-01,Wassenaar Yvonne,director,,S,721.0,81.57,58811.97,4638.0
@@ -18410,6 +18388,9 @@ RGNX,2026-07-01,PAKOLA STEVE,officer,Chief Medical Officer,S,36725.0,12.86,47228
 RGNX,2026-07-02,PAKOLA STEVE,officer,Chief Medical Officer,S,2161.0,13.64,29476.04,213009.0
 RGNX,2026-08-26,Ciongoli Gregory Austin,director,,P,49196.0,9.1411,449705.56,64628.0
 RGNX,2026-08-27,Ciongoli Gregory Austin,director,,P,53407.0,9.356,499675.89,118035.0
+RGR,2026-09-17,Wilson Michael W,officer,VP of New Product Development,S,600.0,40.0,24000.0,1228.0
+RGR,2026-09-24,Wilson Michael W,officer,VP of New Product Development,S,600.0,41.95,25170.0,628.0
+RGR,2026-10-26,Wilson Michael W,officer,VP of New Product Development,S,628.0,45.47,28555.16,0.0
 RGTI,2026-06-22,Johnson Ray O,director,,S,84944.0,20.5458,1745242.44,95537.0
 RGTI,2026-08-20,Bertelsen Jeffrey A.,officer,CHIEF FINANCIAL OFFICER,S,3860.0,16.8877,65186.52,168067.0
 RGTI,2026-08-20,Rivas David,officer,CHIEF OPERATING OFFICER,S,9038.0,16.7885,151734.46,316907.0
@@ -18419,8 +18400,6 @@ RGTI,2026-09-09,Kulkarni Subodh K,"director, officer",President and CEO,S,120000
 RGTI,2026-11-20,Bertelsen Jeffrey A.,officer,CHIEF FINANCIAL OFFICER,S,3979.0,7.79,30996.41,164088.0
 RGTI,2026-11-20,Bestwick Andrew Joseph,officer,CHIEF TECHNOLOGY OFFICER,S,28236.0,7.7756,219551.84,1007885.0
 RGTI,2026-11-20,Rivas David,officer,CHIEF OPERATING OFFICER,S,9277.0,7.7771,72148.16,307630.0
-RH,2026-06-16,DEMILIO MARK S,director,,S,2202.0,150.0,330300.0,28932.0
-RH,2026-06-18,DEMILIO MARK S,director,,S,3102.0,144.0019,446693.89,25830.0
 RH,2026-06-29,ALBERINI CARLOS,director,,P,300.0,158.498,47549.4,21102.0
 RH,2026-06-29,ALBERINI CARLOS,director,,P,5502.0,160.5823,883523.81,26604.0
 RH,2026-06-29,ALBERINI CARLOS,director,,P,5586.0,161.3407,901249.15,32190.0
@@ -18455,7 +18434,6 @@ RIVN,2026-08-18,McDonough Claire,officer,Chief Financial Officer,S,13144.0,14.50
 RIVN,2026-08-20,McDonough Claire,officer,Chief Financial Officer,S,8023.0,16.0,128368.0,819178.0
 RIVN,2026-09-11,CALLAHAN MICHAEL JOHN,officer,Chief Administrative Officer,S,15000.0,16.2927,244390.5,1016776.0
 RIVN,2026-10-01,CALLAHAN MICHAEL JOHN,officer,Chief Administrative Officer,S,15000.0,15.0,225000.0,1001776.0
-RKLB,2026-06-18,Kampani Arjun,officer,SVP & General Counsel,S,88000.0,107.98,9502240.0,264705.0
 RKLB,2026-07-06,Beck Peter,"director, officer",CEO,S,213106.0,92.8118,19778751.45,4786894.0
 RKLB,2026-07-06,Beck Peter,"director, officer",CEO,S,198726.0,93.7391,18628396.39,4588168.0
 RKLB,2026-07-06,Beck Peter,"director, officer",CEO,S,84387.0,94.6872,7990368.75,4503781.0
@@ -18619,6 +18597,10 @@ RMNI,2026-12-09,Maddock Kevin,officer,"EVP,ChiefRecurringRev.Officer",S,5000.0,5
 RMNI,2026-12-10,Lyskawa Nancy,officer,EVP  & Chief Client Officer,S,13662.0,5.2795,72128.53,219847.0
 RMNI,2026-12-10,Lyskawa Nancy,officer,EVP  & Chief Client Officer,S,12916.0,5.28,68196.48,219847.0
 RMNI,2026-12-10,Lyskawa Nancy,officer,EVP  & Chief Client Officer,S,16488.0,5.28,87056.64,219847.0
+RMNI,2026-12-11,Lyskawa Nancy,officer,EVP  & Chief Client Officer,S,30896.0,5.047,155932.11,188951.0
+RMNI,2026-12-11,Lyskawa Nancy,officer,EVP  & Chief Client Officer,S,16845.0,5.047,85016.71,188951.0
+RMNI,2026-12-14,Lyskawa Nancy,officer,EVP  & Chief Client Officer,S,30025.0,5.0646,152064.62,158926.0
+RMNI,2026-12-15,Lyskawa Nancy,officer,EVP  & Chief Client Officer,S,47062.0,5.0147,236001.81,111864.0
 RNA,2026-11-20,Winslow Brendan R.,officer,Chief Financial Officer,P,35000.0,7.1262,249417.0,71859.0
 RNAC,2026-12-01,Kalayoglu Murat,10% owner,,S,499186.0,6.21,3099945.06,4814075.0
 RNAC,2026-12-01,Kalayoglu Murat,10% owner,,S,498071.0,6.2,3088040.2,4316004.0
@@ -18881,31 +18863,6 @@ RXT,2026-12-03,Kandiah Gajakarnan Vibushanan,"director, officer",Chief Executive
 RXT,2026-12-03,Marino Mark A.,officer,Chief Financial Officer,S,52161.0,1.9,99105.9,2813692.0
 RXT,2026-12-03,TEAL-GUESS KELLIE,officer,Chief Human Resources Officer,S,76033.0,1.9,144462.7,1209143.0
 RYAM,2026-08-07,PALUMBO LISA M,director,,S,1931.487,9.13,17634.48,0.0
-RYTM,2026-06-22,TETRAULT LYNN A.,director,,S,37000.0,100.3215,3711895.5,7000.0
-RYTM,2026-08-12,Mazabraud Yann,officer,"EVP, Head of International",S,2300.0,111.7992,257138.16,110355.0
-RYTM,2026-08-12,Mazabraud Yann,officer,"EVP, Head of International",S,1000.0,112.856,112856.0,109355.0
-RYTM,2026-08-12,Mazabraud Yann,officer,"EVP, Head of International",S,3605.0,114.6955,413477.28,105750.0
-RYTM,2026-08-12,Mazabraud Yann,officer,"EVP, Head of International",S,14568.0,115.427,1681540.54,91182.0
-RYTM,2026-08-12,Mazabraud Yann,officer,"EVP, Head of International",S,18208.0,116.4941,2121124.57,72974.0
-RYTM,2026-08-12,Mazabraud Yann,officer,"EVP, Head of International",S,17319.0,117.4686,2034438.68,55655.0
-RYTM,2026-08-13,Shulman Joseph,officer,Chief Technical Officer,S,5079.0,119.75,608210.25,15915.0
-RYTM,2026-08-13,Garfield Alastair,officer,Chief Scientific Officer,S,2007.0,116.1093,233031.37,8051.0
-RYTM,2026-08-13,Garfield Alastair,officer,Chief Scientific Officer,S,1556.0,117.0759,182170.1,6495.0
-RYTM,2026-08-13,Garfield Alastair,officer,Chief Scientific Officer,S,3400.0,118.2843,402166.62,3095.0
-RYTM,2026-08-13,Garfield Alastair,officer,Chief Scientific Officer,S,800.0,119.1688,95335.04,2295.0
-RYTM,2026-08-13,Lee Jennifer Kayden,officer,"EVP, Head of North America",S,75834.0,117.3818,8901531.42,0.0
-RYTM,2026-08-31,Smith Hunter C,officer,Chief Financial Officer,S,23072.0,104.5871,2413033.57,153726.0
-RYTM,2026-08-31,Smith Hunter C,officer,Chief Financial Officer,S,11514.0,105.3702,1213232.48,142212.0
-RYTM,2026-08-31,Smith Hunter C,officer,Chief Financial Officer,S,28188.0,106.2029,2993647.35,114024.0
-RYTM,2026-09-14,Meeker David P,"director, officer",President and CEO,S,6439.0,101.7464,655145.07,282819.0
-RYTM,2026-09-14,Meeker David P,"director, officer",President and CEO,S,30746.0,102.347,3146760.86,252073.0
-RYTM,2026-09-14,Meeker David P,"director, officer",President and CEO,S,8698.0,103.43,899634.14,243375.0
-RYTM,2026-09-14,Meeker David P,"director, officer",President and CEO,S,1817.0,104.5487,189964.99,241558.0
-RYTM,2026-09-14,Meeker David P,"director, officer",President and CEO,S,2300.0,105.19,241937.0,239258.0
-RYTM,2026-11-17,JEAN CHRISTOPHE,director,,S,5000.0,106.81,534050.0,16712.0
-RYTM,2026-11-17,JEAN CHRISTOPHE,director,,S,2500.0,110.0,275000.0,14212.0
-RYTM,2026-11-17,JEAN CHRISTOPHE,director,,S,2500.0,115.0,287500.0,11712.0
-RYTM,2026-11-18,Shulman Joseph,officer,Chief Technical Officer,S,45921.0,119.9049,5506152.91,10461.0
 RYZ,2026-07-28,Kannan Molly D,officer,CAO & Corporate Controller,S,500.0,32.0,16000.0,24136.4636
 RYZ,2026-11-04,Greiff Andrew S,officer,EVP,S,3000.0,32.1,96300.0,30975.0
 RYZ,2026-11-04,Lehner Edward J.,"director, officer",CEO,S,21968.0,31.22,685840.96,623596.4833
@@ -19036,6 +18993,12 @@ SBGI,2026-11-10,SMITH ROBERT E,"director, 10% owner",,S,250000.0,14.2059,3551475
 SBGI,2026-11-11,Weisbord Robert,officer,COO & President of Local Media,S,10000.0,15.0173,150173.0,289408.0
 SBGI,2026-12-01,SMITH FREDERICK G,"director, officer, 10% owner",Vice President,S,100000.0,15.759,1575900.0,233000.0
 SBGI,2026-12-02,Weisbord Robert,officer,COO & President of Local Media,S,40000.0,16.4936,659744.0,249408.0
+SBH,2026-11-10,Goss John Howard JR,officer,SVP & President Sally Beauty,S,50000.0,20.0,1000000.0,65484.0
+SBH,2026-11-12,Sherman Scott C,officer,"SVP, CLO and CHRO",S,15500.0,18.8,291400.0,42085.0
+SBH,2026-11-18,Spinks Mark Gregory,officer,President Beauty Systems Group,S,129350.0,18.82,2434367.0,137819.0
+SBH,2026-11-23,Paulonis Denise,"director, officer",President & CEO,S,75000.0,18.02,1351500.0,912191.0
+SBH,2026-11-27,McIntosh Kim,officer,"GVP, CONTROLLER & CAO",S,9490.0,18.3,173667.0,31359.0
+SBH,2026-11-27,McIntosh Kim,officer,"GVP, CONTROLLER & CAO",S,8510.0,18.3101,155818.95,22849.0
 SBMT,2026-09-08,Naugle Charles Travis,"director, officer",Chief Executive Officer,P,1500.0,8.28,12420.0,115111.0
 SBMT,2026-09-29,Nickerson Phillip Anson,officer,Vice President of Exploration,P,500.0,8.86,4430.0,22500.0
 SBMT,2026-11-17,Maglione Marcantonio,director,,P,2000.0,6.025,12050.0,36719.0
@@ -19079,6 +19042,7 @@ SDGR,2026-12-01,Lorton Kenneth Patrick,officer,"EVP, CTO & COO, Software",S,9000
 SDGR,2026-12-01,Lorton Kenneth Patrick,officer,"EVP, CTO & COO, Software",S,1000.0,27.18,27180.0,79241.0
 SEAT,2026-08-13,Arnett Austin,officer,General Counsel,S,11.0,7.22,79.42,4885.0
 SEAT,2026-09-14,Arnett Austin,officer,General Counsel,S,64.0,4.86,311.04,7117.0
+SEAT,2026-12-14,Arnett Austin,officer,General Counsel,S,76.0,1.22,92.72,9337.0
 SECZ,2026-12-01,Domingo Soriano Carlos Francisco,"director, officer",Executive Chairman and CEO,S,511183.0,6.85,3501603.55,4886939.0
 SEI,2026-09-08,TEAGUE AJ,director,,P,3900.0,64.21,250419.0,116865.0
 SEI,2026-09-08,TEAGUE AJ,director,,P,3900.0,64.25,250575.0,14960.0
@@ -19097,8 +19061,6 @@ SEI,2026-11-20,Zartler William A,"director, officer, 10% owner",Chairman and Co-
 SEI,2026-11-24,TEAGUE AJ,director,,P,180.0,55.35,9963.0,16375.0
 SEI,2026-11-25,BURKE JAMES R,director,,P,400.0,55.97,22388.0,1200.0
 SEI,2026-11-25,TEAGUE AJ,director,,P,400.0,55.97,22388.0,16775.0
-SENEA,2026-08-26,Wolcott Michael S,officer,"SVP, CFO & Treasurer",P,15222.0,0.25,3805.5,56066.0
-SENEA,2026-09-04,Erstad Dean Everett,officer,Senior VP Sales & Marketing,S,1587.0,206.16,327175.92,609.0
 SENS,2026-08-19,ROEDER DOUGLAS A,director,,P,13953.2843,8.98,125300.49,171191.2843
 SENS,2026-11-13,ROEDER DOUGLAS A,director,,P,17040.7157,10.32,175860.19,189712.0
 SEPN,2026-06-22,Long Daniel D.,officer,"SVP, Drug Discovery",S,8000.0,35.1001,280800.8,103412.0
@@ -19139,7 +19101,6 @@ SEPN,2026-12-02,Finer Jeffrey,"director, officer",Chief Executive Officer,S,5616
 SEPN,2026-12-02,Finer Jeffrey,"director, officer",Chief Executive Officer,S,8000.0,50.9119,407295.2,839023.0
 SEPN,2026-12-02,Finer Jeffrey,"director, officer",Chief Executive Officer,S,5114.0,51.6142,263955.02,833909.0
 SEPN,2026-12-02,Ezekowitz Alan,director,,S,18180.0,50.1675,912045.15,17420.0
-SERV,2026-06-16,Goldberg David Michael,director,,S,10600.0,7.2,76320.0,35125.0
 SERV,2026-08-17,Read Brian,officer,Chief Financial Officer,S,25240.0,5.24,132257.6,291831.0
 SERV,2026-08-18,Read Brian,officer,Chief Financial Officer,S,6129.0,4.56,27948.24,285702.0
 SERV,2026-08-18,Parang Touraj,"director, officer",President & COO,S,18183.0,4.53,82368.99,1280061.0
@@ -19185,8 +19146,6 @@ SEZL,2026-07-16,Brading Lee Dickson,officer,Chief Financial Officer,S,434.0,195.
 SEZL,2026-08-20,Khurana Rajeev,officer,General Counsel,P,129.4498,115.875,15000.0,3629.4498
 SEZL,2026-08-27,Brehm Kyle M.,director,,S,1000.0,125.92,125920.0,23853.0
 SEZL,2026-09-18,Hunt Bryan Cecil,director,,P,250.0,115.86,28965.0,3985.0
-SFIX,2026-06-16,Bacos Anthony,officer,Chief Prod/Technology Officer,S,50000.0,4.1369,206845.0,1105109.0
-SFIX,2026-06-16,Bacos Anthony,officer,Chief Prod/Technology Officer,S,20000.0,4.1666,83332.0,1085109.0
 SFIX,2026-06-22,Bacos Anthony,officer,Chief Prod/Technology Officer,S,50000.0,4.0316,201580.0,1091994.0
 SFIX,2026-06-22,Bacos Anthony,officer,Chief Prod/Technology Officer,S,20000.0,4.0436,80872.0,1071994.0
 SFIX,2026-06-24,Bacos Anthony,officer,Chief Prod/Technology Officer,S,100000.0,4.5057,450570.0,1071994.0
@@ -19233,27 +19192,6 @@ SGMT,2026-07-20,Kemble George,director,,S,18844.0,7.4575,140529.13,62161.0
 SGMT,2026-08-11,Kemble George,director,,S,20206.0,9.9548,201146.69,62161.0
 SGMT,2026-08-14,Kemble George,director,,S,350987.0,10.2328,3591579.77,62161.0
 SGP,2026-11-16,"RA CAPITAL MANAGEMENT, L.P.","director, 10% owner",,P,1000.0,32.43,32430.0,5967439.0
-SI,2026-07-30,Gilde Healthcare Holding B.V.,10% owner,,S,28245.0,23.36,659803.2,2352237.0
-SI,2026-07-31,Gilde Healthcare Holding B.V.,10% owner,,S,20034.0,22.73,455372.82,2332203.0
-SI,2026-08-03,Gilde Healthcare Holding B.V.,10% owner,,S,10751.0,22.71,244155.21,2321452.0
-SI,2026-08-04,Gilde Healthcare Holding B.V.,10% owner,,S,99812.0,22.77,2272719.24,2221640.0
-SI,2026-08-05,Gilde Healthcare Holding B.V.,10% owner,,S,7338.0,22.64,166132.32,2214302.0
-SI,2026-08-06,Gilde Healthcare Holding B.V.,10% owner,,S,2095.0,22.6,47347.0,2212207.0
-SI,2026-08-17,Ahearn Matthew Fraser,"director, officer",Chief Operating Officer,S,8314.0,20.0988,167101.42,258362.0
-SI,2026-08-18,Ahearn Matthew Fraser,"director, officer",Chief Operating Officer,S,12586.0,20.9354,263492.94,245776.0
-SI,2026-08-18,Ahearn Matthew Fraser,"director, officer",Chief Operating Officer,S,1600.0,21.3819,34211.04,244176.0
-SI,2026-08-20,Gilde Healthcare Holding B.V.,10% owner,,S,3900.0,22.6,88140.0,2208307.0
-SI,2026-08-21,Gilde Healthcare Holding B.V.,10% owner,,S,20516.0,22.61,463866.76,2187791.0
-SI,2026-08-24,Gilde Healthcare Holding B.V.,10% owner,,S,681.0,22.62,15404.22,2187110.0
-SI,2026-08-26,Gilde Healthcare Holding B.V.,10% owner,,S,1196.0,22.6,27029.6,2185914.0
-SI,2026-09-14,Ball Robert Joseph,"director, officer",CEO & Executive Chairman,S,10175.0,18.4478,187706.37,380824.0
-SI,2026-11-24,Ahearn Matthew Fraser,"director, officer",Chief Operating Officer,S,700.0,22.0,15400.0,244524.0
-SI,2026-12-02,Blue David Lawrence,officer,See Remarks,S,11966.0,22.1191,264677.15,106308.0
-SI,2026-12-02,Ahearn Matthew Fraser,"director, officer",Chief Operating Officer,S,24300.0,22.2929,541717.47,220224.0
-SI,2026-12-03,Blue David Lawrence,officer,See Remarks,S,11967.0,24.1626,289153.83,94341.0
-SI,2026-12-04,Blue David Lawrence,officer,See Remarks,S,11967.0,26.2043,313586.86,82374.0
-SI,2026-12-11,Ball Robert Joseph,"director, officer",CEO & Executive Chairman,S,5000.0,23.9801,119900.5,412942.0
-SI,2026-12-14,Ball Robert Joseph,"director, officer",CEO & Executive Chairman,S,5000.0,23.6579,118289.5,407942.0
 SIBN,2026-07-02,PISETSKY MICHAEL A.,officer,"SVP, Ops & Adm/Chief Legal Ofr",S,1799.0,16.6992,30041.86,278710.0
 SIBN,2026-07-02,PISETSKY MICHAEL A.,officer,"SVP, Ops & Adm/Chief Legal Ofr",S,34.0,16.86,573.24,278676.0
 SIBN,2026-07-02,PISETSKY MICHAEL A.,officer,"SVP, Ops & Adm/Chief Legal Ofr",S,1301.0,16.7256,21760.01,277375.0
@@ -19510,16 +19448,6 @@ SMTC,2026-11-06,HOU HONG Q,"director, officer",President and CEO,S,2000.0,101.0,
 SMTC,2026-11-18,Walsh Paul V Jr,director,,S,500.0,109.28,54640.0,25600.0
 SMTC,2026-12-04,HOU HONG Q,"director, officer",President and CEO,S,2000.0,105.77,211540.0,61976.0
 SMTC,2026-12-11,Lin Mark,officer,EVP and CFO,S,939.0,100.72,94576.08,36213.0
-SMTK,2026-10-30,Zaino Fredric Gordon,10% owner,,S,10251.0,0.3986,4086.05,96416.0
-SMTK,2026-10-30,Zaino Fredric Gordon,10% owner,,P,213334.0,0.375,80000.25,266769.0
-SMTK,2026-10-30,Zaino Fredric Gordon,10% owner,,S,204600.0,0.4639,94913.94,62169.0
-SMTK,2026-10-30,Zaino Fredric Gordon,10% owner,,S,9180.0,0.4005,3676.59,52989.0
-SMTK,2026-11-02,Zaino Fredric Gordon,10% owner,,P,147214.0,0.2853,42000.15,243600.0
-SMTK,2026-11-02,Zaino Fredric Gordon,10% owner,,P,147214.0,0.285,41955.99,200203.0
-SMTK,2026-11-03,Zaino Fredric Gordon,10% owner,,S,2567.0,0.2319,595.29,241063.0
-SMTK,2026-11-03,Zaino Fredric Gordon,10% owner,,S,2654.0,0.2327,617.59,197549.0
-SMTK,2026-11-11,Zaino Fredric Gordon,10% owner,,S,241063.0,0.4505,108598.88,0.0
-SMTK,2026-11-11,Zaino Fredric Gordon,10% owner,,S,197549.0,0.4505,88995.82,0.0
 SMWB,2026-08-13,Offer Or,officer,Chief Executive Officer,S,228500.0,8.8215,2015712.75,4744396.0
 SMWB,2026-08-13,Offer Or,officer,Chief Executive Officer,S,200000.0,8.7864,1757280.0,4744396.0
 SMWB,2026-08-13,Offer Or,officer,Chief Executive Officer,S,106105.0,8.75,928418.75,4638291.0
@@ -19628,7 +19556,6 @@ SN,2026-12-10,Barrocas Mark,"director, officer",Chief Executive Officer,S,20624.
 SN,2026-12-10,Barrocas Mark,"director, officer",Chief Executive Officer,S,11544.0,249.78,2883460.32,890609.0
 SN,2026-12-10,Barrocas Mark,"director, officer",Chief Executive Officer,S,13784.0,250.56,3453719.04,876825.0
 SN,2026-12-10,Barrocas Mark,"director, officer",Chief Executive Officer,S,722.0,251.41,181518.02,876103.0
-SNAP,2026-06-16,Mohan Ajit,officer,Chief Business Officer,S,6923.0,5.5832,38652.49,5050968.0
 SNAP,2026-07-16,Mohan Ajit,officer,Chief Business Officer,S,24263.0,4.7173,114455.85,5026705.0
 SNAP,2026-08-05,Murphy Robert C.,"director, officer, 10% owner",Chief Technology Officer,S,2000000.0,5.555,11110000.0,41809791.0
 SNAP,2026-08-06,Murphy Robert C.,"director, officer, 10% owner",Chief Technology Officer,S,2000000.0,5.2512,10502400.0,39809791.0
@@ -19744,13 +19671,8 @@ SNDK,2026-11-27,Ilkbahar Alper,officer,EVP & Chief Technology Officer,S,353.0,84
 SNDK,2026-11-27,Ilkbahar Alper,officer,EVP & Chief Technology Officer,S,274.0,85.1842,23340.47,324449.0
 SNDX,2026-07-08,Metzger Michael A,"director, officer",Chief Executive Officer,S,32375.0,24.2402,784776.48,484843.0
 SNDX,2026-10-29,Podlesak Dennis,director,,S,8000.0,14.2145,113716.0,239763.0
-SNEX,2026-07-15,BEXIGA ANNABELLE G,director,,S,1500.0,113.92,170880.0,18688.0
-SNEX,2026-07-20,Perkins Abigail H,officer,Chief Information Officer,S,8919.0,70.428,628147.33,96663.0
 SNEX,2026-07-22,Rotsztain Diego,officer,Chief Governance/Legal Officer,S,29995.0,74.3218,2229282.39,55500.0
 SNEX,2026-07-22,OCONNOR SEAN MICHAEL,"director, officer",Executive Vice-Chairman-Board,S,104934.0,74.3303,7799775.7,1750447.0
-SNEX,2026-07-22,Dunaway William J,officer,Chief Financial Officer,S,95970.0,74.3287,7133325.34,472131.0
-SNEX,2026-07-22,Smith Philip Andrew,"director, officer",Chief Executive Officer,S,45000.0,74.3218,3344481.0,738216.0
-SNEX,2026-07-22,Maurer Mark Lowry,,,S,52376.0,74.3218,3892678.6,220240.0
 SNEX,2026-07-24,Rotsztain Diego,officer,Chief Governance/Legal Officer,S,20630.0,74.4007,1534886.44,34870.0
 SNEX,2026-08-05,FOWLER JOHN MOORE,director,,S,1575.0,75.41,118770.75,255271.0
 SNEX,2026-08-07,Maurer Mark Lowry,,,S,52648.0,66.2501,3487935.26,236964.0
@@ -19987,7 +19909,6 @@ SOUN,2026-09-15,HOM JAMES MING,"director, officer",Chief Product Officer,S,38730
 SOUN,2026-09-15,EMAMI MAJID,"officer, 10% owner","CSO & SVP, Engineering",S,38730.0,6.3286,245106.68,834253.0
 SOUN,2026-09-15,MOHAJER KEYVAN,"director, officer, 10% owner",CEO,S,137290.0,6.3286,868853.49,3684947.0
 SOUN,2026-09-17,SROKA DIANA,director,,S,1552.0,6.11,9482.72,171719.0
-SPAI,2026-09-09,ERDBERG DANIYEL,"director, officer, 10% owner",Chairman and CEO,S,1000000.0,4.0,4000000.0,3749058.0
 SPB,2026-11-16,POLISTINA TERRY,director,,S,4714.0,84.06,396258.84,51641.0
 SPB,2026-11-16,POLISTINA TERRY,director,,S,3190.0,85.08,271405.2,48451.0
 SPB,2026-11-16,POLISTINA TERRY,director,,S,9528.0,86.19,821218.32,38923.0
@@ -20040,6 +19961,7 @@ SRAD,2026-10-15,MILLER MICHAEL CONNOLLY,officer,Chief Legal Officer,S,1840.0,12.
 SRAD,2026-11-16,MILLER MICHAEL CONNOLLY,officer,Chief Legal Officer,S,1840.0,12.26,22558.4,63516.0
 SRAD,2026-11-23,KURTZ WILLIAM,director,,S,607.0,12.0,7284.0,40871.0
 SRAD,2026-11-24,KURTZ WILLIAM,director,,S,593.0,12.03,7133.79,40278.0
+SRAD,2026-12-11,MILLER MICHAEL CONNOLLY,officer,Chief Legal Officer,S,1021.0,12.861,13131.08,62495.0
 SRRK,2026-07-01,FLIER JEFFREY S.,director,,S,1568.0,53.5328,83939.43,29341.0
 SRRK,2026-07-01,FLIER JEFFREY S.,director,,S,1470.0,54.2365,79727.65,27871.0
 SRRK,2026-07-01,FLIER JEFFREY S.,director,,S,15.0,54.8757,823.14,27856.0
@@ -20071,7 +19993,6 @@ STEP,2026-12-01,Keck Thomas,director,,S,55891.0,49.91,2789519.81,2397541.0
 STEP,2026-12-08,Brem Monte M,director,,S,49800.0,45.35,2258430.0,50200.0
 STEP,2026-12-08,Brem Monte M,director,,S,200.0,46.1,9220.0,50000.0
 STEP,2026-12-09,Brem Monte M,director,,S,50000.0,44.51,2225500.0,0.0
-STFS,2026-07-22,ZHANG PINGTING,"director, officer",Chief Financial Officer,P,2000000.0,1.3,2600000.0,2032500.0
 STGW,2026-07-31,Lanuto Frank P,officer,See Remarks,S,62000.0,8.46,524520.0,491977.0
 STGW,2026-11-03,ROGERS DESIREE G,director,,S,12000.0,10.7811,129373.2,202984.0
 STGW,2026-12-04,Penn Mark Jeffery,"director, officer, 10% owner",Chief Executive Officer,S,104885.0,11.7309,1230395.45,22930105.0
@@ -20097,7 +20018,6 @@ STLN,2026-11-09,Chernett Jorey,10% owner,,P,48294.0,3.65,176273.1,7858091.0
 STNE,2026-09-02,Morais Silvio Jose,director,,S,21000.0,9.91,208110.0,0.0
 STNE,2026-11-13,Fresco Gutierrez Diego,director,,S,1366.0,7.95,10859.7,23314.0
 STNE,2026-12-11,Morais Silvio Jose,director,,S,10000.0,7.21,72100.0,56518.0
-STOK,2026-06-16,Allan Jonathan,officer,GENERAL COUNSEL & CORP SEC,S,1457.0,29.95,43637.15,18086.0
 STOK,2026-07-01,Ticho Barry,officer,CHIEF MEDICAL OFFICER,S,6728.0,32.615,219433.72,28098.0
 STOK,2026-07-01,Ticho Barry,officer,CHIEF MEDICAL OFFICER,S,500.0,33.2678,16633.9,27598.0
 STOK,2026-08-03,Ticho Barry,officer,CHIEF MEDICAL OFFICER,S,5907.0,28.9501,171008.24,21691.0
@@ -20195,23 +20115,6 @@ STVN,2026-08-07,Magistretti Elisabetta,director,,S,2045.0,20.09,41084.05,2930.0
 STVN,2026-09-28,Stocchi Mauro,officer,See Remarks,S,13649.0,21.5,293453.5,400000.0
 STVN,2026-11-06,MOREL DONALD E JR,director,,P,25000.0,13.07,326750.0,62424.0
 STVN,2026-11-09,FEDERICI WILLIAM J,director,,P,20000.0,13.72,274400.0,46991.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,200.0,844.8066,168961.32,34020.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,200.0,846.9391,169387.82,33820.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,320.0,847.975,271352.0,33500.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,560.0,849.5343,475739.21,32940.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,80.0,849.87,67989.6,32860.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,320.0,851.445,272462.4,32540.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,640.0,852.8725,545838.4,31900.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,680.0,854.4147,581002.0,31220.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,240.0,855.72,205372.8,30980.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,240.0,857.4067,205777.61,30740.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,280.0,860.4714,240931.99,30460.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,280.0,861.07,241099.6,30180.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,320.0,864.4125,276612.0,29860.0
-STX,2026-09-11,Romano Gianluca,officer,EVP & CFO,S,240.0,868.43,208423.2,29620.0
-STX,2026-09-14,Teh Ban Seng,officer,EVP & Chief Commercial Officer,S,989.0,779.0,770431.0,5810.0
-STX,2026-09-14,Morris John Christopher,officer,EVP & CTO,S,492.75,781.2325,384952.31,16467.75
-STX,2026-09-14,Romano Gianluca,officer,EVP & CFO,S,955.0,781.2429,746086.97,30360.0
 STX,2026-09-15,Romano Gianluca,officer,EVP & CFO,S,49983.5,772.1573,38595124.4,70756.5
 STX,2026-09-15,MOSLEY WILLIAM D,"director, officer",CEO,S,97889.25,772.1432,75584518.74,378108.25
 STX,2026-09-15,Teh Ban Seng,officer,EVP & Chief Commercial Officer,S,914.0,771.3753,705037.02,57626.0
@@ -20238,7 +20141,6 @@ STX,2026-09-15,Teh Ban Seng,officer,EVP & Chief Commercial Officer,S,1587.0,796.
 STX,2026-09-15,Teh Ban Seng,officer,EVP & Chief Commercial Officer,S,530.0,797.9715,422924.9,8690.0
 STX,2026-09-15,Teh Ban Seng,officer,EVP & Chief Commercial Officer,S,400.0,799.027,319610.8,8290.0
 STX,2026-09-15,Teh Ban Seng,officer,EVP & Chief Commercial Officer,S,2480.0,800.47,1985165.6,5810.0
-STX,2026-09-15,Morris John Christopher,officer,EVP & CTO,S,15465.5,772.1512,11941704.38,31132.25
 STX,2026-09-21,Morris John Christopher,officer,EVP & CTO,S,40.0,863.66,34546.4,32007.25
 STX,2026-09-21,Morris John Christopher,officer,EVP & CTO,S,80.0,865.11,69208.8,31927.25
 STX,2026-09-21,Morris John Christopher,officer,EVP & CTO,S,40.0,865.8,34632.0,31887.25
@@ -20416,8 +20318,13 @@ STX,2026-12-02,Lee James CI,officer,EVP & CLO,S,450.0,600.0,270000.0,799.0
 STX,2026-12-10,Romano Gianluca,officer,EVP & CFO,S,824.75,524.4973,432579.15,72036.0
 STX,2026-12-10,Morris John Christopher,officer,EVP & CTO,S,318.5,524.5832,167079.75,19562.5
 STX,2026-12-10,MOSLEY WILLIAM D,"director, officer",CEO,S,1314.25,524.5234,689354.88,331958.0
+STX,2026-12-14,Morris John Christopher,officer,EVP & CTO,S,469.5,522.2526,245197.6,20035.0
+STX,2026-12-14,Romano Gianluca,officer,EVP & CFO,S,910.0,522.2526,475249.87,72821.0
+STX,2026-12-14,MOSLEY WILLIAM D,"director, officer",CEO,S,1781.75,522.2526,930523.57,333495.25
 SUNB,2026-10-01,Horgan Kyle,officer,"Executive VP, Specialty",P,25.417,73.3,1863.07,95177.417
+SVC,2026-12-14,PORTNOY ADAM D.,director,,P,200000.0,5.295,1059000.0,534557.0
 SVRA,2026-06-22,Lowrance David L,officer,Chief Financial Officer,S,394528.0,5.6813,2241431.93,536032.0
+SWBI,2026-12-14,Tengwall Kyle,officer,"Vice President, Marketing",S,10034.0,16.5534,166096.82,137483.0
 SWMR,2026-09-16,Zeefe Justin Matthew,director,,S,23885.0,24.1237,576194.57,252443.0
 SWMR,2026-09-21,Fink Alexander,"director, officer",See Remarks,S,60328.0,22.593,1362990.5,2692487.0
 SWMR,2026-10-16,Fink Alexander,"director, officer",See Remarks,S,12580.0,9.87,124164.6,2679907.0
@@ -20538,26 +20445,6 @@ SYRE,2026-12-01,King-Jones Heidy,officer,See Remarks,S,1200.0,102.68,123216.0,19
 SYRE,2026-12-01,King-Jones Heidy,officer,See Remarks,S,7968.0,104.24,830584.32,11145.0
 SYRE,2026-12-01,King-Jones Heidy,officer,See Remarks,S,8100.0,104.87,849447.0,3045.0
 SYRE,2026-12-01,King-Jones Heidy,officer,See Remarks,S,200.0,105.7,21140.0,2845.0
-TALO,2026-08-27,Babcock Gregory,officer,See Remarks,S,61307.0,16.74,1026279.18,84509.0
-TALO,2026-08-27,Spath John B.,officer,See Remarks,S,90000.0,16.9,1521000.0,178788.0
-TALO,2026-09-02,Moss William S. III,officer,See Remarks,S,120000.0,17.32,2078400.0,305117.0
-TALO,2026-09-15,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,1311000.0,18.5177,24276704.7,39149036.0
-TALO,2026-09-15,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,70000.0,18.6131,1302917.0,39079036.0
-TALO,2026-10-06,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,480000.0,16.9596,8140608.0,38599036.0
-TALO,2026-10-08,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,2310000.0,17.031,39341610.0,36289036.0
-TALO,2026-10-09,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,1730000.0,17.0781,29545113.0,34559036.0
-TALO,2026-10-12,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,2200000.0,17.2517,37953740.0,32359036.0
-TALO,2026-10-13,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,2700000.0,17.5101,47277270.0,29659036.0
-TALO,2026-10-14,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,265446.0,17.3017,4592667.06,29393590.0
-TALO,2026-10-15,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,52000.0,17.0106,884551.2,29341590.0
-TALO,2026-10-16,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,2700000.0,17.1937,46422990.0,26641590.0
-TALO,2026-10-19,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,2141590.0,18.0066,38562754.49,24500000.0
-TALO,2026-10-23,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,2500000.0,18.3294,45823500.0,22000000.0
-TALO,2026-10-27,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,308586.0,18.5022,5709519.89,21691414.0
-TALO,2026-10-28,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,1200000.0,18.3267,21992040.0,20491414.0
-TALO,2026-12-01,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,1838271.0,15.9465,29313988.5,18653143.0
-TALO,2026-12-02,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,1500000.0,15.9172,23875800.0,17153143.0
-TALO,2026-12-10,Control Empresarial de Capitales S.A. de C.V.,10% owner,,S,800000.0,15.0022,12001760.0,16353143.0
 TARA,2026-06-29,Shefferman Jesse,"director, officer",CEO and President,S,215687.0,4.09,882159.83,721832.0
 TARS,2026-06-17,Azamian Bobak R.,"director, officer",President/CEO and Board Chair,S,4582.0,61.24,280601.68,853409.0
 TARS,2026-06-17,Azamian Bobak R.,"director, officer",President/CEO and Board Chair,S,5418.0,61.81,334886.58,847991.0
@@ -20576,6 +20463,9 @@ TARS,2026-09-15,LINK WILLIAM J PHD,director,,S,11675.0,78.33,914502.75,95312.0
 TARS,2026-09-15,LINK WILLIAM J PHD,director,,S,759.0,79.0,59961.0,94553.0
 TARS,2026-09-15,LINK WILLIAM J PHD,director,,S,66.0,80.01,5280.66,94487.0
 TARS,2026-11-13,Azamian Bobak R.,"director, officer",President/CEO and Board Chair,S,10000.0,80.31,803100.0,817991.0
+TARS,2026-12-11,Goldberg Andrew D.,director,,S,7520.0,74.56,560691.2,22134.0
+TARS,2026-12-11,Goldberg Andrew D.,director,,S,9018.0,75.17,677883.06,13116.0
+TARS,2026-12-11,Goldberg Andrew D.,director,,S,462.0,76.07,35144.34,12654.0
 TATT,2026-06-17,Maness Paul,,,S,5000.0,45.41,227050.0,0.0
 TBCH,2026-08-10,DC VGA LLC,10% owner,,S,140000.0,12.6961,1777454.0,1921112.0
 TBCH,2026-08-11,DC VGA LLC,10% owner,,S,140000.0,12.6709,1773926.0,1781112.0
@@ -20630,11 +20520,6 @@ TDUP,2026-09-02,Sobers Sean,officer,Chief Financial Officer,S,12218.0,2.5812,315
 TDUP,2026-11-06,Friedman Ian,director,,P,5000.0,1.335,6675.0,466661.0
 TDUP,2026-11-06,Friedman Ian,director,,P,5000.0,1.34,6700.0,471661.0
 TDUP,2026-11-18,Reinhart James G.,"director, officer",Chief Executive Officer,S,50000.0,1.6933,84665.0,1641648.0
-TEAM,2026-11-13,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,700.0,152.5343,106774.01,303440.0
-TEAM,2026-11-13,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,2100.0,151.311,317753.1,305540.0
-TEAM,2026-11-13,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,300.0,153.6633,46098.99,305840.0
-TEAM,2026-11-13,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,2270.0,149.954,340395.58,308110.0
-TEAM,2026-11-13,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,8030.0,149.4111,1199771.13,316140.0
 TEAM,2026-11-16,CHUONG JAMES,officer,Chief Financial Officer,S,3.0,145.2131,435.64,285589.0
 TEAM,2026-11-16,CHUONG JAMES,officer,Chief Financial Officer,S,1.0,144.5265,144.53,285588.0
 TEAM,2026-11-16,CHUONG JAMES,officer,Chief Financial Officer,S,36.0,150.1274,5404.59,285552.0
@@ -20656,11 +20541,6 @@ TEAM,2026-11-16,DUFFY BRIAN,officer,Chief Revenue Officer,S,1981.0,147.7394,2926
 TEAM,2026-11-16,DUFFY BRIAN,officer,Chief Revenue Officer,S,114.0,146.7798,16732.9,261044.0
 TEAM,2026-11-16,DUFFY BRIAN,officer,Chief Revenue Officer,S,128.0,145.2131,18587.28,260916.0
 TEAM,2026-11-16,DUFFY BRIAN,officer,Chief Revenue Officer,S,54.0,144.5265,7804.43,260862.0
-TEAM,2026-11-16,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,100.0,144.95,14495.0,316240.0
-TEAM,2026-11-16,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,6309.0,148.8005,938782.35,322549.0
-TEAM,2026-11-16,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,6191.0,149.7203,926918.38,328740.0
-TEAM,2026-11-16,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,200.0,150.4,30080.0,328940.0
-TEAM,2026-11-16,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,600.0,147.485,88491.0,329540.0
 TEAM,2026-11-17,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,600.0,142.9033,85741.98,330140.0
 TEAM,2026-11-17,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,200.0,144.4219,28884.38,330340.0
 TEAM,2026-11-17,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,4400.0,146.9986,646793.84,334740.0
@@ -20835,6 +20715,12 @@ TEAM,2026-12-11,Farquhar Scott,"director, 10% owner",,S,1500.0,123.6504,185475.6
 TEAM,2026-12-11,Farquhar Scott,"director, 10% owner",,S,2174.0,122.3058,265892.81,213922.0
 TEAM,2026-12-11,Farquhar Scott,"director, 10% owner",,S,1300.0,125.8153,163559.89,212622.0
 TEAM,2026-12-11,Farquhar Scott,"director, 10% owner",,S,1700.0,124.9458,212407.86,210922.0
+TEAM,2026-12-14,Farquhar Scott,"director, 10% owner",,S,7574.0,122.38,926906.12,203348.0
+TEAM,2026-12-14,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,1600.0,123.645,197832.0,572340.0
+TEAM,2026-12-14,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,4437.0,125.4904,556800.9,576777.0
+TEAM,2026-12-14,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,1323.0,124.6529,164915.79,578100.0
+TEAM,2026-12-14,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,1346.0,127.4703,171575.02,579446.0
+TEAM,2026-12-14,Cannon-Brookes Michael,"director, officer, 10% owner","CEO, Co-Founder",P,4694.0,127.0387,596319.66,584140.0
 TECX,2026-06-30,McNamara Peter,officer,Chief Scientific Officer,S,172.0,35.0,6020.0,55285.0
 TECX,2026-08-12,McNamara Peter,officer,Chief Scientific Officer,S,43.0,35.0,1505.0,55285.0
 TECX,2026-08-25,McNamara Peter,officer,Chief Scientific Officer,S,43.0,36.52,1570.36,55285.0
@@ -21030,6 +20916,8 @@ TENB,2026-11-30,Thurmond Mark C.,"director, officer",Co-Chief Executive Officer,
 TENB,2026-11-30,Anschutz Barron,,,S,30000.0,49.18,1475400.0,38279.0
 TENB,2026-12-01,Thurmond Mark C.,"director, officer",Co-Chief Executive Officer,S,4554.0,47.22,215039.88,171890.0
 TENB,2026-12-04,Zecher Linda Kay,director,,S,1767.721,56.57,99999.98,4144.279
+TENB,2026-12-11,Vicks Raymond Jr.,director,,S,4500.0,54.51,245295.0,16009.0
+TENB,2026-12-14,Vintz Stephen A,"director, officer",Co-Chief Executive Officer,S,30000.0,52.21,1566300.0,509108.0
 TER,2026-07-01,JOHNSON MERCEDES,director,,S,167.0,460.0,76820.0,6697.0
 TER,2026-07-15,Smith Gregory Stephen,"director, officer",President and CEO,S,4000.0,356.31,1425240.0,116495.4075
 TER,2026-07-15,MATZ MARILYN,director,,S,1200.0,356.31,427572.0,16240.675
@@ -21653,7 +21541,6 @@ TTMI,2026-11-05,Ali Wajid,director,,P,10000.0,63.1541,631541.0,45835.0
 TTMI,2026-11-20,FRANKLIN PHILIP G,director,,P,5000.0,58.3977,291988.5,166725.0
 TTMI,2026-11-23,Walsh James P,officer,Chief Operating Officer,S,2500.0,67.94,169850.0,31283.0
 TTMI,2026-11-25,Walsh James P,officer,Chief Operating Officer,S,2379.0,58.01,138005.79,28904.0
-TTWO,2026-06-16,Emerson Daniel P,officer,Chief Legal Officer,S,4419.0,230.0,1016370.0,113988.0
 TTWO,2026-06-22,Moses Jon J,director,,S,500.0,244.61,122305.0,21868.0
 TTWO,2026-07-01,Siminoff Ellen F,director,,S,167.0,252.53,42172.51,1833.0
 TTWO,2026-07-01,Siminoff Ellen F,director,,S,167.0,252.53,42172.51,1833.0
@@ -21855,8 +21742,6 @@ TWST,2026-12-07,Cho Dennis,officer,See Remarks,S,421.0,105.874,44572.95,85362.0
 TWST,2026-12-07,Green Paula,officer,SVP of Human Resources,S,928.0,105.874,98251.07,125939.0
 TWST,2026-12-07,Leproust Emily M.,"director, officer",Chief Executive Officer,S,2398.0,105.874,253885.85,662166.0
 TWST,2026-12-07,WERNER ROBERT F.,officer,Chief Accounting Officer,S,244.0,105.874,25833.26,38599.0
-TXG,2026-06-16,SULIMAN SHEHNAAZ,director,,S,5359.0,32.589,174644.45,32086.0
-TXG,2026-06-16,SULIMAN SHEHNAAZ,director,,S,364.0,33.2738,12111.66,31722.0
 TXG,2026-06-22,Saxonov Serge,"director, officer",Chief Executive Officer,S,8527.0,33.289,283855.3,1129853.0
 TXG,2026-06-22,Saxonov Serge,"director, officer",Chief Executive Officer,S,9991.0,34.2815,342506.47,1119862.0
 TXG,2026-06-22,Saxonov Serge,"director, officer",Chief Executive Officer,S,9821.0,35.3159,346837.45,1110041.0
@@ -21965,6 +21850,7 @@ U,2026-11-25,Boyden Rebecca Berenice,officer,"SVP, Chief Legal Officer",S,5230.0
 U,2026-11-25,Boyden Rebecca Berenice,officer,"SVP, Chief Legal Officer",S,1339.0,50.27,67311.53,274944.0
 U,2026-11-30,Blum Alexander,officer,"SVP, Chief Operating Officer",S,44955.0,50.84,2285512.2,569758.0
 U,2026-11-30,Blum Alexander,officer,"SVP, Chief Operating Officer",S,7764.0,51.35,398681.4,561994.0
+U,2026-12-14,Yahes Jarrod,officer,"SVP, Chief Financial Officer",S,47000.0,53.82,2529540.0,586981.0
 UA,2026-08-11,Taleghani Reza,officer,Chief Financial Officer,P,18656.0,5.3699,100180.85,87621.0
 UAA,2026-08-11,Taleghani Reza,officer,Chief Financial Officer,P,18656.0,5.3699,100180.85,87621.0
 UAL,2026-07-21,KIRBY J SCOTT,"director, officer",Chief Executive Officer,S,159321.0,118.045,18807047.45,797851.0
@@ -22102,7 +21988,6 @@ USAR,2026-11-17,BLITZER MICHAEL,director,,P,100000.0,6.7155,671550.0,1855537.0
 USAR,2026-11-17,BLITZER MICHAEL,director,,P,250000.0,6.6439,1660975.0,250000.0
 USAR,2026-11-18,BLITZER MICHAEL,director,,P,100000.0,6.6412,664120.0,350000.0
 USAR,2026-12-02,Bushi David Michael,officer,"SVP, Head of Downstream",S,1295.0,7.985,10340.58,16375.0
-USNA,2026-06-16,Neidig Brent,officer,CHIEF COMMERCIAL OFFICER,S,5002.0,19.453,97303.91,0.0
 UTHR,2026-10-06,ROTHBLATT MARTINE A,"director, officer",Chairperson & CEO,S,280.0,527.9029,147812.81,333663.0
 UTHR,2026-10-06,ROTHBLATT MARTINE A,"director, officer",Chairperson & CEO,S,360.0,528.7197,190339.09,333303.0
 UTHR,2026-10-06,ROTHBLATT MARTINE A,"director, officer",Chairperson & CEO,S,240.0,530.1333,127231.99,333063.0
@@ -22683,8 +22568,6 @@ VFF,2026-06-26,DEGIGLIO MICHAEL A,"director, officer",Chief Executive Officer,P,
 VFF,2026-06-29,DEGIGLIO MICHAEL A,"director, officer",Chief Executive Officer,P,13600.0,1.87,25432.0,9695775.0
 VFF,2026-09-22,Woodward Christopher C.,director,,P,10000.0,3.058,30580.0,171526.0
 VFF,2026-09-22,DEGIGLIO MICHAEL A,"director, officer",Chief Executive Officer,P,35000.0,2.8931,101258.5,9730775.0
-VG,2026-06-17,Thayer Jonathan W,officer,Chief Financial Officer,S,111111.0,11.0519,1227987.66,0.0
-VG,2026-06-18,Thayer Jonathan W,officer,Chief Financial Officer,S,111111.0,10.9175,1213054.34,0.0
 VG,2026-07-15,Larson Keith D,officer,General Counsel and Secretary,S,555556.0,12.9283,7182394.63,0.0
 VG,2026-07-16,Larson Keith D,officer,General Counsel and Secretary,S,555555.0,12.9139,7174381.71,0.0
 VG,2026-07-20,Thayer Jonathan W,officer,Chief Financial Officer,S,111111.0,14.2074,1578598.42,0.0
@@ -22730,6 +22613,8 @@ VIAV,2026-09-23,SCRIVANICH LUKE M,officer,SVP General Manager OSP,S,35866.0,36.2
 VIAV,2026-11-12,McNab Paul,officer,"EVP, Chief Mktg & Stgy Officer",S,13806.0,32.12,443448.72,46026.0
 VIAV,2026-12-01,Petrucci Anthony Michael,officer,"SVP, Chief Operations Officer",S,11000.0,32.0,352000.0,24149.0
 VIAV,2026-12-03,BARNES KEITH,director,,S,14369.0,33.73,484666.37,27213.0
+VIAV,2026-12-14,BARNES KEITH,director,,S,1161.0,32.66,37918.26,26052.0
+VIAV,2026-12-14,BARNES KEITH,director,,S,9062.0,32.45,294061.9,16990.0
 VIAV,2026-12-14,Corrales Eugenia,director,,S,9000.0,32.94,296460.0,8753.0
 VICR,2026-06-22,VINCIARELLI PATRIZIO,"director, officer, 10% owner",Chairman & CEO,S,200.0,351.715,70343.0,8527890.0
 VICR,2026-06-22,VINCIARELLI PATRIZIO,"director, officer, 10% owner",Chairman & CEO,S,600.0,354.0839,212450.34,8527290.0
@@ -23030,55 +22915,6 @@ VICR,2026-12-01,Davies Philip D,"director, officer",Corp. VP-Global Sales & Mktg
 VICR,2026-12-01,Davies Philip D,"director, officer",Corp. VP-Global Sales & Mktg.,S,100.0,154.39,15439.0,2520.0
 VICR,2026-12-01,Davies Philip D,"director, officer",Corp. VP-Global Sales & Mktg.,S,400.0,155.9825,62393.0,2120.0
 VICR,2026-12-01,Davies Philip D,"director, officer",Corp. VP-Global Sales & Mktg.,S,200.0,157.255,31451.0,1920.0
-VIK,2026-09-11,Hugh Milton,officer,"EVP, Sales",S,10900.0,84.96,926064.0,594671.0
-VIK,2026-09-11,Hugh Milton,officer,"EVP, Sales",S,6509.0,86.11,560489.99,588162.0
-VIK,2026-09-11,Hugh Milton,officer,"EVP, Sales",S,2591.0,86.8,224898.8,585571.0
-VIK,2026-11-04,Dash Jeffrey,officer,"EVP, Business Development",S,25000.0,90.23,2255750.0,395022.0
-VIK,2026-11-04,Hugh Milton,officer,"EVP, Sales",S,20000.0,90.19,1803800.0,565571.0
-VIK,2026-11-17,Dash Jeffrey,officer,"EVP, Business Development",S,5300.0,95.02,503606.0,389722.0
-VIK,2026-11-18,Dash Jeffrey,officer,"EVP, Business Development",S,4500.0,95.66,430470.0,385222.0
-VIK,2026-11-18,Dash Jeffrey,officer,"EVP, Business Development",S,15200.0,96.86,1472272.0,370022.0
-VIK,2026-11-18,Dash Jeffrey,officer,"EVP, Business Development",S,50000.0,100.08,5004000.0,320022.0
-VIK,2026-12-01,Marnell Richard,officer,"EVP, Marketing",S,8100.0,99.26,804006.0,102671.0
-VIK,2026-12-01,Marnell Richard,officer,"EVP, Marketing",S,7904.0,99.89,789530.56,94767.0
-VIK,2026-12-01,Marnell Richard,officer,"EVP, Marketing",S,19558.0,100.89,1973206.62,75209.0
-VIK,2026-12-01,Marnell Richard,officer,"EVP, Marketing",S,200.0,101.58,20316.0,75009.0
-VIK,2026-12-01,Hugh Milton,officer,"EVP, Sales",S,4100.0,99.29,407089.0,561471.0
-VIK,2026-12-01,Hugh Milton,officer,"EVP, Sales",S,5400.0,99.94,539676.0,556071.0
-VIK,2026-12-01,Hugh Milton,officer,"EVP, Sales",S,18158.0,100.91,1832323.78,537913.0
-VIK,2026-12-01,Hofmann Anton,officer,"EVP, Group Operations",S,1300.0,99.48,129324.0,291519.0
-VIK,2026-12-01,Hofmann Anton,officer,"EVP, Group Operations",S,2226.0,100.76,224291.76,289293.0
-VIK,2026-12-01,Hofmann Anton,officer,"EVP, Group Operations",S,200.0,101.39,20278.0,289093.0
-VIK,2026-12-01,Dash Jeffrey,officer,"EVP, Business Development",S,1000.0,99.59,99590.0,207468.0
-VIK,2026-12-01,Dash Jeffrey,officer,"EVP, Business Development",S,2526.0,100.84,254721.84,204942.0
-VIK,2026-12-01,Dash Jeffrey,officer,"EVP, Business Development",S,200.0,101.44,20288.0,204742.0
-VIK,2026-12-01,Banh Linh,officer,Chief Financial Officer,S,8000.0,99.25,794000.0,119440.0
-VIK,2026-12-01,Banh Linh,officer,Chief Financial Officer,S,8010.0,99.89,800118.9,111430.0
-VIK,2026-12-01,Banh Linh,officer,Chief Financial Officer,S,19652.0,100.89,1982690.28,91778.0
-VIK,2026-12-01,Banh Linh,officer,Chief Financial Officer,S,100.0,101.58,10158.0,91678.0
-VIK,2026-12-01,Talactac Leah,officer,President and CEO,S,5200.0,99.27,516204.0,169804.0
-VIK,2026-12-01,Talactac Leah,officer,President and CEO,S,6700.0,99.92,669464.0,163104.0
-VIK,2026-12-01,Talactac Leah,officer,President and CEO,S,23662.0,100.9,2387495.8,139442.0
-VIK,2026-12-01,Talactac Leah,officer,President and CEO,S,200.0,101.63,20326.0,139242.0
-VIK,2026-12-03,Marnell Richard,officer,"EVP, Marketing",S,700.0,101.29,70903.0,74309.0
-VIK,2026-12-03,Marnell Richard,officer,"EVP, Marketing",S,2600.0,102.3,265980.0,71709.0
-VIK,2026-12-03,Marnell Richard,officer,"EVP, Marketing",S,200.0,102.79,20558.0,71509.0
-VIK,2026-12-03,Hugh Milton,officer,"EVP, Sales",S,2000.0,100.87,201740.0,535913.0
-VIK,2026-12-03,Hugh Milton,officer,"EVP, Sales",S,20917.0,101.87,2130814.79,514996.0
-VIK,2026-12-03,Hugh Milton,officer,"EVP, Sales",S,16196.0,102.55,1660899.8,498800.0
-VIK,2026-12-04,Marnell Richard,officer,"EVP, Marketing",S,2700.0,101.95,275265.0,68809.0
-VIK,2026-12-04,Marnell Richard,officer,"EVP, Marketing",S,800.0,102.54,82032.0,68009.0
-VIK,2026-12-07,Marnell Richard,officer,"EVP, Marketing",S,2114.0,100.39,212224.46,65895.0
-VIK,2026-12-07,Marnell Richard,officer,"EVP, Marketing",S,1019.0,101.04,102959.76,64876.0
-VIK,2026-12-07,Marnell Richard,officer,"EVP, Marketing",S,367.0,102.01,37437.67,64509.0
-VIK,2026-12-08,Marnell Richard,officer,"EVP, Marketing",S,3500.0,100.9,353150.0,61009.0
-VIK,2026-12-09,Marnell Richard,officer,"EVP, Marketing",S,1600.0,102.46,163936.0,59409.0
-VIK,2026-12-09,Marnell Richard,officer,"EVP, Marketing",S,1800.0,103.19,185742.0,57609.0
-VIK,2026-12-09,Marnell Richard,officer,"EVP, Marketing",S,100.0,104.15,10415.0,57509.0
-VIK,2026-12-10,Marnell Richard,officer,"EVP, Marketing",S,1766.0,100.4,177306.4,55743.0
-VIK,2026-12-10,Marnell Richard,officer,"EVP, Marketing",S,1334.0,101.76,135747.84,54409.0
-VIK,2026-12-10,Marnell Richard,officer,"EVP, Marketing",S,400.0,102.4,40960.0,54009.0
-VIK,2026-12-11,Marnell Richard,officer,"EVP, Marketing",S,3500.0,101.15,354025.0,50509.0
 VIR,2026-11-02,de Verneuil Vanina,officer,"EVP, General Counsel, Corp Sec",S,1343.0,11.334,15221.56,112600.0
 VIR,2026-11-03,de Verneuil Vanina,officer,"EVP, General Counsel, Corp Sec",S,2407.0,11.1,26717.7,110193.0
 VIR,2026-12-01,de Verneuil Vanina,officer,"EVP, General Counsel, Corp Sec",S,666.0,10.08,6713.28,110193.0
@@ -23100,6 +22936,7 @@ VNDA,2026-11-03,Duncan Charles Cliff,director,,P,750.0,3.7959,2846.93,99451.0
 VNDA,2026-11-04,Duncan Charles Cliff,director,,P,3447.0,3.821,13170.99,102898.0
 VNDA,2026-11-05,Duncan Charles Cliff,director,,P,5803.0,3.8042,22075.77,108701.0
 VNET,2026-11-02,ZHANG ZHIHUA,officer,"SVP, Operational Finance",S,28740.0,0.5472,15726.53,84384.0
+VNET,2026-12-15,Shao Sean,director,,S,81252.0,0.3334,27089.42,983820.0
 VOR,2026-07-16,"RA CAPITAL MANAGEMENT, L.P.",10% owner,,S,213.0,19.75,4206.75,4501882.0
 VOYG,2026-08-11,Kuta Matthew James,"director, officer",President,S,13470.0,41.5587,559795.69,374095.0
 VOYG,2026-08-11,Kuta Matthew James,"director, officer",President,S,38241.0,42.6236,1629969.09,335854.0
@@ -23159,7 +22996,6 @@ VSEC,2026-11-16,CUOMO JOHN A,"director, officer",CEO and President,S,295.0,179.6
 VSEC,2026-11-16,CUOMO JOHN A,"director, officer",CEO and President,S,947.0,180.7906,171208.7,166729.0
 VSEC,2026-11-16,CUOMO JOHN A,"director, officer",CEO and President,S,632.0,181.5718,114753.38,166097.0
 VSH,2026-10-02,Zilberman Raanan,director,,S,16575.0,35.8188,593696.61,31937.0
-VST,2026-06-16,HELM SCOTT B,director,,S,25000.0,160.0,4000000.0,232200.0
 VST,2026-06-18,SULT JOHN R,director,,S,6500.0,170.0,1105000.0,70714.0
 VST,2026-06-18,Acosta Arcilia,director,,S,7500.0,165.04,1237800.0,40107.0
 VST,2026-06-18,Acosta Arcilia,director,,S,7500.0,170.0,1275000.0,32607.0
@@ -23265,6 +23101,14 @@ W,2026-11-12,Shah Niraj,"director, officer",Chief Executive Officer,S,32435.0,11
 W,2026-11-12,Shah Niraj,"director, officer",Chief Executive Officer,S,9091.0,112.83,1025737.53,148172.0
 W,2026-11-12,Shah Niraj,"director, officer",Chief Executive Officer,S,1035.0,114.05,118041.75,147137.0
 W,2026-12-08,Gulliver Kate,officer,CFO and Chief Admin Officer,S,10238.0,99.04,1013971.52,173072.0
+W,2026-12-14,Shah Niraj,"director, officer",Chief Executive Officer,S,13023.0,89.97,1171679.31,134114.0
+W,2026-12-14,Shah Niraj,"director, officer",Chief Executive Officer,S,11276.0,90.58,1021380.08,122838.0
+W,2026-12-14,Shah Niraj,"director, officer",Chief Executive Officer,S,3863.0,91.81,354662.03,118975.0
+W,2026-12-14,Shah Niraj,"director, officer",Chief Executive Officer,S,1838.0,93.11,171136.18,117137.0
+W,2026-12-14,Conine Steven,director,,S,12789.0,89.93,1150114.77,134284.0
+W,2026-12-14,Conine Steven,director,,S,11528.0,90.56,1043975.68,122756.0
+W,2026-12-14,Conine Steven,director,,S,3983.0,91.76,365480.08,118773.0
+W,2026-12-14,Conine Steven,director,,S,1700.0,93.24,158508.0,117073.0
 WAY,2026-07-15,Hawkins Matthew J.,"director, officer",Chief Executive Officer,S,33099.0,23.0228,762031.66,926816.0
 WAY,2026-07-16,Hawkins Matthew J.,"director, officer",Chief Executive Officer,S,36901.0,23.0873,851944.46,926816.0
 WAY,2026-08-11,Hawkins Matthew J.,"director, officer",Chief Executive Officer,S,22462.0,25.0358,562354.14,1835081.0
@@ -23505,12 +23349,6 @@ WGO,2026-08-13,Woodson Bret A,officer,SVP-CHRO,S,2414.0,32.66,78841.24,31274.0
 WGO,2026-08-13,Happe Michael J,"director, officer",PRESIDENT & CEO,S,12045.0,32.68,393630.6,349349.0
 WGO,2026-08-19,Woodson Bret A,officer,SVP-CHRO,S,1235.0,31.73,39186.55,31373.0
 WGO,2026-11-05,BOGART STACY L,officer,SVP-Chief Legal Officer,S,14146.0,33.73,477144.58,69821.0
-WGS,2026-06-16,Feeley Kevin,officer,CHIEF FINANCIAL OFFICER,S,760.0,59.7543,45413.27,42923.0
-WGS,2026-06-16,Feeley Kevin,officer,CHIEF FINANCIAL OFFICER,S,2106.0,60.8291,128106.08,40817.0
-WGS,2026-06-16,Feeley Kevin,officer,CHIEF FINANCIAL OFFICER,S,863.0,61.5035,53077.52,39954.0
-WGS,2026-06-16,Stueland Katherine,"director, officer",CHIEF EXECUTIVE OFFICER,S,2140.0,59.7543,127874.2,112733.0
-WGS,2026-06-16,Stueland Katherine,"director, officer",CHIEF EXECUTIVE OFFICER,S,5932.0,60.8291,360838.22,106801.0
-WGS,2026-06-16,Stueland Katherine,"director, officer",CHIEF EXECUTIVE OFFICER,S,2429.0,61.5035,149392.0,104372.0
 WGS,2026-09-01,Feeley Kevin,officer,CHIEF FINANCIAL OFFICER,S,372.0,83.839,31188.11,40299.0
 WGS,2026-09-09,Stueland Katherine,"director, officer",CHIEF EXECUTIVE OFFICER,S,3692.0,84.2178,310932.12,107227.0
 WGS,2026-09-09,Feeley Kevin,officer,CHIEF FINANCIAL OFFICER,S,1285.0,84.2179,108220.0,41476.0
@@ -23555,6 +23393,10 @@ WK,2026-08-20,Ziegler Brandon,officer,"EVP, CLO, CAO & Corp Secretary",S,6571.0,
 WK,2026-12-01,Herz Robert H,director,,S,2000.0,67.09,134180.0,34809.0
 WK,2026-12-08,Ziegler Brandon,officer,"EVP, CLO, CAO & Corp Secretary",S,594.0,69.05,41015.7,125622.0
 WK,2026-12-09,Ziegler Brandon,officer,"EVP, CLO, CAO & Corp Secretary",S,7766.0,68.77,534067.82,117856.0
+WLDN,2026-09-03,Brisbin Thomas Donald,director,,S,58757.0,88.14,5178841.98,96687.0
+WLDN,2026-09-08,Brisbin Thomas Donald,director,,S,3439.0,88.19,303285.41,96687.0
+WLDN,2026-09-15,Brisbin Thomas Donald,director,,S,4005.0,79.01,316435.05,97587.0
+WLDN,2026-09-15,Brisbin Thomas Donald,director,,S,900.0,80.91,72819.0,96687.0
 WLFC,2026-07-01,Willis Austin Chandler,"director, officer, 10% owner",Chief Executive Officer,S,500.0,220.618,110309.0,154980.0
 WLFC,2026-07-01,Willis Austin Chandler,"director, officer, 10% owner",Chief Executive Officer,S,1700.0,221.8071,377072.07,153280.0
 WLFC,2026-07-01,Willis Austin Chandler,"director, officer, 10% owner",Chief Executive Officer,S,700.0,222.7057,155893.99,152580.0
@@ -23619,8 +23461,6 @@ WNC,2026-09-14,Glazner Mary Kristin,officer,Chief Administrative Officer,S,10000
 WOOF,2026-07-07,May Holly,officer,Chief Human Resources Officer,S,100000.0,2.55,255000.0,1677867.0
 WOOF,2026-07-08,May Holly,officer,Chief Human Resources Officer,S,150000.0,2.55,382500.0,1527867.0
 WOOF,2026-07-09,May Holly,officer,Chief Human Resources Officer,S,200000.0,2.54,508000.0,1327867.0
-WRBY,2026-06-16,Briggs Teresa,director,,S,3092.0,25.41,78567.72,50791.0
-WRBY,2026-06-16,Briggs Teresa,director,,S,1908.0,26.79,51115.32,48883.0
 WRBY,2026-06-29,Blumenthal Neil Harris,"director, officer",Co-Chief Executive Officer,S,36300.0,30.04,1090452.0,59459.0
 WRBY,2026-07-01,Blumenthal Neil Harris,"director, officer",Co-Chief Executive Officer,S,217667.0,29.61,6445119.87,31112.0
 WRBY,2026-07-01,Gilboa David Abraham,"director, officer",Co-Chief Executive Officer,S,242221.0,29.69,7191541.49,31112.0
@@ -23860,6 +23700,7 @@ XNCR,2026-11-10,RANIERI RICHARD J,director,,S,70080.0,39.2,2747136.0,29686.0
 XNCR,2026-11-10,RANIERI RICHARD J,director,,S,11172.0,39.59,442299.48,18514.0
 XNCR,2026-11-11,Cornelissen Bart Jan,officer,SR. VICE PRESIDENT & CFO,S,10100.0,39.82,402182.0,65798.0
 XP,2026-09-16,Dos Santos Bruno Constantino Alexandre,director,,S,123257.0,19.584,2413865.09,1500000.0
+XPON,2026-12-14,Burell Scott R,director,,S,3136.0,2.89,9063.04,5197.0
 XRN,2026-08-10,Decker Mark Okey Jr,"director, officer",CEO and President,P,8000.0,35.88,287040.0,67774.0
 XRN,2026-08-10,Fitzgerald Charles,director,,P,27600.0,35.94,991944.0,124893.0
 XRN,2026-08-11,Decker Mark Okey Jr,"director, officer",CEO and President,P,6875.0,35.92,246950.0,75199.0
